@@ -1,0 +1,597 @@
+"feature","inhibitor","drug_type","n_patients","rho","p_val","direction","fdr"
+"UnfiltEN_z","Venetoclax","single-agent",336,0.3802,5.36298313869644e-13,"Resistant",3.19633795066308e-10
+"scDeconf_z","Selumetinib (AZD6244)","single-agent",421,-0.3299,3.8176301248798e-12,"Sensitive",1.13765377721418e-09
+"UnfiltEN_z","Elesclomol","single-agent",398,-0.3047,5.39520879213561e-10,"Sensitive",1.07184814670427e-07
+"scDeconf_z","Trametinib (GSK1120212)","single-agent",446,-0.2775,2.50773069440141e-09,"Sensitive",3.7365187346581e-07
+"UnfiltEN_z","Selumetinib (AZD6244)","single-agent",421,-0.2719,1.4293286657537e-08,"Sensitive",1.7037597695784e-06
+"scDeconf_z","Linifanib (ABT-869)","single-agent",420,-0.2629,4.56902455963055e-08,"Sensitive",4.53856439589968e-06
+"scDeconf_z","Cediranib (AZD2171)","single-agent",420,-0.2588,7.41558442016474e-08,"Sensitive",6.31384044916884e-06
+"scDeconf_z","Motesanib (AMG-706)","single-agent",416,-0.245,4.21504661368957e-07,"Sensitive",3.14020972719873e-05
+"UnfiltEN_z","NF-kB Activation Inhibitor","single-agent",408,0.2433,6.5609539077904e-07,"Resistant",4.34480947671453e-05
+"scDeconf_z","CI-1040 (PD184352)","single-agent",426,-0.2368,7.70120586836197e-07,"Sensitive",4.58991869754373e-05
+"UnfiltEN_z","Palbociclib","single-agent",268,0.2777,3.90435547087411e-06,"Resistant",0.000211545078240088
+"UnfiltEN_z","Erlotinib","single-agent",448,0.2151,4.32743737273185e-06,"Resistant",0.000214929389512348
+"UnfiltEN_z","Cediranib (AZD2171)","single-agent",420,-0.2199,5.41275871195487e-06,"Sensitive",0.000248154168640392
+"scDeconf_z","17-AAG (Tanespimycin)","single-agent",416,-0.216,8.80128004536866e-06,"Sensitive",0.000374683064788551
+"scDeconf_z","Nilotinib","single-agent",435,-0.2077,1.26039903623512e-05,"Sensitive",0.000500798550397421
+"UnfiltEN_z","Motesanib (AMG-706)","single-agent",416,-0.2099,1.58770905173419e-05,"Sensitive",0.000591421621770986
+"UnfiltEN_z","Nilotinib","single-agent",435,-0.203,1.98511109588426e-05,"Sensitive",0.000695956595968835
+"UnfiltEN_z","Bortezomib (Velcade)","single-agent",429,-0.1981,3.60810659937399e-05,"Sensitive",0.00113922264542683
+"LSC17_z","Rapamycin","single-agent",430,0.1978,3.63175004414595e-05,"Resistant",0.00113922264542683
+"scDeconf_z","Bortezomib (Velcade)","single-agent",429,-0.1968,4.05096146656193e-05,"Sensitive",0.00120718651703545
+"UnfiltEN_z","Nutlin 3a","single-agent",295,0.2344,4.78270157656893e-05,"Resistant",0.00135737625696909
+"scDeconf_z","Vismodegib (GDC-0449)","single-agent",423,-0.1954,5.22331582576192e-05,"Sensitive",0.00141504374188823
+"UnfiltEN_z","Trametinib (GSK1120212)","single-agent",446,-0.189,5.90113892987308e-05,"Sensitive",0.00152916469661059
+"UnfiltEN_z","Flavopiridol","single-agent",417,-0.1919,7.99594273267906e-05,"Sensitive",0.00197676812280268
+"scDeconf_z","Elesclomol","single-agent",398,-0.196,8.29181259564882e-05,"Sensitive",0.00197676812280268
+"UnfiltEN_z","KU-55933","single-agent",419,0.1905,8.736633341161e-05,"Resistant",0.00200270518128152
+"scDeconf_z","Axitinib (AG-013736)","single-agent",438,-0.18,0.000151672675088243,"Sensitive",0.00328661326287778
+"scDeconf_z","AZD1480","single-agent",421,-0.1834,0.000154404649933855,"Sensitive",0.00328661326287778
+"UnfiltEN_z","NVP-TAE684","single-agent",416,0.1826,0.000180344099077967,"Resistant",0.00370638217415408
+"UnfiltEN_z","CHIR-99021","single-agent",423,0.1793,0.000209174682438708,"Resistant",0.00415560369111567
+"scDeconf_z","GDC-0941","single-agent",393,-0.1791,0.00036046046329079,"Sensitive",0.00693014310068744
+"UnfiltEN_z","Linifanib (ABT-869)","single-agent",420,-0.172,0.000399458974022493,"Sensitive",0.0073165194972916
+"UnfiltEN_z","Dasatinib","single-agent",452,-0.1657,0.000405109301024535,"Sensitive",0.0073165194972916
+"scDeconf_z","INK-128","single-agent",424,-0.1649,0.000649925925921622,"Sensitive",0.0113928191720378
+"UnfiltEN_z","GSK690693","single-agent",412,0.1658,0.000728796491382015,"Resistant",0.0124103631103909
+"LSC17_z","SB-431542","single-agent",424,0.1621,0.000805503127853658,"Resistant",0.013335551783355
+"scDeconf_z","PRT062607","single-agent",413,-0.1636,0.000846414576660223,"Sensitive",0.0136341375051214
+"UnfiltEN_z","Staurosporine","single-agent",84,-0.3512,0.00105598620277653,"Sensitive",0.0165623099172319
+"scDeconf_z","KI20227","single-agent",375,-0.1668,0.00118482079182909,"Sensitive",0.0181064921007727
+"LSC17_z","SNS-032 (BMS-387032)","single-agent",423,0.1525,0.00165244029287208,"Resistant",0.024621360363794
+"scDeconf_z","GSK-1838705A","single-agent",418,0.1527,0.00173626370065938,"Resistant",0.0250259583031336
+"UnfiltEN_z","STO609","single-agent",386,0.1587,0.00176357424283827,"Resistant",0.0250259583031336
+"UnfiltEN_z","PHA-665752","single-agent",417,0.1521,0.00184573018566494,"Resistant",0.0255826788524721
+"scDeconf_z","Entrectinib","single-agent",195,-0.2198,0.00202232077125361,"Sensitive",0.0273932540833443
+"UnfiltEN_z","NVP-ADW742","single-agent",410,0.1516,0.00208063984625281,"Resistant",0.0275569188525928
+"LSC17_z","GSK690693","single-agent",412,0.1507,0.00216693894170319,"Resistant",0.0277695489731523
+"scDeconf_z","Ponatinib (AP24534)","single-agent",278,-0.183,0.00218988053982912,"Sensitive",0.0277695489731523
+"scDeconf_z","Dasatinib","single-agent",452,-0.1432,0.00227934277494794,"Sensitive",0.0283018394556036
+"UnfiltEN_z","Vismodegib (GDC-0449)","single-agent",423,-0.146,0.00261694850900424,"Sensitive",0.0318306390074801
+"LSC17_z","Idelalisib","single-agent",409,0.1474,0.00280990726675294,"Resistant",0.033494094619695
+"scDeconf_z","JNJ-28312141","single-agent",294,-0.1726,0.00299115931602065,"Sensitive",0.0349555088695747
+"LSC17_z","STO609","single-agent",386,0.1502,0.00310045269688266,"Resistant",0.0355359578335012
+"scDeconf_z","Cytarabine","single-agent",301,-0.1672,0.00362873090333693,"Sensitive",0.040806106007336
+"scDeconf_z","JAK Inhibitor I","single-agent",414,-0.1419,0.00381373618063555,"Sensitive",0.0420923474751627
+"LSC17_z","CHIR-99021","single-agent",423,0.1397,0.00398507793127525,"Resistant",0.0431837535825463
+"UnfiltEN_z","KI20227","single-agent",375,-0.1478,0.0041314472021966,"Sensitive",0.0439704023662352
+"scDeconf_z","Ruxolitinib (INCB018424)","single-agent",413,-0.1401,0.00434102993145339,"Sensitive",0.0442413053007908
+"UnfiltEN_z","Lenalidomide","single-agent",239,0.1834,0.00443780373721766,"Resistant",0.0442413053007908
+"scDeconf_z","MK-2206","single-agent",414,-0.1394,0.00447598382346751,"Sensitive",0.0442413053007908
+"UnfiltEN_z","SR9011","single-agent",240,0.1827,0.00452259918745483,"Resistant",0.0442413053007908
+"UnfiltEN_z","JNJ-38877605","single-agent",419,0.1383,0.00457583474581657,"Resistant",0.0442413053007908
+"scDeconf_z","NVP-ADW742","single-agent",410,0.1397,0.00460228343733059,"Resistant",0.0442413053007908
+"UnfiltEN_z","GSK-1838705A","single-agent",418,0.1373,0.00492690275614969,"Resistant",0.0466100641692891
+"LSC17_z","GDC-0879","single-agent",421,0.1362,0.0051134682770265,"Resistant",0.0476191733298092
+"scDeconf_z","Crenolanib","single-agent",411,-0.137,0.0054169756860963,"Sensitive",0.0489956598170461
+"UnfiltEN_z","PP2","single-agent",81,0.3063,0.00542569387235745,"Resistant",0.0489956598170461
+"UnfiltEN_z","Canertinib (CI-1033)","single-agent",420,0.1338,0.00601544631830673,"Resistant",0.0535105373986688
+"LSC17_z","AT7519","single-agent",413,0.1344,0.00622497268006406,"Resistant",0.0542797241697741
+"Orig6_z","Vargetef","single-agent",418,-0.1335,0.00628406202636647,"Sensitive",0.0542797241697741
+"Orig6_z","Bosutinib (SKI-606)","single-agent",421,-0.1321,0.00664037755146161,"Sensitive",0.0563579210289173
+"LSC17_z","Masitinib (AB-1010)","single-agent",414,0.1329,0.00676813211397153,"Resistant",0.0563579210289173
+"scDeconf_z","Flavopiridol","single-agent",417,-0.1323,0.00680833945315779,"Sensitive",0.0563579210289173
+"LSC17_z","BEZ235","single-agent",414,0.1323,0.00701102036282348,"Resistant",0.0568702459886298
+"Orig6_z","PHA-665752","single-agent",417,-0.1317,0.00708521582015175,"Sensitive",0.0568702459886298
+"UnfiltEN_z","PD173955","single-agent",419,-0.1312,0.00715649068648865,"Sensitive",0.0568702459886298
+"scDeconf_z","YM-155","single-agent",424,-0.1296,0.00753847476517952,"Sensitive",0.0591175126321973
+"scDeconf_z","Cabozantinib","single-agent",415,-0.1304,0.00783699638786225,"Sensitive",0.0606603876255312
+"scDeconf_z","PHT-427","single-agent",413,-0.1304,0.00799079952475676,"Sensitive",0.0607059686052401
+"LSC17_z","Axitinib (AG-013736)","single-agent",438,0.1265,0.00804659650975498,"Resistant",0.0607059686052401
+"scDeconf_z","CHIR-99021","single-agent",423,0.1266,0.00912748815508145,"Resistant",0.0678321783783876
+"scDeconf_z","Venetoclax","single-agent",336,0.1419,0.00921880276619027,"Resistant",0.0678321783783876
+"LSC17_z","Neratinib (HKI-272)","single-agent",418,-0.1269,0.00942415489306328,"Sensitive",0.0684975160520209
+"LSC17_z","Tofacitinib (CP-690550)","single-agent",423,0.1259,0.0095405958915886,"Resistant",0.0685083753179133
+"Orig6_z","Neratinib (HKI-272)","single-agent",418,-0.126,0.00991101884930685,"Sensitive",0.0703210385022248
+"scDeconf_z","PHA-665752","single-agent",417,0.1259,0.0100657548145465,"Resistant",0.0705787043467024
+"LSC17_z","17-AAG (Tanespimycin)","single-agent",416,0.1258,0.0102296308605854,"Resistant",0.0707887011761433
+"scDeconf_z","Panobinostat","single-agent",259,-0.1591,0.0103332500039001,"Sensitive",0.0707887011761433
+"scDeconf_z","MGCD-265","single-agent",414,-0.1239,0.0116043251300001,"Sensitive",0.0779973777545872
+"UnfiltEN_z","AGI-5198","single-agent",276,0.1517,0.0116472594297957,"Resistant",0.0779973777545872
+"Orig6_z","17-AAG (Tanespimycin)","single-agent",416,0.1232,0.0119349914729571,"Resistant",0.0786166072730887
+"LSC17_z","Elesclomol","single-agent",398,-0.1258,0.0120426078714628,"Sensitive",0.0786166072730887
+"scDeconf_z","Foretinib (XL880)","single-agent",419,-0.1224,0.0121354494448392,"Sensitive",0.0786166072730887
+"Orig6_z","Tofacitinib (CP-690550)","single-agent",423,0.1215,0.0124132534913198,"Resistant",0.0795516030196407
+"LSC17_z","KU-55933","single-agent",419,0.1209,0.0132380695470159,"Resistant",0.0839349941491644
+"UnfiltEN_z","CI-1040 (PD184352)","single-agent",426,-0.1197,0.0134099454493413,"Sensitive",0.0841297630295518
+"LSC17_z","PLX-4720","single-agent",83,0.2698,0.0136523198857387,"Resistant",0.0845444414247312
+"Orig6_z","Indisulam","single-agent",107,-0.2375,0.0137597496949646,"Sensitive",0.0845444414247312
+"LSC17_z","TG100-115","single-agent",417,0.1201,0.0140989993361852,"Resistant",0.0857449347384327
+"LSC17_z","Doramapimod (BIRB 796)","single-agent",421,0.119,0.0145736101834188,"Resistant",0.0877360774678546
+"UnfiltEN_z","Panobinostat","single-agent",259,-0.1488,0.0165585396090816,"Sensitive",0.0986888960701265
+"LSC17_z","RAF265 (CHIR-265)","single-agent",416,-0.1164,0.0175089074907149,"Sensitive",0.10319674750121
+"LSC17_z","Cytarabine","single-agent",301,-0.1366,0.017762304276219,"Sensitive",0.10319674750121
+"Orig6_z","YM-155","single-agent",424,0.115,0.0178343372359473,"Resistant",0.10319674750121
+"Orig6_z","Elesclomol","single-agent",398,-0.1152,0.0214960251590384,"Sensitive",0.123188759565258
+"UnfiltEN_z","Azacytidine","single-agent",337,0.1249,0.0218163027964961,"Resistant",0.123833490159159
+"LSC17_z","PRT062607","single-agent",413,0.1125,0.0221968003408726,"Resistant",0.124383390489905
+"UnfiltEN_z","Vandetanib (ZD6474)","single-agent",443,0.1083,0.0225921045766065,"Resistant",0.124383390489905
+"scDeconf_z","PP242","single-agent",424,-0.1106,0.0226914878566102,"Sensitive",0.124383390489905
+"scDeconf_z","Birinapant","single-agent",78,-0.2577,0.0227479690661067,"Sensitive",0.124383390489905
+"scDeconf_z","KU-55933","single-agent",419,0.1109,0.0232019668050269,"Resistant",0.125354539754982
+"UnfiltEN_z","AZD1152-HQPA (AZD2811)","single-agent",421,0.1104,0.0235058918185498,"Resistant",0.125354539754982
+"scDeconf_z","Palbociclib","single-agent",268,0.1382,0.0236330655429738,"Resistant",0.125354539754982
+"UnfiltEN_z","AGI-6780","single-agent",274,0.1366,0.0237668842152903,"Resistant",0.125354539754982
+"LSC17_z","KN92","single-agent",81,0.2476,0.0258654459103412,"Resistant",0.135226366338275
+"UnfiltEN_z","Ruxolitinib (INCB018424)","single-agent",413,-0.1094,0.0262630942948758,"Sensitive",0.136111340867356
+"Orig6_z","Quizartinib (AC220)","single-agent",424,-0.1074,0.0270254287726853,"Sensitive",0.138854789211383
+"Orig6_z","KW-2449","single-agent",414,-0.1079,0.0281570262441975,"Sensitive",0.139606095805828
+"LSC17_z","SGX-523","single-agent",418,0.1073,0.0282283041513748,"Resistant",0.139606095805828
+"Orig6_z","OTX-015","single-agent",265,0.1348,0.0282299507635858,"Resistant",0.139606095805828
+"LSC17_z","Dasatinib","single-agent",452,0.1032,0.0282493099611321,"Resistant",0.139606095805828
+"scDeconf_z","NF-kB Activation Inhibitor","single-agent",408,0.1086,0.0283428483095725,"Resistant",0.139606095805828
+"UnfiltEN_z","Alisertib (MLN8237)","single-agent",425,0.1059,0.0290235265952221,"Resistant",0.141787064350429
+"Orig6_z","Dovitinib (CHIR-258)","single-agent",421,-0.1061,0.0294996236817752,"Sensitive",0.142941265970228
+"UnfiltEN_z","SGX-523","single-agent",418,0.1061,0.0300168003183997,"Resistant",0.144274298304566
+"UnfiltEN_z","S31-201","single-agent",375,0.1118,0.0304395887060582,"Resistant",0.145135958950485
+"LSC17_z","YM-155","single-agent",424,0.1049,0.0308025651990355,"Resistant",0.145701022687501
+"UnfiltEN_z","INK-128","single-agent",424,-0.1042,0.0319472470903961,"Sensitive",0.149925663510835
+"LSC17_z","ABT-737","single-agent",221,-0.1433,0.033206284729806,"Sensitive",0.154237761157014
+"LSC17_z","XAV-939","single-agent",252,0.1341,0.0333926490571215,"Resistant",0.154237761157014
+"scDeconf_z","Rapamycin","single-agent",430,-0.1025,0.033642464681899,"Sensitive",0.154237761157014
+"UnfiltEN_z","GDC-0941","single-agent",393,-0.107,0.0339714032534364,"Sensitive",0.154556918618688
+"scDeconf_z","Sorafenib","single-agent",453,-0.0994,0.0344098588398705,"Sensitive",0.155365726276991
+"UnfiltEN_z","AT7519","single-agent",413,-0.1039,0.034723798637157,"Sensitive",0.155604390885305
+"UnfiltEN_z","GSK-2879552","single-agent",77,0.2376,0.03749857188343,"Resistant",0.16480247121412
+"UnfiltEN_z","LY-333531","single-agent",385,0.106,0.037573886381108,"Resistant",0.16480247121412
+"UnfiltEN_z","Roscovitine (CYC-202)","single-agent",428,0.1005,0.0376059330287254,"Resistant",0.16480247121412
+"Orig6_z","RAF265 (CHIR-265)","single-agent",416,-0.1017,0.0382152914092412,"Sensitive",0.165856758467802
+"LSC17_z","SB-202190","single-agent",81,0.2305,0.0384030749472428,"Resistant",0.165856758467802
+"scDeconf_z","Staurosporine","single-agent",84,-0.2251,0.0394820927938343,"Sensitive",0.166960881326898
+"scDeconf_z","ABT-737","single-agent",221,-0.1385,0.0396309183077133,"Sensitive",0.166960881326898
+"UnfiltEN_z","MLN8054","single-agent",417,0.1007,0.039860596597272,"Resistant",0.166960881326898
+"LSC17_z","SB-203580","single-agent",81,0.2288,0.0399495484237212,"Resistant",0.166960881326898
+"LSC17_z","Lapatinib","single-agent",429,0.0992,0.0400594060901785,"Resistant",0.166960881326898
+"UnfiltEN_z","Pelitinib (EKB-569)","single-agent",417,0.1003,0.0406160714539926,"Resistant",0.168105406851247
+"scDeconf_z","AT7519","single-agent",413,-0.1006,0.0410610775267845,"Sensitive",0.168334724599267
+"LSC17_z","BI-2536","single-agent",103,0.2015,0.0412363587105586,"Resistant",0.168334724599267
+"scDeconf_z","Regorafenib (BAY 73-4506)","single-agent",415,-0.0997,0.0423299009700854,"Sensitive",0.171623271960346
+"UnfiltEN_z","SB-431542","single-agent",424,0.098,0.0436831592041367,"Resistant",0.175913262740983
+"Orig6_z","PD173955","single-agent",419,-0.0975,0.0460056543682432,"Sensitive",0.184022617472973
+"scDeconf_z","STO609","single-agent",386,0.0995,0.0507207005355199,"Resistant",0.201530250127799
+"Orig6_z","Pazopanib (GW786034)","single-agent",430,-0.0938,0.0518735208095406,"Sensitive",0.203520235379353
+"LSC17_z","Vemurafenib (PLX-4032)","single-agent",329,0.1073,0.0519044895598349,"Resistant",0.203520235379353
+"Orig6_z","GDC-0879","single-agent",421,0.0944,0.0529927237596112,"Resistant",0.205093200092765
+"Orig6_z","Selinexor","single-agent",219,-0.1309,0.0529938805608822,"Sensitive",0.205093200092765
+"LSC17_z","VX-745","single-agent",423,0.0938,0.0539295116831663,"Resistant",0.20668818112907
+"scDeconf_z","PP2","single-agent",81,0.2148,0.0540995910337833,"Resistant",0.20668818112907
+"Orig6_z","Sunitinib","single-agent",448,-0.0905,0.0557069916512071,"Sensitive",0.210470830193317
+"UnfiltEN_z","Bosutinib (SKI-606)","single-agent",421,-0.0933,0.055795958339839,"Sensitive",0.210470830193317
+"LSC17_z","OTX-015","single-agent",265,0.1171,0.0570173884207474,"Resistant",0.213017890230664
+"LSC17_z","Motesanib (AMG-706)","single-agent",416,-0.0933,0.0571860108001783,"Sensitive",0.213017890230664
+"Orig6_z","SB-431542","single-agent",424,0.0902,0.0635861884268168,"Resistant",0.235387380760142
+"LSC17_z","p38 MAP Kinase Inhibitor","single-agent",81,0.206,0.0650842932664189,"Resistant",0.239445918436948
+"scDeconf_z","Tivozanib (AV-951)","single-agent",414,-0.0903,0.0664541628443692,"Sensitive",0.242985773345056
+"Orig6_z","Panobinostat","single-agent",259,0.1129,0.069719772314348,"Resistant",0.251452859952495
+"Orig6_z","Afatinib (BIBW-2992)","single-agent",426,-0.0879,0.0698258306477065,"Sensitive",0.251452859952495
+"UnfiltEN_z","XAV-939","single-agent",252,0.1143,0.0700355281075742,"Resistant",0.251452859952495
+"scDeconf_z","Lenalidomide","single-agent",239,0.1168,0.0713723516533158,"Resistant",0.254718093325606
+"UnfiltEN_z","GSK-1904529A","single-agent",417,0.0882,0.0721322731908312,"Resistant",0.254756842869474
+"UnfiltEN_z","17-AAG (Tanespimycin)","single-agent",416,-0.0882,0.0722380980619817,"Sensitive",0.254756842869474
+"Orig6_z","Saracatinib (AZD0530)","single-agent",415,-0.088,0.0732673764320231,"Sensitive",0.256866802079328
+"UnfiltEN_z","Birinapant","single-agent",78,-0.2027,0.0751649130522158,"Sensitive",0.26197829344515
+"UnfiltEN_z","YM-155","single-agent",424,-0.0862,0.0763232214202839,"Sensitive",0.264468837014472
+"LSC17_z","Olaparib","single-agent",135,0.1527,0.0769672985283121,"Resistant",0.264841432563515
+"LSC17_z","Crizotinib (PF-2341066)","single-agent",432,0.0851,0.0773628613911524,"Resistant",0.264841432563515
+"UnfiltEN_z","Rapamycin","single-agent",430,-0.0852,0.0777638434540524,"Sensitive",0.264841432563515
+"UnfiltEN_z","SU11274","single-agent",372,0.091,0.0795967312819517,"Resistant",0.269543476386609
+"scDeconf_z","Pelitinib (EKB-569)","single-agent",417,-0.0858,0.0801511204751006,"Sensitive",0.269887388718418
+"Orig6_z","TG100-115","single-agent",417,0.0856,0.0807248860935193,"Resistant",0.27029231523448
+"Orig6_z","STO609","single-agent",386,0.0888,0.0813951699981469,"Resistant",0.271014085580422
+"LSC17_z","Ibrutinib (PCI-32765)","single-agent",401,0.086,0.0853159704549071,"Resistant",0.279839235485194
+"scDeconf_z","SB-431542","single-agent",424,0.0836,0.0856608180056039,"Resistant",0.279839235485194
+"Orig6_z","VX-745","single-agent",423,0.0836,0.0858676973401375,"Resistant",0.279839235485194
+"LSC17_z","Lenalidomide","single-agent",239,0.1113,0.0859237921036754,"Resistant",0.279839235485194
+"Orig6_z","JNJ-28312141","single-agent",294,-0.0992,0.0893867762141846,"Sensitive",0.28895715467855
+"UnfiltEN_z","KW-2449","single-agent",414,0.0835,0.0896930765361272,"Resistant",0.28895715467855
+"LSC17_z","S31-201","single-agent",375,0.0875,0.090655890428173,"Resistant",0.289213856099351
+"Orig6_z","KN92","single-agent",81,0.1892,0.0907432736419106,"Resistant",0.289213856099351
+"UnfiltEN_z","Bay 11-7085","single-agent",315,0.0953,0.0912637759648397,"Resistant",0.289325587633215
+"LSC17_z","GW-2580","single-agent",406,0.0836,0.0925681152906304,"Resistant",0.291907919117543
+"UnfiltEN_z","RAF265 (CHIR-265)","single-agent",416,0.082,0.0949354810859385,"Resistant",0.297797614353786
+"UnfiltEN_z","Axitinib (AG-013736)","single-agent",438,-0.0795,0.0963725906413586,"Sensitive",0.30072284828403
+"LSC17_z","MLN120B","single-agent",418,0.0812,0.0971487856498589,"Resistant",0.300796693693756
+"LSC17_z","GSK-1838705A","single-agent",418,0.0811,0.0978213989012893,"Resistant",0.300796693693756
+"UnfiltEN_z","AZD1480","single-agent",421,-0.0808,0.0979103331821959,"Sensitive",0.300796693693756
+"UnfiltEN_z","Saracatinib (AZD0530)","single-agent",415,-0.0807,0.100715668480197,"Sensitive",0.307828402124088
+"Orig6_z","BI-2536","single-agent",103,0.1617,0.102699353453799,"Resistant",0.311779049866477
+"Orig6_z","Dasatinib","single-agent",452,-0.0768,0.103054484603517,"Sensitive",0.311779049866477
+"scDeconf_z","Doramapimod (BIRB 796)","single-agent",421,-0.0793,0.104117531545897,"Sensitive",0.313404286875528
+"Orig6_z","Midostaurin","single-agent",429,-0.0782,0.105748245033889,"Sensitive",0.316713336885415
+"LSC17_z","LY-333531","single-agent",385,-0.0822,0.107347436752965,"Sensitive",0.319895361523837
+"UnfiltEN_z","Vemurafenib (PLX-4032)","single-agent",329,0.0883,0.109808701779888,"Resistant",0.325417899945271
+"UnfiltEN_z","Entrectinib","single-agent",195,-0.1147,0.110292643941182,"Sensitive",0.325417899945271
+"LSC17_z","Pelitinib (EKB-569)","single-agent",417,-0.0773,0.114861509959265,"Sensitive",0.335647725200701
+"LSC17_z","AZD1480","single-agent",421,-0.077,0.114886134129099,"Sensitive",0.335647725200701
+"UnfiltEN_z","SNS-032 (BMS-387032)","single-agent",423,-0.0764,0.11651344796645,"Sensitive",0.338741536526849
+"scDeconf_z","Bosutinib (SKI-606)","single-agent",421,-0.0764,0.117513309043891,"Sensitive",0.339989962088152
+"LSC17_z","Vismodegib (GDC-0449)","single-agent",423,-0.0754,0.121492928677063,"Sensitive",0.349805727012221
+"LSC17_z","Baiclein","single-agent",40,0.248,0.122876257450863,"Resistant",0.351725569007396
+"Orig6_z","LY-333531","single-agent",385,-0.0784,0.124507809486504,"Sensitive",0.351725569007396
+"UnfiltEN_z","JNJ-28312141","single-agent",294,-0.0897,0.124718834834601,"Sensitive",0.351725569007396
+"Orig6_z","Rapamycin","single-agent",430,0.0741,0.125037670631625,"Resistant",0.351725569007396
+"UnfiltEN_z","JAK Inhibitor I","single-agent",414,-0.0755,0.125110437297933,"Sensitive",0.351725569007396
+"UnfiltEN_z","MK-2206","single-agent",414,-0.0753,0.126045062524476,"Sensitive",0.352689470725765
+"UnfiltEN_z","Sorafenib","single-agent",453,0.0709,0.131866001920177,"Resistant",0.36371423701008
+"Orig6_z","Olaparib","single-agent",135,0.1301,0.13263362892725,"Resistant",0.36371423701008
+"Orig6_z","Doramapimod (BIRB 796)","single-agent",421,0.0733,0.132959604699962,"Resistant",0.36371423701008
+"scDeconf_z","Gilteritinib","single-agent",252,-0.0948,0.133591746561215,"Sensitive",0.36371423701008
+"UnfiltEN_z","H-89","single-agent",384,0.0766,0.133920236537351,"Resistant",0.36371423701008
+"UnfiltEN_z","Lestaurtinib (CEP-701)","single-agent",80,-0.169,0.133953819865366,"Sensitive",0.36371423701008
+"LSC17_z","Birinapant","single-agent",78,-0.1711,0.134256933124526,"Sensitive",0.36371423701008
+"LSC17_z","KN93","single-agent",82,0.1643,0.1403173636352,"Resistant",0.378412437676828
+"scDeconf_z","A-674563","single-agent",427,-0.0709,0.143539022826893,"Sensitive",0.384308683869972
+"Orig6_z","AKT Inhibitor IV","single-agent",79,0.166,0.143793349837255,"Resistant",0.384308683869972
+"scDeconf_z","NVP-TAE684","single-agent",416,0.0716,0.145072791187955,"Resistant",0.385997247982236
+"scDeconf_z","Dovitinib (CHIR-258)","single-agent",421,-0.071,0.145783643781891,"Sensitive",0.386164674195588
+"scDeconf_z","MLN8054","single-agent",417,0.0711,0.147480817832963,"Resistant",0.38893171428516
+"scDeconf_z","Neratinib (HKI-272)","single-agent",418,-0.0707,0.149041156396165,"Sensitive",0.388996314540373
+"LSC17_z","Lovastatin","single-agent",120,0.1324,0.149394248809484,"Resistant",0.388996314540373
+"scDeconf_z","Masitinib (AB-1010)","single-agent",414,-0.071,0.149463349043197,"Sensitive",0.388996314540373
+"Orig6_z","Entrectinib","single-agent",195,-0.1006,0.16168716522093,"Sensitive",0.41898065422467
+"LSC17_z","Panobinostat","single-agent",259,0.0867,0.164042748008481,"Resistant",0.423244492697206
+"Orig6_z","AT7519","single-agent",413,0.0682,0.166321123255029,"Resistant",0.427273230431024
+"scDeconf_z","Sunitinib","single-agent",448,-0.0654,0.167230959587799,"Sensitive",0.427766746413425
+"LSC17_z","NVP-TAE684","single-agent",416,0.0677,0.168393976000916,"Resistant",0.427851796436202
+"LSC17_z","Pazopanib (GW786034)","single-agent",430,-0.0665,0.168699953292798,"Sensitive",0.427851796436202
+"Orig6_z","GSK-1838705A","single-agent",418,-0.067,0.171716525695906,"Sensitive",0.433656988621865
+"scDeconf_z","Tofacitinib (CP-690550)","single-agent",423,-0.0664,0.173013267287096,"Sensitive",0.435088216468814
+"Orig6_z","Axitinib (AG-013736)","single-agent",438,0.0646,0.177069270329351,"Resistant",0.443417164354172
+"LSC17_z","Artemisinin","single-agent",179,0.1009,0.178927826553651,"Resistant",0.444521055377427
+"UnfiltEN_z","GDC-0879","single-agent",421,0.0656,0.179231965923017,"Resistant",0.444521055377427
+"scDeconf_z","Lovastatin","single-agent",120,0.1226,0.18203462075182,"Resistant",0.444521055377427
+"UnfiltEN_z","AMPK Inhibitor","single-agent",81,0.1495,0.182822245965545,"Resistant",0.444521055377427
+"scDeconf_z","Ibrutinib (PCI-32765)","single-agent",401,-0.0666,0.182990450115357,"Sensitive",0.444521055377427
+"scDeconf_z","Saracatinib (AZD0530)","single-agent",415,-0.0653,0.184018534419554,"Sensitive",0.444521055377427
+"UnfiltEN_z","Cytarabine","single-agent",301,0.0767,0.184521527798542,"Resistant",0.444521055377427
+"LSC17_z","H-89","single-agent",384,0.0678,0.185174497164999,"Resistant",0.444521055377427
+"Orig6_z","PH-797804","single-agent",40,0.2137,0.185493058189033,"Resistant",0.444521055377427
+"scDeconf_z","RAF265 (CHIR-265)","single-agent",416,-0.065,0.185939819248557,"Sensitive",0.444521055377427
+"LSC17_z","Linifanib (ABT-869)","single-agent",420,-0.0646,0.186334373478346,"Sensitive",0.444521055377427
+"UnfiltEN_z","Lapatinib","single-agent",429,0.0639,0.186460174235498,"Resistant",0.444521055377427
+"scDeconf_z","JQ1","single-agent",320,-0.0737,0.188396064346294,"Sensitive",0.44734683008124
+"UnfiltEN_z","Crenolanib","single-agent",411,-0.0642,0.194180301597182,"Sensitive",0.459251824412383
+"LSC17_z","AKT Inhibitor IV","single-agent",79,0.1472,0.195323306656555,"Resistant",0.459304752323166
+"LSC17_z","GSK-1904529A","single-agent",417,0.0633,0.196917467852662,"Resistant",0.459304752323166
+"LSC17_z","PP242","single-agent",424,0.0627,0.197342195729419,"Resistant",0.459304752323166
+"Orig6_z","Crenolanib","single-agent",411,-0.0637,0.197545227810304,"Sensitive",0.459304752323166
+"scDeconf_z","PD173955","single-agent",419,-0.063,0.198055908300425,"Sensitive",0.459304752323166
+"scDeconf_z","OTX-015","single-agent",265,-0.079,0.199670380265265,"Sensitive",0.461254056736814
+"Orig6_z","Tozasertib (VX-680)","single-agent",424,-0.0621,0.201819152766806,"Sensitive",0.464417818722071
+"UnfiltEN_z","Dovitinib (CHIR-258)","single-agent",421,0.0617,0.206071835769717,"Resistant",0.470769387187183
+"UnfiltEN_z","SB-203580","single-agent",81,0.142,0.206159077274924,"Resistant",0.470769387187183
+"scDeconf_z","Idelalisib","single-agent",409,-0.0619,0.211224656519978,"Sensitive",0.480193647427604
+"scDeconf_z","TG101348","single-agent",81,-0.1402,0.212050556761538,"Sensitive",0.480193647427604
+"LSC17_z","Roscovitine (CYC-202)","single-agent",428,-0.0604,0.212703226377328,"Sensitive",0.480193647427604
+"Orig6_z","MGCD-265","single-agent",414,-0.0609,0.216600952442463,"Sensitive",0.48714780247437
+"Orig6_z","MK-2206","single-agent",414,0.0607,0.217452856514955,"Resistant",0.487225197304185
+"LSC17_z","Afatinib (BIBW-2992)","single-agent",426,-0.059,0.223944303692785,"Sensitive",0.497926731395772
+"scDeconf_z","Pazopanib (GW786034)","single-agent",430,-0.0587,0.224431995312601,"Sensitive",0.497926731395772
+"LSC17_z","JAK Inhibitor I","single-agent",414,-0.0598,0.224735387156817,"Sensitive",0.497926731395772
+"LSC17_z","PP2","single-agent",81,0.1358,0.22659639638194,"Resistant",0.500190563865319
+"LSC17_z","Dovitinib (CHIR-258)","single-agent",421,-0.0589,0.22795353266275,"Sensitive",0.501329540468632
+"scDeconf_z","PLX-4720","single-agent",83,-0.1328,0.231289179316127,"Sensitive",0.505208708285585
+"Orig6_z","SNS-032 (BMS-387032)","single-agent",423,0.0583,0.231412713694572,"Resistant",0.505208708285585
+"Orig6_z","PLX-4720","single-agent",83,0.1324,0.2329297615998,"Resistant",0.506664736910513
+"Orig6_z","Imatinib","single-agent",464,-0.0552,0.234954377505226,"Sensitive",0.508283259499015
+"UnfiltEN_z","Vatalanib (PTK787)","single-agent",418,0.0581,0.235868720672482,"Resistant",0.508283259499015
+"LSC17_z","Entrectinib","single-agent",195,-0.0852,0.236232320270515,"Sensitive",0.508283259499015
+"UnfiltEN_z","MLN120B","single-agent",418,-0.0578,0.23841941087713,"Sensitive",0.511143772959602
+"LSC17_z","AGI-5198","single-agent",276,0.0709,0.240285882134193,"Resistant",0.513298873663007
+"Orig6_z","JQ1","single-agent",320,0.0657,0.24145861240912,"Resistant",0.513961903556555
+"UnfiltEN_z","Artemisinin","single-agent",179,0.0875,0.244133990011526,"Resistant",0.517807324010212
+"LSC17_z","Ponatinib (AP24534)","single-agent",278,-0.0699,0.245707641876111,"Sensitive",0.519244417032069
+"UnfiltEN_z","PRT062607","single-agent",413,-0.0571,0.246553976543751,"Sensitive",0.519244417032069
+"scDeconf_z","AKT Inhibitor IV","single-agent",79,-0.1315,0.248013413169103,"Sensitive",0.520478852988681
+"scDeconf_z","SNS-032 (BMS-387032)","single-agent",423,-0.056,0.250675648628218,"Sensitive",0.524219952920765
+"UnfiltEN_z","KN93","single-agent",82,0.128,0.251654384274956,"Resistant",0.52442661897858
+"Orig6_z","Gefitinib","single-agent",429,-0.0552,0.253733729453476,"Sensitive",0.526777947282921
+"UnfiltEN_z","OTX-015","single-agent",265,0.0702,0.254550417478995,"Resistant",0.526777947282921
+"Orig6_z","DBZ","single-agent",337,-0.0619,0.257242161487485,"Sensitive",0.529740348634245
+"scDeconf_z","Lenvatinib","single-agent",315,-0.064,0.257759565610623,"Sensitive",0.529740348634245
+"scDeconf_z","MLN120B","single-agent",418,-0.0549,0.262316880141494,"Sensitive",0.53725381637227
+"Orig6_z","Baiclein","single-agent",40,0.1805,0.265079472663859,"Resistant",0.538281182681866
+"Orig6_z","Lestaurtinib (CEP-701)","single-agent",80,-0.1258,0.266235538274596,"Sensitive",0.538281182681866
+"LSC17_z","PI-103","single-agent",417,0.0545,0.266418555117682,"Resistant",0.538281182681866
+"Orig6_z","Azacytidine","single-agent",337,0.0607,0.266431122300588,"Resistant",0.538281182681866
+"scDeconf_z","PI-103","single-agent",417,-0.0543,0.268868648319582,"Sensitive",0.541370656751591
+"UnfiltEN_z","SB-202190","single-agent",81,0.124,0.270126411728523,"Resistant",0.542071856532658
+"Orig6_z","JNJ-7706621","single-agent",423,-0.0536,0.271340183211075,"Sensitive",0.542680366422151
+"Orig6_z","Artemisinin","single-agent",179,-0.0821,0.274820645347939,"Sensitive",0.545050336157278
+"UnfiltEN_z","PHT-427","single-agent",413,-0.0538,0.275013742091166,"Sensitive",0.545050336157278
+"LSC17_z","JNJ-38877605","single-agent",419,0.0534,0.275268710039162,"Resistant",0.545050336157278
+"UnfiltEN_z","Crizotinib (PF-2341066)","single-agent",432,0.0522,0.27943056437312,"Resistant",0.551458994590661
+"LSC17_z","PH-797804","single-agent",40,0.1747,0.281031970199377,"Resistant",0.552788957883923
+"LSC17_z","PHT-427","single-agent",413,-0.0528,0.284197901710675,"Sensitive",0.557177465195928
+"UnfiltEN_z","TG101348","single-agent",81,-0.1199,0.286175370402684,"Sensitive",0.559214822163934
+"scDeconf_z","BI-2536","single-agent",103,-0.1043,0.294355194693275,"Sensitive",0.573319268095399
+"Orig6_z","GSK690693","single-agent",412,0.0513,0.298953054749179,"Resistant",0.579450360548251
+"UnfiltEN_z","Ibrutinib (PCI-32765)","single-agent",401,0.0519,0.299447501759834,"Resistant",0.579450360548251
+"scDeconf_z","Vemurafenib (PLX-4032)","single-agent",329,0.0567,0.305589384559519,"Resistant",0.585967145096048
+"scDeconf_z","GSK-2879552","single-agent",77,0.1181,0.306364125734367,"Resistant",0.585967145096048
+"LSC17_z","CYT387","single-agent",421,0.0499,0.306623471230875,"Resistant",0.585967145096048
+"LSC17_z","Palbociclib","single-agent",268,0.0626,0.306880688772079,"Resistant",0.585967145096048
+"Orig6_z","Nutlin 3a","single-agent",295,0.0596,0.307883724734987,"Resistant",0.585967145096048
+"LSC17_z","Bay 11-7085","single-agent",315,0.0573,0.310284971582856,"Resistant",0.585967145096048
+"LSC17_z","JNK Inhibitor II","single-agent",78,0.1162,0.31110537511211,"Resistant",0.585967145096048
+"scDeconf_z","GW-2580","single-agent",406,-0.0504,0.311309735915836,"Sensitive",0.585967145096048
+"Orig6_z","PHT-427","single-agent",413,0.0499,0.312001417971671,"Resistant",0.585967145096048
+"UnfiltEN_z","A-674563","single-agent",427,0.049,0.31264689956467,"Resistant",0.585967145096048
+"LSC17_z","AT-101","single-agent",77,-0.115,0.31910540983083,"Sensitive",0.594366061102692
+"scDeconf_z","GDC-0879","single-agent",421,-0.0487,0.319284734782895,"Sensitive",0.594366061102692
+"UnfiltEN_z","BMS-345541","single-agent",427,0.0482,0.320210640899293,"Resistant",0.594366061102692
+"Orig6_z","p38 MAP Kinase Inhibitor","single-agent",81,0.1116,0.321117234354139,"Resistant",0.594366061102692
+"Orig6_z","Vandetanib (ZD6474)","single-agent",443,-0.0471,0.322339857318099,"Sensitive",0.594781903905842
+"scDeconf_z","XAV-939","single-agent",252,0.0624,0.323612918250465,"Resistant",0.595230890282971
+"UnfiltEN_z","Masitinib (AB-1010)","single-agent",414,-0.0484,0.325732094321292,"Sensitive",0.595230890282971
+"scDeconf_z","TG100-115","single-agent",417,-0.0482,0.32588019298244,"Sensitive",0.595230890282971
+"Orig6_z","Selumetinib (AZD6244)","single-agent",421,0.0479,0.32657802201767,"Resistant",0.595230890282971
+"LSC17_z","Venetoclax","single-agent",336,-0.0535,0.328370281122303,"Sensitive",0.596672827892966
+"scDeconf_z","S31-201","single-agent",375,0.0502,0.332056867651348,"Resistant",0.601537669058369
+"LSC17_z","Tivozanib (AV-951)","single-agent",414,0.0477,0.33313161103622,"Resistant",0.601655879326021
+"UnfiltEN_z","AT-101","single-agent",77,0.1113,0.335394892221487,"Resistant",0.603913461522677
+"UnfiltEN_z","Neratinib (HKI-272)","single-agent",418,0.0468,0.339452396757457,"Resistant",0.609378398998327
+"LSC17_z","Staurosporine","single-agent",84,-0.105,0.341684312010689,"Sensitive",0.609398332922772
+"Orig6_z","LY294002","single-agent",82,0.1062,0.34225029989072,"Resistant",0.609398332922772
+"UnfiltEN_z","Tivozanib (AV-951)","single-agent",414,-0.0468,0.342530942162968,"Sensitive",0.609398332922772
+"UnfiltEN_z","KN92","single-agent",81,0.1042,0.354469972770335,"Resistant",0.628762213604523
+"LSC17_z","BMS-345541","single-agent",427,0.0447,0.35701930270368,"Resistant",0.631405057600573
+"Orig6_z","Motesanib (AMG-706)","single-agent",416,-0.0449,0.361348420078564,"Sensitive",0.635750283683304
+"scDeconf_z","Vatalanib (PTK787)","single-agent",418,-0.0447,0.36160964122255,"Sensitive",0.635750283683304
+"Orig6_z","SB-203580","single-agent",81,0.1022,0.364090451838085,"Resistant",0.63822914498676
+"UnfiltEN_z","ABT-737","single-agent",221,-0.0607,0.369306963220591,"Sensitive",0.645474926919274
+"LSC17_z","Azacytidine","single-agent",337,0.0488,0.371994917682599,"Resistant",0.646664499892949
+"LSC17_z","Lenvatinib","single-agent",315,0.0505,0.372157589703493,"Resistant",0.646664499892949
+"Orig6_z","Ranolazine","single-agent",40,-0.1439,0.375567688372464,"Sensitive",0.650692855436014
+"UnfiltEN_z","p38 MAP Kinase Inhibitor","single-agent",81,0.0992,0.378217788077511,"Resistant",0.653384932446946
+"scDeconf_z","GSK-1904529A","single-agent",417,0.0431,0.379620111250431,"Resistant",0.653912099148141
+"Orig6_z","XMD 8-87","single-agent",40,0.1409,0.385825023331321,"Resistant",0.662569629593496
+"scDeconf_z","Erlotinib","single-agent",448,0.0409,0.387479945544012,"Resistant",0.662569629593496
+"LSC17_z","Indisulam","single-agent",107,-0.0843,0.387981209275386,"Sensitive",0.662569629593496
+"scDeconf_z","DBZ","single-agent",337,0.047,0.38978237198254,"Resistant",0.663743696290268
+"Orig6_z","AGI-6780","single-agent",274,0.052,0.391205040266919,"Resistant",0.664268387461778
+"scDeconf_z","Olaparib","single-agent",135,-0.074,0.393470496754972,"Sensitive",0.666217091096487
+"UnfiltEN_z","Regorafenib (BAY 73-4506)","single-agent",415,0.0417,0.396743377973951,"Resistant",0.669855674992846
+"UnfiltEN_z","Indisulam","single-agent",107,-0.0818,0.401964704441702,"Sensitive",0.676754135161735
+"LSC17_z","Bortezomib (Velcade)","single-agent",429,-0.0404,0.403694575250067,"Sensitive",0.677752019293071
+"scDeconf_z","VX-745","single-agent",423,-0.0405,0.405559627371724,"Sensitive",0.678970612116707
+"scDeconf_z","Lapatinib","single-agent",429,0.0401,0.407518130783968,"Resistant",0.680338392009089
+"scDeconf_z","Canertinib (CI-1033)","single-agent",420,0.0401,0.412046567554677,"Resistant",0.685744685793601
+"LSC17_z","A-674563","single-agent",427,0.0396,0.414172440697699,"Resistant",0.685744685793601
+"Orig6_z","AMPK Inhibitor","single-agent",81,0.092,0.414208199472645,"Resistant",0.685744685793601
+"UnfiltEN_z","CYT387","single-agent",421,0.0398,0.415594935860117,"Resistant",0.686134575547451
+"Orig6_z","Cabozantinib","single-agent",415,-0.0399,0.417725796209046,"Sensitive",0.687747443482297
+"LSC17_z","MGCD-265","single-agent",414,-0.0398,0.419388246395928,"Sensitive",0.688582354964113
+"Orig6_z","Entospletinib (GS-9973)","single-agent",285,-0.0476,0.423482729173842,"Sensitive",0.69339479831761
+"Orig6_z","Tivozanib (AV-951)","single-agent",414,-0.0391,0.427290616943448,"Sensitive",0.697712897803548
+"scDeconf_z","CYT387","single-agent",421,-0.0382,0.434024740004782,"Sensitive",0.704878101807565
+"UnfiltEN_z","Lovastatin","single-agent",120,0.0721,0.434044066045933,"Resistant",0.704878101807565
+"Orig6_z","Roscovitine (CYC-202)","single-agent",428,-0.0375,0.43899785449599,"Sensitive",0.710985655651115
+"scDeconf_z","JNJ-7706621","single-agent",423,-0.0375,0.442219428028473,"Sensitive",0.714262273997208
+"LSC17_z","Erlotinib","single-agent",448,0.0361,0.445963747738596,"Resistant",0.71719740458885
+"UnfiltEN_z","Ponatinib (AP24534)","single-agent",278,-0.0458,0.447210381128854,"Sensitive",0.71719740458885
+"Orig6_z","KN93","single-agent",82,0.0848,0.448793286694263,"Resistant",0.71719740458885
+"scDeconf_z","SB-202190","single-agent",81,0.0853,0.448850053543022,"Resistant",0.71719740458885
+"UnfiltEN_z","Afatinib (BIBW-2992)","single-agent",426,0.0363,0.455053501224431,"Resistant",0.725165472539467
+"LSC17_z","SR9011","single-agent",240,-0.0475,0.464196107191246,"Sensitive",0.737153116101577
+"Orig6_z","Palbociclib","single-agent",268,0.0448,0.465049616869451,"Resistant",0.737153116101577
+"Orig6_z","Idelalisib","single-agent",409,0.0357,0.471367986910117,"Resistant",0.740670015333579
+"Orig6_z","NVP-ADW742","single-agent",410,-0.0356,0.471894000879627,"Sensitive",0.740670015333579
+"Orig6_z","PRT062607","single-agent",413,0.0354,0.47332935710032,"Resistant",0.740670015333579
+"scDeconf_z","AMPK Inhibitor","single-agent",81,0.0805,0.474798508048767,"Resistant",0.740670015333579
+"UnfiltEN_z","Go6976","single-agent",81,-0.0805,0.475171406702627,"Sensitive",0.740670015333579
+"Orig6_z","AGI-5198","single-agent",276,0.043,0.476459973814601,"Resistant",0.740670015333579
+"scDeconf_z","Midostaurin","single-agent",429,-0.0343,0.478479087684247,"Sensitive",0.740670015333579
+"LSC17_z","Gilteritinib","single-agent",252,-0.0448,0.478571097354769,"Sensitive",0.740670015333579
+"LSC17_z","Trametinib (GSK1120212)","single-agent",446,-0.0336,0.47968494518235,"Sensitive",0.740670015333579
+"Orig6_z","Bay 11-7085","single-agent",315,0.04,0.479695681071748,"Resistant",0.740670015333579
+"scDeconf_z","SR9011","single-agent",240,0.0456,0.482399936123414,"Resistant",0.742920831859314
+"Orig6_z","Ibrutinib (PCI-32765)","single-agent",401,0.0351,0.483839267396538,"Resistant",0.743217018990558
+"UnfiltEN_z","TG100-115","single-agent",417,0.0341,0.487289122115705,"Resistant",0.745979444168928
+"UnfiltEN_z","GW-2580","single-agent",406,0.0345,0.488140911452822,"Resistant",0.745979444168928
+"LSC17_z","PD173955","single-agent",419,-0.0334,0.494818841985934,"Sensitive",0.751656503382917
+"Orig6_z","SR9011","single-agent",240,0.0441,0.496539340181027,"Resistant",0.751656503382917
+"scDeconf_z","Afatinib (BIBW-2992)","single-agent",426,-0.033,0.497435352990721,"Sensitive",0.751656503382917
+"LSC17_z","Crenolanib","single-agent",411,-0.0334,0.499995358898852,"Sensitive",0.751656503382917
+"Orig6_z","Staurosporine","single-agent",84,0.0746,0.500177569574835,"Resistant",0.751656503382917
+"Orig6_z","Nilotinib","single-agent",435,0.0324,0.500668336719442,"Resistant",0.751656503382917
+"UnfiltEN_z","Volasertib (BI-6727)","single-agent",322,0.0376,0.501885143012199,"Resistant",0.751656503382917
+"UnfiltEN_z","Lenvatinib","single-agent",315,0.038,0.50194511467517,"Resistant",0.751656503382917
+"UnfiltEN_z","Baiclein","single-agent",40,0.1084,0.50536815484435,"Resistant",0.753519640063684
+"LSC17_z","XMD 8-87","single-agent",40,0.1081,0.506847688874387,"Resistant",0.753519640063684
+"UnfiltEN_z","Tandutinib (MLN518)","single-agent",79,-0.0758,0.506982173935465,"Sensitive",0.753519640063684
+"LSC17_z","Alisertib (MLN8237)","single-agent",425,-0.0318,0.51343626169423,"Sensitive",0.761213960123784
+"LSC17_z","NVP-ADW742","single-agent",410,-0.0321,0.517424069219799,"Sensitive",0.765222692940447
+"scDeconf_z","Lestaurtinib (CEP-701)","single-agent",80,-0.0723,0.5236842398305,"Sensitive",0.772563878561826
+"LSC17_z","Vatalanib (PTK787)","single-agent",418,0.0311,0.526611094847649,"Resistant",0.774963487726417
+"UnfiltEN_z","Vargetef","single-agent",418,0.0309,0.528600286835654,"Resistant",0.775974805305541
+"Orig6_z","AZD1152-HQPA (AZD2811)","single-agent",421,-0.0306,0.530717279184385,"Sensitive",0.777168300722097
+"scDeconf_z","KN93","single-agent",82,0.0696,0.534565034386815,"Resistant",0.780884216898387
+"LSC17_z","AZD1152-HQPA (AZD2811)","single-agent",421,-0.0302,0.536347858074781,"Sensitive",0.781572917879143
+"UnfiltEN_z","BLZ945","single-agent",40,0.0996,0.540784493200877,"Resistant",0.786115994994446
+"scDeconf_z","Tozasertib (VX-680)","single-agent",424,-0.0295,0.544045664942171,"Sensitive",0.788321654627504
+"Orig6_z","KI20227","single-agent",375,-0.0312,0.546410615886229,"Sensitive",0.788321654627504
+"UnfiltEN_z","Gefitinib","single-agent",429,0.0292,0.546684760559372,"Resistant",0.788321654627504
+"LSC17_z","Vargetef","single-agent",418,-0.0295,0.54759255875132,"Sensitive",0.788321654627504
+"Orig6_z","Cediranib (AZD2171)","single-agent",420,0.0289,0.555042300427636,"Resistant",0.797120990493665
+"Orig6_z","SGX-523","single-agent",418,0.0288,0.557756899788545,"Resistant",0.799094019889358
+"LSC17_z","Selumetinib (AZD6244)","single-agent",421,-0.0284,0.561731356574782,"Sensitive",0.80285824584789
+"scDeconf_z","XMD 8-87","single-agent",40,-0.0936,0.565561945608923,"Sensitive",0.806399329145737
+"Orig6_z","Alisertib (MLN8237)","single-agent",425,-0.0274,0.57319216125844,"Sensitive",0.81201105702243
+"UnfiltEN_z","PLX-4720","single-agent",83,0.0627,0.573633074310169,"Resistant",0.81201105702243
+"Orig6_z","AT-101","single-agent",77,-0.0651,0.573815251625738,"Sensitive",0.81201105702243
+"Orig6_z","Gilteritinib","single-agent",252,-0.0354,0.575425173621028,"Sensitive",0.81201105702243
+"UnfiltEN_z","Cabozantinib","single-agent",415,-0.0275,0.576309860940416,"Sensitive",0.81201105702243
+"LSC17_z","Ruxolitinib (INCB018424)","single-agent",413,-0.0268,0.586454702276993,"Sensitive",0.82435613810634
+"scDeconf_z","Ranolazine","single-agent",40,0.086,0.597564220445618,"Resistant",0.836754417788465
+"LSC17_z","Imatinib","single-agent",464,0.0243,0.600901329106747,"Resistant",0.836754417788465
+"LSC17_z","MK-2206","single-agent",414,0.0257,0.602092230327689,"Resistant",0.836754417788465
+"Orig6_z","GW-2580","single-agent",406,-0.0258,0.603568196224646,"Sensitive",0.836754417788465
+"LSC17_z","Bosutinib (SKI-606)","single-agent",421,-0.0254,0.603960908903644,"Sensitive",0.836754417788465
+"scDeconf_z","Artemisinin","single-agent",179,0.039,0.604299218139903,"Resistant",0.836754417788465
+"Orig6_z","GSK-1904529A","single-agent",417,0.0253,0.606498483012959,"Resistant",0.836754417788465
+"Orig6_z","JNJ-38877605","single-agent",419,-0.0251,0.607898575959013,"Sensitive",0.836754417788465
+"Orig6_z","Venetoclax","single-agent",336,0.0281,0.607992105251274,"Resistant",0.836754417788465
+"Orig6_z","NF-kB Activation Inhibitor","single-agent",408,-0.0253,0.610518014507247,"Sensitive",0.836754417788465
+"scDeconf_z","Quizartinib (AC220)","single-agent",424,-0.0247,0.61267436147506,"Sensitive",0.836754417788465
+"Orig6_z","Lovastatin","single-agent",120,-0.0462,0.616024208440535,"Sensitive",0.836754417788465
+"LSC17_z","KW-2449","single-agent",414,-0.0247,0.6161200186454,"Sensitive",0.836754417788465
+"LSC17_z","Tandutinib (MLN518)","single-agent",79,0.0572,0.616841080421668,"Resistant",0.836754417788465
+"Orig6_z","Bortezomib (Velcade)","single-agent",429,-0.0242,0.617019018023521,"Sensitive",0.836754417788465
+"Orig6_z","Ponatinib (AP24534)","single-agent",278,-0.0301,0.61773816078343,"Sensitive",0.836754417788465
+"scDeconf_z","BMS-345541","single-agent",427,0.024,0.620982126070017,"Resistant",0.839241149972177
+"scDeconf_z","Go6976","single-agent",81,-0.055,0.625978479902287,"Sensitive",0.843512089895823
+"LSC17_z","Tozasertib (VX-680)","single-agent",424,-0.0237,0.626972912456124,"Sensitive",0.843512089895823
+"Orig6_z","Ruxolitinib (INCB018424)","single-agent",413,-0.0237,0.631517257029111,"Sensitive",0.846281728917718
+"LSC17_z","Nutlin 3a","single-agent",295,0.0279,0.633633619280323,"Resistant",0.846281728917718
+"scDeconf_z","Selinexor","single-agent",219,-0.0323,0.634850919070336,"Sensitive",0.846281728917718
+"Orig6_z","Masitinib (AB-1010)","single-agent",414,0.0234,0.635486200364782,"Resistant",0.846281728917718
+"Orig6_z","Vismodegib (GDC-0449)","single-agent",423,-0.023,0.636456569429475,"Sensitive",0.846281728917718
+"LSC17_z","SU11274","single-agent",372,0.0245,0.637551168261838,"Resistant",0.846281728917718
+"Orig6_z","XAV-939","single-agent",252,0.0297,0.63903564749605,"Resistant",0.846367213128102
+"scDeconf_z","Bay 11-7085","single-agent",315,0.0264,0.641041228930728,"Resistant",0.847140958853024
+"Orig6_z","JNK Inhibitor II","single-agent",78,-0.0534,0.642708123717584,"Sensitive",0.847464694105487
+"scDeconf_z","LY294002","single-agent",82,-0.0512,0.647893355966336,"Sensitive",0.849258683396685
+"scDeconf_z","Alisertib (MLN8237)","single-agent",425,0.0216,0.656437437133338,"Resistant",0.849258683396685
+"LSC17_z","AMPK Inhibitor","single-agent",81,0.0501,0.657126034117,"Resistant",0.849258683396685
+"scDeconf_z","SU11274","single-agent",372,0.023,0.658318317038682,"Resistant",0.849258683396685
+"UnfiltEN_z","AKT Inhibitor IV","single-agent",79,-0.0505,0.658740242908403,"Sensitive",0.849258683396685
+"UnfiltEN_z","XMD 8-87","single-agent",40,0.0719,0.659484181538281,"Resistant",0.849258683396685
+"UnfiltEN_z","Tofacitinib (CP-690550)","single-agent",423,-0.0215,0.659876880695956,"Sensitive",0.849258683396685
+"scDeconf_z","Indisulam","single-agent",107,0.0429,0.660852639885135,"Resistant",0.849258683396685
+"UnfiltEN_z","Entospletinib (GS-9973)","single-agent",285,0.0261,0.661138308589832,"Resistant",0.849258683396685
+"LSC17_z","GDC-0941","single-agent",393,0.022,0.663071388826279,"Resistant",0.849258683396685
+"Orig6_z","Birinapant","single-agent",78,-0.05,0.663831874077798,"Sensitive",0.849258683396685
+"LSC17_z","INK-128","single-agent",424,0.0212,0.663924435254788,"Resistant",0.849258683396685
+"LSC17_z","Saracatinib (AZD0530)","single-agent",415,0.0214,0.664192631010972,"Resistant",0.849258683396685
+"Orig6_z","Vatalanib (PTK787)","single-agent",418,-0.0211,0.666549268837776,"Sensitive",0.849258683396685
+"Orig6_z","BEZ235","single-agent",414,0.0212,0.666797556704139,"Resistant",0.849258683396685
+"Orig6_z","A-674563","single-agent",427,0.0208,0.668172526087539,"Resistant",0.849258683396685
+"LSC17_z","CI-1040 (PD184352)","single-agent",426,0.0208,0.668292487437995,"Resistant",0.849258683396685
+"scDeconf_z","Entospletinib (GS-9973)","single-agent",285,-0.025,0.674032514458373,"Sensitive",0.854730592802532
+"Orig6_z","Canertinib (CI-1033)","single-agent",420,0.0204,0.676488898567488,"Resistant",0.856024168887947
+"UnfiltEN_z","Ranolazine","single-agent",40,0.0661,0.685496078150539,"Resistant",0.865584030885003
+"LSC17_z","NF-kB Activation Inhibitor","single-agent",408,0.02,0.687843039240198,"Resistant",0.866711313714921
+"Orig6_z","JAK Inhibitor I","single-agent",414,-0.0196,0.690629237922818,"Sensitive",0.868386130383966
+"LSC17_z","DBZ","single-agent",337,0.0214,0.695847168060189,"Resistant",0.873105078239732
+"scDeconf_z","SB-203580","single-agent",81,0.0436,0.69922781768326,"Resistant",0.875503738107611
+"scDeconf_z","Roscovitine (CYC-202)","single-agent",428,-0.0185,0.702591594279889,"Sensitive",0.877871258261664
+"LSC17_z","LY294002","single-agent",82,0.0418,0.709509534097672,"Resistant",0.884660423268226
+"Orig6_z","CI-1040 (PD184352)","single-agent",426,0.0179,0.712889689577143,"Resistant",0.887019321478032
+"Orig6_z","Vemurafenib (PLX-4032)","single-agent",329,-0.0199,0.718815404934873,"Sensitive",0.891238054608994
+"UnfiltEN_z","PI-103","single-agent",417,-0.0177,0.719270980313634,"Sensitive",0.891238054608994
+"scDeconf_z","JNK Inhibitor II","single-agent",78,0.0408,0.722708229517907,"Resistant",0.893639221561561
+"LSC17_z","MLN8054","single-agent",417,0.0168,0.73201762139539,"Resistant",0.903193084587898
+"UnfiltEN_z","DBZ","single-agent",337,0.0186,0.73399936616579,"Resistant",0.903193084587898
+"LSC17_z","Midostaurin","single-agent",429,-0.0162,0.73851620426832,"Sensitive",0.903193084587898
+"scDeconf_z","LY-333531","single-agent",385,-0.017,0.738788220305059,"Sensitive",0.903193084587898
+"Orig6_z","Volasertib (BI-6727)","single-agent",322,-0.0186,0.739484015973607,"Sensitive",0.903193084587898
+"Orig6_z","Tandutinib (MLN518)","single-agent",79,0.038,0.739527223622306,"Resistant",0.903193084587898
+"Orig6_z","NVP-TAE684","single-agent",416,-0.0162,0.742221337860935,"Sensitive",0.904629687863226
+"Orig6_z","Sorafenib","single-agent",453,-0.0152,0.746643898542157,"Sensitive",0.906840118871711
+"LSC17_z","Nilotinib","single-agent",435,0.0155,0.747078017392635,"Resistant",0.906840118871711
+"UnfiltEN_z","Olaparib","single-agent",135,-0.0277,0.749935345743567,"Sensitive",0.908458264356029
+"UnfiltEN_z","LY294002","single-agent",82,0.0354,0.752023200235719,"Resistant",0.90846851687079
+"Orig6_z","SB-202190","single-agent",81,0.0354,0.753791536274335,"Resistant",0.90846851687079
+"scDeconf_z","Imatinib","single-agent",464,-0.0145,0.755586207552938,"Sensitive",0.90846851687079
+"LSC17_z","PHA-665752","single-agent",417,-0.0151,0.758083479391317,"Sensitive",0.90846851687079
+"UnfiltEN_z","Quizartinib (AC220)","single-agent",424,-0.015,0.758179892527891,"Sensitive",0.90846851687079
+"Orig6_z","Cytarabine","single-agent",301,0.0177,0.759089465439015,"Resistant",0.90846851687079
+"Orig6_z","SU11274","single-agent",372,-0.0157,0.762740303791669,"Sensitive",0.910696953501242
+"scDeconf_z","H-89","single-agent",384,0.0153,0.765117841218274,"Resistant",0.910696953501242
+"UnfiltEN_z","Doramapimod (BIRB 796)","single-agent",421,-0.0145,0.76724255787817,"Sensitive",0.910696953501242
+"LSC17_z","Sunitinib","single-agent",448,-0.014,0.768313439067417,"Sensitive",0.910696953501242
+"LSC17_z","Go6976","single-agent",81,-0.0332,0.768591556394504,"Sensitive",0.910696953501242
+"LSC17_z","Cabozantinib","single-agent",415,-0.0141,0.774902527696219,"Sensitive",0.916352989101084
+"LSC17_z","Cediranib (AZD2171)","single-agent",420,-0.0139,0.777149034797414,"Sensitive",0.917189751958928
+"UnfiltEN_z","JQ1","single-agent",320,-0.0155,0.782353388908848,"Sensitive",0.920996463696563
+"LSC17_z","Ranolazine","single-agent",40,-0.0449,0.783465112574089,"Sensitive",0.920996463696563
+"scDeconf_z","PH-797804","single-agent",40,0.0439,0.787938645018963,"Resistant",0.923721100219401
+"Orig6_z","GSK-2879552","single-agent",77,0.031,0.788882617469253,"Resistant",0.923721100219401
+"LSC17_z","Selinexor","single-agent",219,-0.0178,0.793217877044293,"Sensitive",0.92697618572235
+"LSC17_z","Sorafenib","single-agent",453,-0.0121,0.797215294682177,"Sensitive",0.929824492427744
+"scDeconf_z","Tandutinib (MLN518)","single-agent",79,-0.029,0.799942666770439,"Sensitive",0.930029875161523
+"Orig6_z","GDC-0941","single-agent",393,0.0128,0.800512291875607,"Resistant",0.930029875161523
+"UnfiltEN_z","JNJ-7706621","single-agent",423,-0.0121,0.80396677711118,"Sensitive",0.930391117469912
+"UnfiltEN_z","PH-797804","single-agent",40,0.04,0.806589556031737,"Resistant",0.930391117469912
+"Orig6_z","TG101348","single-agent",81,0.0275,0.807262191376614,"Resistant",0.930391117469912
+"scDeconf_z","AZD1152-HQPA (AZD2811)","single-agent",421,0.0119,0.807458395949786,"Resistant",0.930391117469912
+"Orig6_z","S31-201","single-agent",375,0.0125,0.809440607731905,"Resistant",0.930391117469912
+"LSC17_z","Gefitinib","single-agent",429,0.0116,0.810248477830782,"Resistant",0.930391117469912
+"LSC17_z","Flavopiridol","single-agent",417,-0.0117,0.811784752123237,"Sensitive",0.930391117469912
+"scDeconf_z","Azacytidine","single-agent",337,-0.0129,0.813311698325208,"Sensitive",0.930391117469912
+"scDeconf_z","Volasertib (BI-6727)","single-agent",322,0.013,0.815752204494545,"Resistant",0.931395237315611
+"scDeconf_z","GSK690693","single-agent",412,0.0112,0.820540425256056,"Resistant",0.933613078076395
+"UnfiltEN_z","Sunitinib","single-agent",448,0.0107,0.820827605557099,"Resistant",0.933613078076395
+"scDeconf_z","BLZ945","single-agent",40,-0.036,0.825346650671873,"Sensitive",0.936894532760341
+"scDeconf_z","p38 MAP Kinase Inhibitor","single-agent",81,0.0247,0.826856584281778,"Resistant",0.936894532760341
+"scDeconf_z","SGX-523","single-agent",418,-0.0106,0.829276213953543,"Sensitive",0.937853175552774
+"LSC17_z","AGI-6780","single-agent",274,-0.0126,0.834890075740694,"Sensitive",0.939282222689855
+"LSC17_z","Canertinib (CI-1033)","single-agent",420,0.0101,0.836527724286924,"Resistant",0.939282222689855
+"LSC17_z","GSK-2879552","single-agent",77,0.0236,0.838387927909968,"Resistant",0.939282222689855
+"Orig6_z","PP2","single-agent",81,0.023,0.838414711481641,"Resistant",0.939282222689855
+"LSC17_z","Lestaurtinib (CEP-701)","single-agent",80,-0.0232,0.838419702132555,"Sensitive",0.939282222689855
+"Orig6_z","Lenalidomide","single-agent",239,-0.0131,0.840860399194923,"Sensitive",0.940249151820214
+"Orig6_z","INK-128","single-agent",424,0.0095,0.844580494445104,"Resistant",0.941742239576318
+"scDeconf_z","Nutlin 3a","single-agent",295,0.0114,0.845355869418339,"Resistant",0.941742239576318
+"scDeconf_z","KW-2449","single-agent",414,-0.0093,0.850283165449707,"Sensitive",0.943948588874571
+"Orig6_z","BLZ945","single-agent",40,-0.0308,0.850504013801417,"Sensitive",0.943948588874571
+"Orig6_z","H-89","single-agent",384,0.0093,0.855917886383044,"Resistant",0.94769460949872
+"Orig6_z","PI-103","single-agent",417,0.0088,0.857392534504133,"Resistant",0.94769460949872
+"UnfiltEN_z","PP242","single-agent",424,-0.0086,0.859299204621962,"Sensitive",0.94769460949872
+"LSC17_z","JNJ-7706621","single-agent",423,-0.0086,0.860538142830027,"Sensitive",0.94769460949872
+"scDeconf_z","Vandetanib (ZD6474)","single-agent",443,0.0081,0.864664474707677,"Resistant",0.94769460949872
+"scDeconf_z","AT-101","single-agent",77,0.0197,0.864671480212348,"Resistant",0.94769460949872
+"LSC17_z","KI20227","single-agent",375,-0.0087,0.866094459604164,"Sensitive",0.94769460949872
+"UnfiltEN_z","Imatinib","single-agent",464,0.0077,0.867913094950282,"Resistant",0.94769460949872
+"LSC17_z","Volasertib (BI-6727)","single-agent",322,0.0092,0.868701361407728,"Resistant",0.94769460949872
+"LSC17_z","Regorafenib (BAY 73-4506)","single-agent",415,0.008,0.870481169879114,"Resistant",0.94769460949872
+"Orig6_z","Regorafenib (BAY 73-4506)","single-agent",415,-0.0079,0.873196432619488,"Sensitive",0.94769460949872
+"scDeconf_z","AGI-6780","single-agent",274,-0.0096,0.874325001598052,"Sensitive",0.94769460949872
+"LSC17_z","Entospletinib (GS-9973)","single-agent",285,-0.0094,0.874550394671637,"Sensitive",0.94769460949872
+"UnfiltEN_z","Selinexor","single-agent",219,-0.0101,0.881296785161176,"Sensitive",0.950242815876201
+"Orig6_z","CHIR-99021","single-agent",423,0.0072,0.882298733572931,"Resistant",0.950242815876201
+"Orig6_z","ABT-737","single-agent",221,-0.0098,0.884581423540485,"Sensitive",0.950242815876201
+"UnfiltEN_z","VX-745","single-agent",423,0.0069,0.886733187579087,"Resistant",0.950242815876201
+"UnfiltEN_z","Gilteritinib","single-agent",252,-0.009,0.887470854390011,"Sensitive",0.950242815876201
+"UnfiltEN_z","Pazopanib (GW786034)","single-agent",430,-0.0068,0.888525076819968,"Sensitive",0.950242815876201
+"scDeconf_z","AGI-5198","single-agent",276,0.0082,0.892071785731359,"Resistant",0.950242815876201
+"Orig6_z","Crizotinib (PF-2341066)","single-agent",432,0.0065,0.892728476998731,"Resistant",0.950242815876201
+"LSC17_z","Vandetanib (ZD6474)","single-agent",443,0.0064,0.893108322261027,"Resistant",0.950242815876201
+"Orig6_z","Erlotinib","single-agent",448,0.0063,0.89406493568095,"Resistant",0.950242815876201
+"UnfiltEN_z","BEZ235","single-agent",414,0.0065,0.895293666642679,"Resistant",0.950242815876201
+"Orig6_z","Lenvatinib","single-agent",315,0.0074,0.896034333091317,"Resistant",0.950242815876201
+"scDeconf_z","Baiclein","single-agent",40,-0.0197,0.903883641110552,"Sensitive",0.956091483268661
+"Orig6_z","MLN8054","single-agent",417,0.0059,0.904757712354907,"Resistant",0.956091483268661
+"Orig6_z","PP242","single-agent",424,-0.0054,0.91111073663669,"Sensitive",0.960100173144737
+"UnfiltEN_z","Midostaurin","single-agent",429,0.0054,0.911772983221345,"Resistant",0.960100173144737
+"Orig6_z","Foretinib (XL880)","single-agent",419,-0.005,0.918119994549544,"Sensitive",0.965078512789291
+"Orig6_z","Lapatinib","single-agent",429,0.0048,0.920928854384935,"Resistant",0.965251910764129
+"Orig6_z","Pelitinib (EKB-569)","single-agent",417,-0.0048,0.922947973059864,"Sensitive",0.965251910764129
+"Orig6_z","Linifanib (ABT-869)","single-agent",420,-0.0047,0.923143605932137,"Sensitive",0.965251910764129
+"UnfiltEN_z","JNK Inhibitor II","single-agent",78,0.0109,0.924799390584889,"Resistant",0.965289731678798
+"LSC17_z","Quizartinib (AC220)","single-agent",424,-0.0044,0.927778732492074,"Sensitive",0.966633809169341
+"Orig6_z","CYT387","single-agent",421,-0.0043,0.929330826600726,"Sensitive",0.966633809169341
+"Orig6_z","KU-55933","single-agent",419,-0.0042,0.930973707278798,"Sensitive",0.966655626373107
+"LSC17_z","JQ1","single-agent",320,-0.0043,0.938252235819544,"Sensitive",0.970361414325003
+"UnfiltEN_z","Tozasertib (VX-680)","single-agent",424,-0.0036,0.940797170010531,"Sensitive",0.970361414325003
+"Orig6_z","Trametinib (GSK1120212)","single-agent",446,-0.0035,0.941839839918179,"Sensitive",0.970361414325003
+"Orig6_z","MLN120B","single-agent",418,-0.0035,0.942454984600771,"Sensitive",0.970361414325003
+"UnfiltEN_z","BI-2536","single-agent",103,0.0072,0.942683320292243,"Resistant",0.970361414325003
+"UnfiltEN_z","Foretinib (XL880)","single-agent",419,-0.0033,0.946187901119275,"Sensitive",0.972289636322565
+"scDeconf_z","KN92","single-agent",81,0.0072,0.949105227597429,"Resistant",0.97360880490201
+"scDeconf_z","Vargetef","single-agent",418,0.0027,0.956558144134244,"Resistant",0.977396215259283
+"UnfiltEN_z","MGCD-265","single-agent",414,0.0026,0.957211860487267,"Resistant",0.977396215259283
+"Orig6_z","BMS-345541","single-agent",427,-0.0025,0.958649733388942,"Sensitive",0.977396215259283
+"LSC17_z","Foretinib (XL880)","single-agent",419,0.0025,0.9594146708335,"Resistant",0.977396215259283
+"LSC17_z","JNJ-28312141","single-agent",294,0.0029,0.960996949902583,"Resistant",0.977396215259283
+"Orig6_z","AZD1480","single-agent",421,-0.0021,0.965027706385983,"Sensitive",0.979470707497258
+"LSC17_z","TG101348","single-agent",81,-0.0048,0.966323449678502,"Sensitive",0.979470707497258
+"Orig6_z","Flavopiridol","single-agent",417,-0.0017,0.973032023753108,"Sensitive",0.98331834150909
+"LSC17_z","BLZ945","single-agent",40,0.0054,0.973419163574435,"Resistant",0.98331834150909
+"UnfiltEN_z","Idelalisib","single-agent",409,0.0012,0.981433191671736,"Resistant",0.989736348961683
+"scDeconf_z","JNJ-38877605","single-agent",419,-9e-04,0.985637751337881,"Sensitive",0.992297465873948
+"scDeconf_z","Crizotinib (PF-2341066)","single-agent",432,-6e-04,0.990347247797798,"Sensitive",0.995357436235223
+"Orig6_z","Go6976","single-agent",81,-8e-04,0.994092965401282,"Sensitive",0.997440079762903
+"scDeconf_z","Gefitinib","single-agent",429,-1e-04,0.998943124617462,"Sensitive",0.999843979037412
+"scDeconf_z","BEZ235","single-agent",414,0,0.999843979037412,"Sensitive",0.999843979037412

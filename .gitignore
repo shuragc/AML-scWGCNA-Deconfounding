@@ -1,0 +1,31 @@
+# Local environment & credentials
+.Renviron
+.Rprofile
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Large raw / intermediate single-cell data (download from Zenodo/GEO)
+data/raw_sc/
+data/external/
+data/processed/metacells/
+data/processed/pseudobulk/
+data/processed/ucell_scores/
+data/processed/*.rds
+!data/processed/fig6_survival_objects.rds
+!data/processed/fig7_blood_advances_clinical.rds
+
+# Generated figure outputs (regenerated via run_reproduce_figures.R)
+results/figures/*.pdf
+results/figures/*.png
+results/figures/supplementary/*.pdf
+results/figures/supplementary/*.png
+permutedStats-*.RData
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*

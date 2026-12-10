@@ -1,0 +1,19 @@
+"model_spec","term","hr","ci95_lo","ci95_hi","z","p_val","c_index","n"
+"scDeconf + Age + ELN","scDeconf_z",1.187,1.035,1.361,2.459,0.0139385149993528,0.6796,403
+"scDeconf + Age + ELN","Age",1.029,1.02,1.038,6.4,1.55221560021789e-10,0.6796,403
+"scDeconf + Age + ELN","ELN_3grpIntermediate",1.912,1.284,2.848,3.19,0.00142399808362771,0.6796,403
+"scDeconf + Age + ELN","ELN_3grpAdverse",2.149,1.44,3.205,3.749,0.000177891547736689,0.6796,403
+"Orig6 + Age + ELN","Orig6_z",0.931,0.814,1.064,-1.05,0.293554252588009,0.6734,403
+"Orig6 + Age + ELN","Age",1.029,1.02,1.038,6.45,1.11489734492292e-10,0.6734,403
+"Orig6 + Age + ELN","ELN_3grpIntermediate",1.922,1.289,2.866,3.207,0.00133903625072898,0.6734,403
+"Orig6 + Age + ELN","ELN_3grpAdverse",2.389,1.578,3.616,4.116,3.85059301977114e-05,0.6734,403
+"HeadToHead: scDeconf + Orig6 + Age + ELN","scDeconf_z",1.18,1.021,1.365,2.234,0.0254544284701485,0.6798,403
+"HeadToHead: scDeconf + Orig6 + Age + ELN","Orig6_z",0.984,0.852,1.136,-0.221,0.824759078732142,0.6798,403
+"HeadToHead: scDeconf + Orig6 + Age + ELN","Age",1.029,1.02,1.038,6.411,1.44299528588864e-10,0.6798,403
+"HeadToHead: scDeconf + Orig6 + Age + ELN","ELN_3grpIntermediate",1.919,1.287,2.861,3.198,0.00138618666698221,0.6798,403
+"HeadToHead: scDeconf + Orig6 + Age + ELN","ELN_3grpAdverse",2.182,1.43,3.328,3.621,0.000293040700691558,0.6798,403
+"scDeconf + LSC17 + Age + ELN","scDeconf_z",1.18,1.027,1.355,2.339,0.0193291743155831,0.678,403
+"scDeconf + LSC17 + Age + ELN","LSC17_z",1.047,0.901,1.216,0.594,0.55227599120578,0.678,403
+"scDeconf + LSC17 + Age + ELN","Age",1.029,1.02,1.038,6.385,1.71486422256715e-10,0.678,403
+"scDeconf + LSC17 + Age + ELN","ELN_3grpIntermediate",1.85,1.224,2.797,2.919,0.00351655867096062,0.678,403
+"scDeconf + LSC17 + Age + ELN","ELN_3grpAdverse",2.044,1.326,3.151,3.236,0.0012101528706319,0.678,403

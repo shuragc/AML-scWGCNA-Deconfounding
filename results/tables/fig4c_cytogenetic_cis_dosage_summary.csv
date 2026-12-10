@@ -1,0 +1,5 @@
+"cytogenetic_abnormality","target_locus","expected_dosage","n_pos","n_neg","n_cis_genes","median_cis_log2FC","mean_cis_log2FC","pct_cis_down","median_trans_log2FC","cis_vs_trans_wilcox_p"
+"del5_5q","chr5q","Loss",15,91,505,-0.1149,-0.1601,64,0.0961,9.88465142521644e-51
+"del7_7q","chr7q","Loss",19,87,401,-0.5983,-0.5296,93,-0.0076,6.6383144148358e-144
+"del17_17p","chr17p","Loss",9,97,243,-0.3788,-0.3783,84.8,0.0295,1.10149462867255e-54
+"trisomy_8","8","Gain",14,92,438,0.167,0.1888,26.3,-0.1169,0

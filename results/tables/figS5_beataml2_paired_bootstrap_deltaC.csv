@@ -1,0 +1,13 @@
+"stratum","n_patients","model_A","model_B","c_index_A","c_index_B","delta_C","boot_ci95_lo","boot_ci95_hi","boot_se","boot_p_2sided","n_boot"
+"BeatAML2_All_Unique",591,"scDeconf-AML","Unfiltered-Bulk973-EN (Ablation)",0.5712,0.5494,0.0218,-0.0102,0.0529,0.016,0.1774,2000
+"BeatAML2_All_Unique",591,"scDeconf-AML","Original 6-Gene (2021)",0.5712,0.5211,0.0501,0.0036,0.0975,0.0243,0.04348,2000
+"BeatAML2_All_Unique",591,"scDeconf-AML","Rejected-Confounded-EN (Ablation)",0.5712,0.5009,0.0703,0.0194,0.1195,0.0254,0.003498,2000
+"BeatAML2_All_Unique",591,"scDeconf-AML","LSC17 (Ng 2016)",0.5712,0.5585,0.0127,-0.0257,0.052,0.0199,0.5472,2000
+"BeatAML2_All_Unique",591,"scDeconf-Top6 (Ablation)","Original 6-Gene (2021)",0.5682,0.5211,0.0472,-6e-04,0.0948,0.0245,0.05147,2000
+"BeatAML2_All_Unique",591,"Unfiltered-Bulk973-EN (Ablation)","Rejected-Confounded-EN (Ablation)",0.5494,0.5009,0.0486,0.0193,0.0768,0.015,0.002499,2000
+"BeatAML2_Prospective_Waves3_4",179,"scDeconf-AML","Unfiltered-Bulk973-EN (Ablation)",0.5745,0.5447,0.0298,-0.0263,0.0846,0.0282,0.2914,2000
+"BeatAML2_Prospective_Waves3_4",179,"scDeconf-AML","Original 6-Gene (2021)",0.5745,0.5178,0.0567,-0.0361,0.1427,0.0453,0.2154,2000
+"BeatAML2_Prospective_Waves3_4",179,"scDeconf-AML","Rejected-Confounded-EN (Ablation)",0.5745,0.5019,0.0725,-0.0176,0.1577,0.045,0.1144,2000
+"BeatAML2_Prospective_Waves3_4",179,"scDeconf-AML","LSC17 (Ng 2016)",0.5745,0.5204,0.0541,-0.0223,0.1236,0.0369,0.1564,2000
+"BeatAML2_Prospective_Waves3_4",179,"scDeconf-Top6 (Ablation)","Original 6-Gene (2021)",0.5775,0.5178,0.0598,-0.0334,0.1459,0.0454,0.1974,2000
+"BeatAML2_Prospective_Waves3_4",179,"Unfiltered-Bulk973-EN (Ablation)","Rejected-Confounded-EN (Ablation)",0.5447,0.5019,0.0427,-0.0122,0.0987,0.0282,0.1354,2000

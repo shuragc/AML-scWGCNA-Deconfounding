@@ -1,0 +1,15 @@
+"file","actual_mb","expected_mb","diff_bytes","exact_match"
+"scAML_Abbas_2021_projected_cleaned.rds",2025.85,2025.85,0,TRUE
+"scAML_Bailur_2020_projected_cleaned.rds",196.57,196.57,0,TRUE
+"scAML_BeneytoCalabuig_2023_projected_cleaned.rds",1739.29,1739.29,0,TRUE
+"scAML_Ennis_2023_projected_cleaned.rds",1775.57,1775.57,0,TRUE
+"scAML_Kuusanmaki_2023_projected_cleaned.rds",204.63,204.63,0,TRUE
+"scAML_Lasry_2022_projected_cleaned.rds",6903.62,6903.62,0,TRUE
+"scAML_Mumme_2023_AML_projected_cleaned.rds",1130.71,1130.71,0,TRUE
+"scAML_Mumme_2023_MPAL_projected_cleaned.rds",370.2,370.2,0,TRUE
+"scAML_Naldini_2023_projected_cleaned.rds",1855.62,1855.62,0,TRUE
+"scAML_Petti_2019_projected_cleaned.rds",1273.7,1273.7,0,TRUE
+"scAML_RodriguezMeira_2023_projected_cleaned.rds",435.84,435.84,0,TRUE
+"scAML_vanGalen_2019_projected_cleaned.rds",6.48,186.71,-188977258,FALSE
+"scAML_Wang_2024_projected_cleaned.rds",982.26,982.26,0,TRUE
+"scAML_Zeng_2025_projected_cleaned.rds",1674.43,1674.43,0,TRUE

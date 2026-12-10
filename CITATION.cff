@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Single-Cell Deconstruction of Bulk Gene Co-Expression Networks in Acute Myeloid Leukemia"
+message: "If you use this framework, code, or summary tables in your research, please cite this repository and the accompanying manuscript."
+type: software
+doi: "10.5281/zenodo.25037621"
+authors:
+  - family-names: "Guo"
+    given-names: "Chao"
+    email: "guochao@cjfh.org.cn"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: "Gao"
+    given-names: "Ya-yue"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: "Li"
+    given-names: "Zhen-ling"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+repository-code: "https://github.com/shuragc/AML-scWGCNA-Deconfounding"
+url: "https://github.com/shuragc/AML-scWGCNA-Deconfounding/releases/tag/v1.1.0"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-14"
+keywords:
+  - acute myeloid leukemia
+  - single-cell RNA-seq
+  - WGCNA
+  - co-expression network deconfounding
+  - leukemic stem cells
+  - prognostic benchmarking

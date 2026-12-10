@@ -1,0 +1,29 @@
+"model_spec","term","hr","ci95_lo","ci95_hi","z","p_val","c_index","n"
+"BeatAML2: scDeconf + Age + ELN","scDeconf_z",1.172,1.024,1.342,2.308,0.0210230044512752,0.713,437
+"BeatAML2: scDeconf + Age + ELN","age_num",1.036,1.027,1.045,7.835,4.69442093586497e-15,0.713,437
+"BeatAML2: scDeconf + Age + ELN","ELN_3grpIntermediate",2.233,1.542,3.236,4.248,2.15448264417487e-05,0.713,437
+"BeatAML2: scDeconf + Age + ELN","ELN_3grpAdverse",2.411,1.707,3.405,4.994,5.92508285627046e-07,0.713,437
+"BeatAML2: scDeconf + Orig6 + Age + ELN","scDeconf_z",1.171,1.018,1.348,2.204,0.0275070333067027,0.713,437
+"BeatAML2: scDeconf + Orig6 + Age + ELN","Orig6_z",0.996,0.856,1.158,-0.052,0.958229376432519,0.713,437
+"BeatAML2: scDeconf + Orig6 + Age + ELN","age_num",1.036,1.027,1.045,7.784,7.02575286316471e-15,0.713,437
+"BeatAML2: scDeconf + Orig6 + Age + ELN","ELN_3grpIntermediate",2.237,1.536,3.259,4.196,2.71106570535265e-05,0.713,437
+"BeatAML2: scDeconf + Orig6 + Age + ELN","ELN_3grpAdverse",2.419,1.671,3.502,4.681,2.85120232227552e-06,0.713,437
+"BeatAML2: scDeconf + UnfiltEN + Age + ELN","scDeconf_z",1.226,1.04,1.445,2.427,0.0152335669764353,0.7133,437
+"BeatAML2: scDeconf + UnfiltEN + Age + ELN","UnfiltEN_z",0.921,0.779,1.089,-0.967,0.333487055744668,0.7133,437
+"BeatAML2: scDeconf + UnfiltEN + Age + ELN","age_num",1.036,1.027,1.045,7.907,2.63879126414908e-15,0.7133,437
+"BeatAML2: scDeconf + UnfiltEN + Age + ELN","ELN_3grpIntermediate",2.263,1.56,3.283,4.303,1.68502337560897e-05,0.7133,437
+"BeatAML2: scDeconf + UnfiltEN + Age + ELN","ELN_3grpAdverse",2.515,1.763,3.589,5.085,3.68000163555058e-07,0.7133,437
+"BeatAML2: scDeconf + LSC17 + Age + ELN","scDeconf_z",1.161,1.013,1.332,2.139,0.0324081985484027,0.712,437
+"BeatAML2: scDeconf + LSC17 + Age + ELN","LSC17_z",1.073,0.908,1.268,0.829,0.407117701400631,0.712,437
+"BeatAML2: scDeconf + LSC17 + Age + ELN","age_num",1.036,1.027,1.045,7.811,5.66179793175017e-15,0.712,437
+"BeatAML2: scDeconf + LSC17 + Age + ELN","ELN_3grpIntermediate",2.11,1.422,3.132,3.709,0.000208321030359325,0.712,437
+"BeatAML2: scDeconf + LSC17 + Age + ELN","ELN_3grpAdverse",2.204,1.469,3.308,3.817,0.00013512561340954,0.712,437
+"Waves3+4 Prospective: scDeconf + Age + ELN","scDeconf_z",1.366,1.073,1.739,2.532,0.0113445310360561,0.7324,152
+"Waves3+4 Prospective: scDeconf + Age + ELN","age_num",1.036,1.02,1.051,4.607,4.0759266145609e-06,0.7324,152
+"Waves3+4 Prospective: scDeconf + Age + ELN","ELN_3grpIntermediate",2.3,1.242,4.258,2.651,0.00803225969664191,0.7324,152
+"Waves3+4 Prospective: scDeconf + Age + ELN","ELN_3grpAdverse",1.671,0.934,2.992,1.729,0.0838423878809021,0.7324,152
+"Waves3+4 Prospective: scDeconf + LSC17 + Age + ELN","scDeconf_z",1.391,1.075,1.8,2.511,0.0120383514264921,0.7309,152
+"Waves3+4 Prospective: scDeconf + LSC17 + Age + ELN","LSC17_z",0.948,0.727,1.237,-0.392,0.695211630288712,0.7309,152
+"Waves3+4 Prospective: scDeconf + LSC17 + Age + ELN","age_num",1.036,1.021,1.052,4.62,3.83571518338607e-06,0.7309,152
+"Waves3+4 Prospective: scDeconf + LSC17 + Age + ELN","ELN_3grpIntermediate",2.424,1.241,4.736,2.592,0.00953678631757554,0.7309,152
+"Waves3+4 Prospective: scDeconf + LSC17 + Age + ELN","ELN_3grpAdverse",1.785,0.915,3.482,1.7,0.0891507436220134,0.7309,152

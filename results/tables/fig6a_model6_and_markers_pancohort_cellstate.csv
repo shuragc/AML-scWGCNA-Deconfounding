@@ -1,0 +1,1315 @@
+"gene","Malignancy_Broad","CellType_Broad","total_cells","pct_expr","mean_lognorm"
+"NFKB2","Healthy_Control","B",10220,19.52,0.3511
+"NFKB2","Healthy_Control","CD4 Memory T",6047,11.68,0.1885
+"NFKB2","Healthy_Control","CD8 Memory T",11327,6.91,0.124
+"NFKB2","Healthy_Control","Cycling Progenitor",832,8.53,0.0507
+"NFKB2","Healthy_Control","Early Erythroid",3310,5.44,0.021
+"NFKB2","Healthy_Control","Early GMP",2032,7.43,0.0488
+"NFKB2","Healthy_Control","Early Lymphoid",503,3.18,0.0295
+"NFKB2","Healthy_Control","EoBasoMast Precursor",362,6.08,0.0436
+"NFKB2","Healthy_Control","HSC MPP",7465,9.17,0.072
+"NFKB2","Healthy_Control","LMPP",2125,7.62,0.048
+"NFKB2","Healthy_Control","Late Erythroid",1063,1.04,0.0073
+"NFKB2","Healthy_Control","Late GMP",1342,2.98,0.0288
+"NFKB2","Healthy_Control","MEP",1978,8.19,0.0515
+"NFKB2","Healthy_Control","Megakaryocyte Precursor",313,4.79,0.0285
+"NFKB2","Healthy_Control","Monocyte",23589,12.77,0.174
+"NFKB2","Healthy_Control","NK",6225,6.75,0.1236
+"NFKB2","Healthy_Control","Naive T",11786,8.49,0.1343
+"NFKB2","Healthy_Control","Plasma Cell",643,23.95,0.1986
+"NFKB2","Healthy_Control","Pre-B",2237,6.66,0.0958
+"NFKB2","Healthy_Control","Pro-B",792,3.41,0.0434
+"NFKB2","Healthy_Control","Pro-Monocyte",4130,2.81,0.0375
+"NFKB2","Healthy_Control","Stromal",33,12.12,0.1989
+"NFKB2","Healthy_Control","cDC",2876,12.07,0.1055
+"NFKB2","Healthy_Control","pDC",1303,5.22,0.0604
+"NFKB2","Malignant","B",1678,19.19,0.3123
+"NFKB2","Malignant","CD4 Memory T",292,23.97,0.3004
+"NFKB2","Malignant","CD8 Memory T",594,13.81,0.1935
+"NFKB2","Malignant","Cycling Progenitor",19262,18.76,0.1112
+"NFKB2","Malignant","Early Erythroid",21378,16.83,0.0887
+"NFKB2","Malignant","Early GMP",87053,13.6,0.0948
+"NFKB2","Malignant","Early Lymphoid",21409,5.45,0.0514
+"NFKB2","Malignant","EoBasoMast Precursor",13344,16.96,0.1739
+"NFKB2","Malignant","HSC MPP",95837,16.8,0.1416
+"NFKB2","Malignant","LMPP",67592,13.28,0.0927
+"NFKB2","Malignant","Late Erythroid",40337,3.63,0.0442
+"NFKB2","Malignant","Late GMP",54159,10.44,0.0857
+"NFKB2","Malignant","MEP",31974,13.55,0.1039
+"NFKB2","Malignant","Megakaryocyte Precursor",12765,7.72,0.0554
+"NFKB2","Malignant","Monocyte",145822,26.57,0.2968
+"NFKB2","Malignant","NK",296,13.86,0.1621
+"NFKB2","Malignant","Naive T",393,18.07,0.2162
+"NFKB2","Malignant","Pre-B",6400,6.83,0.0573
+"NFKB2","Malignant","Pro-B",10619,3.69,0.0393
+"NFKB2","Malignant","Pro-Monocyte",51589,12.8,0.1208
+"NFKB2","Malignant","Stromal",192,17.19,0.2033
+"NFKB2","Malignant","cDC",24676,21.4,0.1736
+"NFKB2","Malignant","pDC",16010,14.43,0.152
+"NFKB2","Normal_AML_BM","B",21827,23.44,0.3531
+"NFKB2","Normal_AML_BM","CD4 Memory T",25629,19.66,0.2407
+"NFKB2","Normal_AML_BM","CD8 Memory T",53208,12.87,0.1784
+"NFKB2","Normal_AML_BM","Cycling Progenitor",1377,14.96,0.0978
+"NFKB2","Normal_AML_BM","Early Erythroid",3274,8.09,0.03
+"NFKB2","Normal_AML_BM","Early GMP",5449,16.68,0.1605
+"NFKB2","Normal_AML_BM","Early Lymphoid",443,10.84,0.1379
+"NFKB2","Normal_AML_BM","EoBasoMast Precursor",1607,22.09,0.2355
+"NFKB2","Normal_AML_BM","HSC MPP",4920,24.09,0.2526
+"NFKB2","Normal_AML_BM","LMPP",1751,23.81,0.2081
+"NFKB2","Normal_AML_BM","Late Erythroid",3428,1.61,0.0138
+"NFKB2","Normal_AML_BM","Late GMP",5064,12.32,0.1202
+"NFKB2","Normal_AML_BM","MEP",1527,14.01,0.1319
+"NFKB2","Normal_AML_BM","Megakaryocyte Precursor",160,7.5,0.058
+"NFKB2","Normal_AML_BM","Monocyte",12487,24.68,0.268
+"NFKB2","Normal_AML_BM","NK",22915,11.86,0.1632
+"NFKB2","Normal_AML_BM","Naive T",38591,14.91,0.1916
+"NFKB2","Normal_AML_BM","Plasma Cell",3776,23.54,0.143
+"NFKB2","Normal_AML_BM","Pre-B",295,11.19,0.1536
+"NFKB2","Normal_AML_BM","Pro-B",160,5,0.07
+"NFKB2","Normal_AML_BM","Pro-Monocyte",1974,12.87,0.1514
+"NFKB2","Normal_AML_BM","Stromal",2189,45.09,0.3231
+"NFKB2","Normal_AML_BM","cDC",3410,33.29,0.2304
+"NFKB2","Normal_AML_BM","pDC",1222,17.51,0.1524
+"NEK9","Healthy_Control","B",10220,4.39,0.0707
+"NEK9","Healthy_Control","CD4 Memory T",6047,4.68,0.067
+"NEK9","Healthy_Control","CD8 Memory T",11327,4.43,0.0691
+"NEK9","Healthy_Control","Cycling Progenitor",832,20.91,0.1334
+"NEK9","Healthy_Control","Early Erythroid",3310,32.09,0.1571
+"NEK9","Healthy_Control","Early GMP",2032,16.14,0.1183
+"NEK9","Healthy_Control","Early Lymphoid",503,12.52,0.1237
+"NEK9","Healthy_Control","EoBasoMast Precursor",362,9.67,0.0842
+"NEK9","Healthy_Control","HSC MPP",7465,12.48,0.1071
+"NEK9","Healthy_Control","LMPP",2125,16.66,0.1288
+"NEK9","Healthy_Control","Late Erythroid",1063,12.42,0.0792
+"NEK9","Healthy_Control","Late GMP",1342,9.54,0.089
+"NEK9","Healthy_Control","MEP",1978,18.6,0.1227
+"NEK9","Healthy_Control","Megakaryocyte Precursor",313,16.93,0.1133
+"NEK9","Healthy_Control","Monocyte",23589,5.68,0.068
+"NEK9","Healthy_Control","NK",6225,4.77,0.079
+"NEK9","Healthy_Control","Naive T",11786,6.29,0.089
+"NEK9","Healthy_Control","Plasma Cell",643,7.62,0.0541
+"NEK9","Healthy_Control","Pre-B",2237,9.16,0.0992
+"NEK9","Healthy_Control","Pro-B",792,10.1,0.113
+"NEK9","Healthy_Control","Pro-Monocyte",4130,5.59,0.0728
+"NEK9","Healthy_Control","Stromal",33,9.09,0.0968
+"NEK9","Healthy_Control","cDC",2876,10.01,0.0811
+"NEK9","Healthy_Control","pDC",1303,10.97,0.099
+"NEK9","Malignant","B",1678,5.43,0.0762
+"NEK9","Malignant","CD4 Memory T",292,5.82,0.0535
+"NEK9","Malignant","CD8 Memory T",594,7.41,0.0792
+"NEK9","Malignant","Cycling Progenitor",19262,26,0.1425
+"NEK9","Malignant","Early Erythroid",21378,23.91,0.1041
+"NEK9","Malignant","Early GMP",87053,19.42,0.1303
+"NEK9","Malignant","Early Lymphoid",21409,17.45,0.1704
+"NEK9","Malignant","EoBasoMast Precursor",13344,13.14,0.1096
+"NEK9","Malignant","HSC MPP",95837,19.53,0.1553
+"NEK9","Malignant","LMPP",67592,22.69,0.161
+"NEK9","Malignant","Late Erythroid",40337,6.14,0.0543
+"NEK9","Malignant","Late GMP",54159,13.77,0.1102
+"NEK9","Malignant","MEP",31974,18.16,0.1312
+"NEK9","Malignant","Megakaryocyte Precursor",12765,15.16,0.1096
+"NEK9","Malignant","Monocyte",145822,9.31,0.0884
+"NEK9","Malignant","NK",296,7.77,0.081
+"NEK9","Malignant","Naive T",393,7.89,0.0744
+"NEK9","Malignant","Pre-B",6400,10.72,0.0808
+"NEK9","Malignant","Pro-B",10619,8.26,0.0883
+"NEK9","Malignant","Pro-Monocyte",51589,12.35,0.1079
+"NEK9","Malignant","Stromal",192,9.37,0.1152
+"NEK9","Malignant","cDC",24676,15.34,0.1124
+"NEK9","Malignant","pDC",16010,14.51,0.1098
+"NEK9","Normal_AML_BM","B",21827,6.67,0.0926
+"NEK9","Normal_AML_BM","CD4 Memory T",25629,8.42,0.093
+"NEK9","Normal_AML_BM","CD8 Memory T",53208,7.49,0.0935
+"NEK9","Normal_AML_BM","Cycling Progenitor",1377,22.08,0.1251
+"NEK9","Normal_AML_BM","Early Erythroid",3274,34.48,0.1415
+"NEK9","Normal_AML_BM","Early GMP",5449,17.65,0.1583
+"NEK9","Normal_AML_BM","Early Lymphoid",443,16.02,0.1753
+"NEK9","Normal_AML_BM","EoBasoMast Precursor",1607,17.55,0.1639
+"NEK9","Normal_AML_BM","HSC MPP",4920,18.09,0.1632
+"NEK9","Normal_AML_BM","LMPP",1751,23.64,0.1962
+"NEK9","Normal_AML_BM","Late Erythroid",3428,8.93,0.0696
+"NEK9","Normal_AML_BM","Late GMP",5064,14.53,0.1362
+"NEK9","Normal_AML_BM","MEP",1527,16.7,0.1484
+"NEK9","Normal_AML_BM","Megakaryocyte Precursor",160,11.88,0.0683
+"NEK9","Normal_AML_BM","Monocyte",12487,13.33,0.1202
+"NEK9","Normal_AML_BM","NK",22915,7.88,0.0982
+"NEK9","Normal_AML_BM","Naive T",38591,8.77,0.1081
+"NEK9","Normal_AML_BM","Plasma Cell",3776,8.18,0.0401
+"NEK9","Normal_AML_BM","Pre-B",295,11.53,0.0828
+"NEK9","Normal_AML_BM","Pro-B",160,11.88,0.1792
+"NEK9","Normal_AML_BM","Pro-Monocyte",1974,9.88,0.108
+"NEK9","Normal_AML_BM","Stromal",2189,17.82,0.0938
+"NEK9","Normal_AML_BM","cDC",3410,28.71,0.1922
+"NEK9","Normal_AML_BM","pDC",1222,18.74,0.1411
+"HOXA7","Healthy_Control","B",10220,0.1,0.0018
+"HOXA7","Healthy_Control","CD4 Memory T",6047,0.03,4e-04
+"HOXA7","Healthy_Control","CD8 Memory T",11327,0.15,0.0021
+"HOXA7","Healthy_Control","Cycling Progenitor",832,25.72,0.1442
+"HOXA7","Healthy_Control","Early Erythroid",3310,7.37,0.0336
+"HOXA7","Healthy_Control","Early GMP",2032,15.16,0.0985
+"HOXA7","Healthy_Control","Early Lymphoid",503,12.13,0.1075
+"HOXA7","Healthy_Control","EoBasoMast Precursor",362,12.15,0.0848
+"HOXA7","Healthy_Control","HSC MPP",7465,10.34,0.0804
+"HOXA7","Healthy_Control","LMPP",2125,13.74,0.0995
+"HOXA7","Healthy_Control","Late Erythroid",1063,0.47,0.0039
+"HOXA7","Healthy_Control","Late GMP",1342,4.77,0.0415
+"HOXA7","Healthy_Control","MEP",1978,15.07,0.0938
+"HOXA7","Healthy_Control","Megakaryocyte Precursor",313,8.95,0.0584
+"HOXA7","Healthy_Control","Monocyte",23589,0.09,0.0013
+"HOXA7","Healthy_Control","NK",6225,0.34,0.0053
+"HOXA7","Healthy_Control","Naive T",11786,0.03,5e-04
+"HOXA7","Healthy_Control","Plasma Cell",643,0.93,0.0079
+"HOXA7","Healthy_Control","Pre-B",2237,0.13,9e-04
+"HOXA7","Healthy_Control","Pro-B",792,0.63,0.0055
+"HOXA7","Healthy_Control","Pro-Monocyte",4130,0.05,4e-04
+"HOXA7","Healthy_Control","Stromal",33,6.06,0.0794
+"HOXA7","Healthy_Control","cDC",2876,1.32,0.0082
+"HOXA7","Healthy_Control","pDC",1303,3.53,0.0259
+"HOXA7","Malignant","B",1678,1.31,0.0164
+"HOXA7","Malignant","CD4 Memory T",292,1.03,0.0133
+"HOXA7","Malignant","CD8 Memory T",594,2.19,0.0213
+"HOXA7","Malignant","Cycling Progenitor",19262,25.68,0.158
+"HOXA7","Malignant","Early Erythroid",21378,10.29,0.0483
+"HOXA7","Malignant","Early GMP",87053,20.76,0.1568
+"HOXA7","Malignant","Early Lymphoid",21409,10.2,0.1037
+"HOXA7","Malignant","EoBasoMast Precursor",13344,10.62,0.0969
+"HOXA7","Malignant","HSC MPP",95837,20.88,0.175
+"HOXA7","Malignant","LMPP",67592,23.11,0.1746
+"HOXA7","Malignant","Late Erythroid",40337,1.43,0.0137
+"HOXA7","Malignant","Late GMP",54159,17.05,0.1601
+"HOXA7","Malignant","MEP",31974,16.91,0.1403
+"HOXA7","Malignant","Megakaryocyte Precursor",12765,11.35,0.1025
+"HOXA7","Malignant","Monocyte",145822,5.66,0.0566
+"HOXA7","Malignant","NK",296,3.04,0.0254
+"HOXA7","Malignant","Naive T",393,1.02,0.0114
+"HOXA7","Malignant","Pre-B",6400,20.66,0.1989
+"HOXA7","Malignant","Pro-B",10619,3.16,0.0374
+"HOXA7","Malignant","Pro-Monocyte",51589,15.15,0.155
+"HOXA7","Malignant","Stromal",192,10.93,0.1282
+"HOXA7","Malignant","cDC",24676,12.23,0.1017
+"HOXA7","Malignant","pDC",16010,8.06,0.0618
+"HOXA7","Normal_AML_BM","B",21827,0.36,0.004
+"HOXA7","Normal_AML_BM","CD4 Memory T",25629,0.3,0.0027
+"HOXA7","Normal_AML_BM","CD8 Memory T",53208,0.32,0.0037
+"HOXA7","Normal_AML_BM","Cycling Progenitor",1377,26.66,0.1586
+"HOXA7","Normal_AML_BM","Early Erythroid",3274,7.6,0.0285
+"HOXA7","Normal_AML_BM","Early GMP",5449,21.12,0.1988
+"HOXA7","Normal_AML_BM","Early Lymphoid",443,13.77,0.1489
+"HOXA7","Normal_AML_BM","EoBasoMast Precursor",1607,10.76,0.1031
+"HOXA7","Normal_AML_BM","HSC MPP",4920,16.42,0.1477
+"HOXA7","Normal_AML_BM","LMPP",1751,19.99,0.1752
+"HOXA7","Normal_AML_BM","Late Erythroid",3428,0.64,0.0049
+"HOXA7","Normal_AML_BM","Late GMP",5064,16.97,0.171
+"HOXA7","Normal_AML_BM","MEP",1527,17.88,0.1556
+"HOXA7","Normal_AML_BM","Megakaryocyte Precursor",160,12.5,0.0899
+"HOXA7","Normal_AML_BM","Monocyte",12487,2.39,0.0238
+"HOXA7","Normal_AML_BM","NK",22915,1,0.0114
+"HOXA7","Normal_AML_BM","Naive T",38591,0.18,0.0017
+"HOXA7","Normal_AML_BM","Plasma Cell",3776,1.22,0.0075
+"HOXA7","Normal_AML_BM","Pre-B",295,2.03,0.0149
+"HOXA7","Normal_AML_BM","Pro-B",160,2.5,0.0246
+"HOXA7","Normal_AML_BM","Pro-Monocyte",1974,7.85,0.0912
+"HOXA7","Normal_AML_BM","Stromal",2189,25.99,0.1579
+"HOXA7","Normal_AML_BM","cDC",3410,6.22,0.0442
+"HOXA7","Normal_AML_BM","pDC",1222,5.48,0.0485
+"ARPC5L","Healthy_Control","B",10220,15.18,0.2559
+"ARPC5L","Healthy_Control","CD4 Memory T",6047,19.84,0.3172
+"ARPC5L","Healthy_Control","CD8 Memory T",11327,32.56,0.5986
+"ARPC5L","Healthy_Control","Cycling Progenitor",832,56.13,0.5116
+"ARPC5L","Healthy_Control","Early Erythroid",3310,62.51,0.4243
+"ARPC5L","Healthy_Control","Early GMP",2032,54.67,0.5385
+"ARPC5L","Healthy_Control","Early Lymphoid",503,43.74,0.5864
+"ARPC5L","Healthy_Control","EoBasoMast Precursor",362,35.91,0.3321
+"ARPC5L","Healthy_Control","HSC MPP",7465,39.22,0.4758
+"ARPC5L","Healthy_Control","LMPP",2125,57.27,0.6529
+"ARPC5L","Healthy_Control","Late Erythroid",1063,24.64,0.1741
+"ARPC5L","Healthy_Control","Late GMP",1342,26.82,0.2836
+"ARPC5L","Healthy_Control","MEP",1978,43.53,0.3578
+"ARPC5L","Healthy_Control","Megakaryocyte Precursor",313,40.26,0.4078
+"ARPC5L","Healthy_Control","Monocyte",23589,16.77,0.21
+"ARPC5L","Healthy_Control","NK",6225,39.15,0.7645
+"ARPC5L","Healthy_Control","Naive T",11786,13.21,0.2055
+"ARPC5L","Healthy_Control","Plasma Cell",643,36.24,0.3297
+"ARPC5L","Healthy_Control","Pre-B",2237,25.03,0.3196
+"ARPC5L","Healthy_Control","Pro-B",792,36.36,0.5317
+"ARPC5L","Healthy_Control","Pro-Monocyte",4130,20.87,0.277
+"ARPC5L","Healthy_Control","Stromal",33,27.27,0.3974
+"ARPC5L","Healthy_Control","cDC",2876,35.95,0.3449
+"ARPC5L","Healthy_Control","pDC",1303,42.21,0.5428
+"ARPC5L","Malignant","B",1678,25.74,0.4
+"ARPC5L","Malignant","CD4 Memory T",292,41.78,0.4878
+"ARPC5L","Malignant","CD8 Memory T",594,53.53,0.795
+"ARPC5L","Malignant","Cycling Progenitor",19262,70.1,0.6269
+"ARPC5L","Malignant","Early Erythroid",21378,61.75,0.4822
+"ARPC5L","Malignant","Early GMP",87053,52.42,0.4716
+"ARPC5L","Malignant","Early Lymphoid",21409,45.21,0.559
+"ARPC5L","Malignant","EoBasoMast Precursor",13344,29.68,0.2826
+"ARPC5L","Malignant","HSC MPP",95837,49.03,0.5031
+"ARPC5L","Malignant","LMPP",67592,55.18,0.5257
+"ARPC5L","Malignant","Late Erythroid",40337,24.28,0.2869
+"ARPC5L","Malignant","Late GMP",54159,39.93,0.3877
+"ARPC5L","Malignant","MEP",31974,38.76,0.3427
+"ARPC5L","Malignant","Megakaryocyte Precursor",12765,30.52,0.3008
+"ARPC5L","Malignant","Monocyte",145822,32.68,0.3573
+"ARPC5L","Malignant","NK",296,74.33,1.0802
+"ARPC5L","Malignant","Naive T",393,31.55,0.381
+"ARPC5L","Malignant","Pre-B",6400,71.52,0.9277
+"ARPC5L","Malignant","Pro-B",10619,56.26,0.8507
+"ARPC5L","Malignant","Pro-Monocyte",51589,42.12,0.447
+"ARPC5L","Malignant","Stromal",192,47.39,0.7023
+"ARPC5L","Malignant","cDC",24676,53.92,0.5346
+"ARPC5L","Malignant","pDC",16010,68.07,0.9593
+"ARPC5L","Normal_AML_BM","B",21827,23.45,0.3446
+"ARPC5L","Normal_AML_BM","CD4 Memory T",25629,37.27,0.4597
+"ARPC5L","Normal_AML_BM","CD8 Memory T",53208,53.71,0.8405
+"ARPC5L","Normal_AML_BM","Cycling Progenitor",1377,75.31,0.7184
+"ARPC5L","Normal_AML_BM","Early Erythroid",3274,69,0.4371
+"ARPC5L","Normal_AML_BM","Early GMP",5449,42.19,0.4239
+"ARPC5L","Normal_AML_BM","Early Lymphoid",443,49.44,0.6775
+"ARPC5L","Normal_AML_BM","EoBasoMast Precursor",1607,25.51,0.2511
+"ARPC5L","Normal_AML_BM","HSC MPP",4920,47.9,0.5405
+"ARPC5L","Normal_AML_BM","LMPP",1751,52.6,0.5313
+"ARPC5L","Normal_AML_BM","Late Erythroid",3428,13.07,0.1055
+"ARPC5L","Normal_AML_BM","Late GMP",5064,34.34,0.3585
+"ARPC5L","Normal_AML_BM","MEP",1527,39.03,0.3542
+"ARPC5L","Normal_AML_BM","Megakaryocyte Precursor",160,48.13,0.4591
+"ARPC5L","Normal_AML_BM","Monocyte",12487,26.16,0.2619
+"ARPC5L","Normal_AML_BM","NK",22915,62.12,1.0412
+"ARPC5L","Normal_AML_BM","Naive T",38591,24.91,0.3137
+"ARPC5L","Normal_AML_BM","Plasma Cell",3776,59.22,0.523
+"ARPC5L","Normal_AML_BM","Pre-B",295,29.83,0.3641
+"ARPC5L","Normal_AML_BM","Pro-B",160,35,0.4748
+"ARPC5L","Normal_AML_BM","Pro-Monocyte",1974,25.89,0.2992
+"ARPC5L","Normal_AML_BM","Stromal",2189,68.07,0.5915
+"ARPC5L","Normal_AML_BM","cDC",3410,54.02,0.4248
+"ARPC5L","Normal_AML_BM","pDC",1222,66.69,0.8097
+"FAM30A","Healthy_Control","B",8887,20.04,0.369
+"FAM30A","Healthy_Control","CD4 Memory T",4033,0.92,0.0098
+"FAM30A","Healthy_Control","CD8 Memory T",9197,1.65,0.0218
+"FAM30A","Healthy_Control","Cycling Progenitor",615,73.82,1.0344
+"FAM30A","Healthy_Control","Early Erythroid",2310,38.74,0.2508
+"FAM30A","Healthy_Control","Early GMP",1629,61.02,0.7606
+"FAM30A","Healthy_Control","Early Lymphoid",351,81.48,1.6404
+"FAM30A","Healthy_Control","EoBasoMast Precursor",296,31.42,0.3437
+"FAM30A","Healthy_Control","HSC MPP",5251,62.26,1.0324
+"FAM30A","Healthy_Control","LMPP",1608,88.5,1.4947
+"FAM30A","Healthy_Control","Late Erythroid",660,2.73,0.0328
+"FAM30A","Healthy_Control","Late GMP",983,10.07,0.0838
+"FAM30A","Healthy_Control","MEP",1292,51,0.5022
+"FAM30A","Healthy_Control","Megakaryocyte Precursor",221,51.59,0.6975
+"FAM30A","Healthy_Control","Monocyte",20881,1,0.0104
+"FAM30A","Healthy_Control","NK",5045,1.31,0.0207
+"FAM30A","Healthy_Control","Naive T",8009,0.8,0.0104
+"FAM30A","Healthy_Control","Plasma Cell",515,27.38,0.3329
+"FAM30A","Healthy_Control","Pre-B",1749,22.13,0.3529
+"FAM30A","Healthy_Control","Pro-B",649,34.36,0.5195
+"FAM30A","Healthy_Control","Pro-Monocyte",3265,1.13,0.012
+"FAM30A","Healthy_Control","Stromal",32,6.25,0.0854
+"FAM30A","Healthy_Control","cDC",2558,1.8,0.0111
+"FAM30A","Healthy_Control","pDC",1052,22.81,0.2469
+"FAM30A","Malignant","B",1674,28.85,0.5208
+"FAM30A","Malignant","CD4 Memory T",291,4.81,0.0718
+"FAM30A","Malignant","CD8 Memory T",593,7.08,0.084
+"FAM30A","Malignant","Cycling Progenitor",17158,70.68,0.9037
+"FAM30A","Malignant","Early Erythroid",19885,31.5,0.2458
+"FAM30A","Malignant","Early GMP",79628,54.02,0.6485
+"FAM30A","Malignant","Early Lymphoid",20184,71.83,1.4094
+"FAM30A","Malignant","EoBasoMast Precursor",12672,29.9,0.3178
+"FAM30A","Malignant","HSC MPP",82381,76.15,1.3357
+"FAM30A","Malignant","LMPP",61096,80.15,1.3679
+"FAM30A","Malignant","Late Erythroid",38828,3.68,0.0454
+"FAM30A","Malignant","Late GMP",46378,19.36,0.1958
+"FAM30A","Malignant","MEP",27487,53.12,0.6012
+"FAM30A","Malignant","Megakaryocyte Precursor",12118,44.29,0.5459
+"FAM30A","Malignant","Monocyte",131941,2.17,0.021
+"FAM30A","Malignant","NK",296,8.44,0.1238
+"FAM30A","Malignant","Naive T",390,7.69,0.1151
+"FAM30A","Malignant","Pre-B",6397,32.62,0.3748
+"FAM30A","Malignant","Pro-B",10587,28.21,0.4047
+"FAM30A","Malignant","Pro-Monocyte",47191,2.2,0.0226
+"FAM30A","Malignant","Stromal",187,19.25,0.2416
+"FAM30A","Malignant","cDC",22087,4.74,0.0438
+"FAM30A","Malignant","pDC",14666,27.17,0.3311
+"FAM30A","Normal_AML_BM","B",20682,19.86,0.3124
+"FAM30A","Normal_AML_BM","CD4 Memory T",22713,3.57,0.0404
+"FAM30A","Normal_AML_BM","CD8 Memory T",50541,2.43,0.03
+"FAM30A","Normal_AML_BM","Cycling Progenitor",1377,74.95,0.9875
+"FAM30A","Normal_AML_BM","Early Erythroid",3274,30.3,0.1687
+"FAM30A","Normal_AML_BM","Early GMP",5449,44.3,0.4965
+"FAM30A","Normal_AML_BM","Early Lymphoid",443,62.98,1.1762
+"FAM30A","Normal_AML_BM","EoBasoMast Precursor",1607,25.32,0.2703
+"FAM30A","Normal_AML_BM","HSC MPP",4920,67.31,1.042
+"FAM30A","Normal_AML_BM","LMPP",1751,75.95,1.0766
+"FAM30A","Normal_AML_BM","Late Erythroid",3428,2.16,0.0197
+"FAM30A","Normal_AML_BM","Late GMP",5064,20.5,0.2112
+"FAM30A","Normal_AML_BM","MEP",1527,44.27,0.4504
+"FAM30A","Normal_AML_BM","Megakaryocyte Precursor",160,61.88,0.7559
+"FAM30A","Normal_AML_BM","Monocyte",12487,2.15,0.0243
+"FAM30A","Normal_AML_BM","NK",22438,1.92,0.0252
+"FAM30A","Normal_AML_BM","Naive T",32671,2.37,0.0292
+"FAM30A","Normal_AML_BM","Plasma Cell",3075,28.52,0.3042
+"FAM30A","Normal_AML_BM","Pre-B",295,29.49,0.4719
+"FAM30A","Normal_AML_BM","Pro-B",160,60.62,1.1289
+"FAM30A","Normal_AML_BM","Pro-Monocyte",1974,9.22,0.1167
+"FAM30A","Normal_AML_BM","Stromal",2168,51.38,0.6209
+"FAM30A","Normal_AML_BM","cDC",3410,3.17,0.0232
+"FAM30A","Normal_AML_BM","pDC",1222,29.78,0.2926
+"CD74","Healthy_Control","B",10220,99.73,4.2095
+"CD74","Healthy_Control","CD4 Memory T",6047,49.51,0.9456
+"CD74","Healthy_Control","CD8 Memory T",11327,55.65,1.2176
+"CD74","Healthy_Control","Cycling Progenitor",832,89.06,2.3447
+"CD74","Healthy_Control","Early Erythroid",3310,54.44,0.5767
+"CD74","Healthy_Control","Early GMP",2032,95.03,2.8976
+"CD74","Healthy_Control","Early Lymphoid",503,89.86,3.2418
+"CD74","Healthy_Control","EoBasoMast Precursor",362,76.24,1.6725
+"CD74","Healthy_Control","HSC MPP",7465,87.53,3.1801
+"CD74","Healthy_Control","LMPP",2125,96.99,3.4796
+"CD74","Healthy_Control","Late Erythroid",1063,27.28,0.3168
+"CD74","Healthy_Control","Late GMP",1342,79.73,1.9898
+"CD74","Healthy_Control","MEP",1978,87.92,2.1185
+"CD74","Healthy_Control","Megakaryocyte Precursor",313,66.78,1.2406
+"CD74","Healthy_Control","Monocyte",23589,92.56,2.6702
+"CD74","Healthy_Control","NK",6225,49.82,1.0623
+"CD74","Healthy_Control","Naive T",11786,40.96,0.7113
+"CD74","Healthy_Control","Plasma Cell",643,89.43,2.05
+"CD74","Healthy_Control","Pre-B",2237,97.14,3.4337
+"CD74","Healthy_Control","Pro-B",792,93.31,3.4526
+"CD74","Healthy_Control","Pro-Monocyte",4130,85.54,2.186
+"CD74","Healthy_Control","Stromal",33,45.46,1.0546
+"CD74","Healthy_Control","cDC",2876,99.93,4.2022
+"CD74","Healthy_Control","pDC",1303,98.85,4.0695
+"CD74","Malignant","B",1678,98.45,3.762
+"CD74","Malignant","CD4 Memory T",292,71.58,1.1763
+"CD74","Malignant","CD8 Memory T",594,68.69,1.3381
+"CD74","Malignant","Cycling Progenitor",19262,92.79,2.4521
+"CD74","Malignant","Early Erythroid",21378,56.71,0.9717
+"CD74","Malignant","Early GMP",87053,86.58,2.3039
+"CD74","Malignant","Early Lymphoid",21409,91.56,3.2023
+"CD74","Malignant","EoBasoMast Precursor",13344,61.36,1.2509
+"CD74","Malignant","HSC MPP",95837,95.66,2.8633
+"CD74","Malignant","LMPP",67592,95.76,2.8488
+"CD74","Malignant","Late Erythroid",40337,35.24,0.968
+"CD74","Malignant","Late GMP",54159,69.88,1.6525
+"CD74","Malignant","MEP",31974,74.86,1.6817
+"CD74","Malignant","Megakaryocyte Precursor",12765,37.34,0.645
+"CD74","Malignant","Monocyte",145822,91.82,2.7166
+"CD74","Malignant","NK",296,68.58,1.2344
+"CD74","Malignant","Naive T",393,59.54,1.0979
+"CD74","Malignant","Pre-B",6400,96.51,2.5522
+"CD74","Malignant","Pro-B",10619,96.83,3.0661
+"CD74","Malignant","Pro-Monocyte",51589,90.7,2.5734
+"CD74","Malignant","Stromal",192,75,2.3176
+"CD74","Malignant","cDC",24676,99.9,4.264
+"CD74","Malignant","pDC",16010,99.35,4.0054
+"CD74","Normal_AML_BM","B",21827,99.45,4.2561
+"CD74","Normal_AML_BM","CD4 Memory T",25629,66.77,1.1736
+"CD74","Normal_AML_BM","CD8 Memory T",53208,75.22,1.6876
+"CD74","Normal_AML_BM","Cycling Progenitor",1377,94.04,2.3259
+"CD74","Normal_AML_BM","Early Erythroid",3274,48.5,0.399
+"CD74","Normal_AML_BM","Early GMP",5449,85.21,1.8926
+"CD74","Normal_AML_BM","Early Lymphoid",443,95.26,3.1392
+"CD74","Normal_AML_BM","EoBasoMast Precursor",1607,70.01,1.4281
+"CD74","Normal_AML_BM","HSC MPP",4920,93.51,2.776
+"CD74","Normal_AML_BM","LMPP",1751,94.86,2.7272
+"CD74","Normal_AML_BM","Late Erythroid",3428,17.29,0.2109
+"CD74","Normal_AML_BM","Late GMP",5064,78,1.5662
+"CD74","Normal_AML_BM","MEP",1527,75.51,1.5762
+"CD74","Normal_AML_BM","Megakaryocyte Precursor",160,49.38,0.8005
+"CD74","Normal_AML_BM","Monocyte",12487,94.99,3.0938
+"CD74","Normal_AML_BM","NK",22915,72.05,1.4904
+"CD74","Normal_AML_BM","Naive T",38591,48.07,0.739
+"CD74","Normal_AML_BM","Plasma Cell",3776,94.54,1.9616
+"CD74","Normal_AML_BM","Pre-B",295,98.98,3.331
+"CD74","Normal_AML_BM","Pro-B",160,96.25,3.7944
+"CD74","Normal_AML_BM","Pro-Monocyte",1974,84.95,2.2865
+"CD74","Normal_AML_BM","Stromal",2189,91.05,2.0721
+"CD74","Normal_AML_BM","cDC",3410,99.88,5.3514
+"CD74","Normal_AML_BM","pDC",1222,99.76,4.4997
+"CIITA","Healthy_Control","B",10220,21.56,0.3836
+"CIITA","Healthy_Control","CD4 Memory T",6047,0.66,0.0093
+"CIITA","Healthy_Control","CD8 Memory T",11327,1.11,0.0182
+"CIITA","Healthy_Control","Cycling Progenitor",832,15.02,0.0709
+"CIITA","Healthy_Control","Early Erythroid",3310,4.71,0.019
+"CIITA","Healthy_Control","Early GMP",2032,12.31,0.0755
+"CIITA","Healthy_Control","Early Lymphoid",503,16.1,0.1473
+"CIITA","Healthy_Control","EoBasoMast Precursor",362,3.04,0.0323
+"CIITA","Healthy_Control","HSC MPP",7465,11.49,0.1041
+"CIITA","Healthy_Control","LMPP",2125,11.67,0.0867
+"CIITA","Healthy_Control","Late Erythroid",1063,0.57,0.0024
+"CIITA","Healthy_Control","Late GMP",1342,9.31,0.0762
+"CIITA","Healthy_Control","MEP",1978,11.33,0.0637
+"CIITA","Healthy_Control","Megakaryocyte Precursor",313,3.2,0.01
+"CIITA","Healthy_Control","Monocyte",23589,10.41,0.1344
+"CIITA","Healthy_Control","NK",6225,0.8,0.0137
+"CIITA","Healthy_Control","Naive T",11786,0.48,0.0068
+"CIITA","Healthy_Control","Plasma Cell",643,1.24,0.0085
+"CIITA","Healthy_Control","Pre-B",2237,20.74,0.2948
+"CIITA","Healthy_Control","Pro-B",792,17.8,0.2224
+"CIITA","Healthy_Control","Pro-Monocyte",4130,6.34,0.082
+"CIITA","Healthy_Control","Stromal",33,3.03,0.0377
+"CIITA","Healthy_Control","cDC",2876,51.77,0.5978
+"CIITA","Healthy_Control","pDC",1303,28.86,0.342
+"CIITA","Malignant","B",1678,24.49,0.3925
+"CIITA","Malignant","CD4 Memory T",292,1.71,0.012
+"CIITA","Malignant","CD8 Memory T",594,4.71,0.0537
+"CIITA","Malignant","Cycling Progenitor",19262,25.53,0.149
+"CIITA","Malignant","Early Erythroid",21378,4.24,0.0211
+"CIITA","Malignant","Early GMP",87053,20.95,0.1482
+"CIITA","Malignant","Early Lymphoid",21409,31.42,0.361
+"CIITA","Malignant","EoBasoMast Precursor",13344,8.19,0.0645
+"CIITA","Malignant","HSC MPP",95837,24.22,0.2073
+"CIITA","Malignant","LMPP",67592,29.6,0.2342
+"CIITA","Malignant","Late Erythroid",40337,0.88,0.0123
+"CIITA","Malignant","Late GMP",54159,10.12,0.0778
+"CIITA","Malignant","MEP",31974,13.53,0.1019
+"CIITA","Malignant","Megakaryocyte Precursor",12765,3.36,0.0172
+"CIITA","Malignant","Monocyte",145822,12.84,0.1305
+"CIITA","Malignant","NK",296,2.7,0.0216
+"CIITA","Malignant","Naive T",393,2.8,0.0286
+"CIITA","Malignant","Pre-B",6400,19.87,0.1936
+"CIITA","Malignant","Pro-B",10619,22.11,0.2877
+"CIITA","Malignant","Pro-Monocyte",51589,11.94,0.11
+"CIITA","Malignant","Stromal",192,6.77,0.0597
+"CIITA","Malignant","cDC",24676,46.56,0.4833
+"CIITA","Malignant","pDC",16010,33.41,0.3425
+"CIITA","Normal_AML_BM","B",21827,19.35,0.2896
+"CIITA","Normal_AML_BM","CD4 Memory T",25629,1.36,0.0138
+"CIITA","Normal_AML_BM","CD8 Memory T",53208,1.96,0.0229
+"CIITA","Normal_AML_BM","Cycling Progenitor",1377,25.27,0.1631
+"CIITA","Normal_AML_BM","Early Erythroid",3274,4,0.0153
+"CIITA","Normal_AML_BM","Early GMP",5449,10.11,0.0833
+"CIITA","Normal_AML_BM","Early Lymphoid",443,27.32,0.3059
+"CIITA","Normal_AML_BM","EoBasoMast Precursor",1607,10.45,0.0969
+"CIITA","Normal_AML_BM","HSC MPP",4920,22.44,0.2193
+"CIITA","Normal_AML_BM","LMPP",1751,27.02,0.2296
+"CIITA","Normal_AML_BM","Late Erythroid",3428,0.73,0.0082
+"CIITA","Normal_AML_BM","Late GMP",5064,6.46,0.0569
+"CIITA","Normal_AML_BM","MEP",1527,13.95,0.1171
+"CIITA","Normal_AML_BM","Megakaryocyte Precursor",160,6.25,0.0361
+"CIITA","Normal_AML_BM","Monocyte",12487,19.79,0.1996
+"CIITA","Normal_AML_BM","NK",22915,1.42,0.0165
+"CIITA","Normal_AML_BM","Naive T",38591,0.68,0.0075
+"CIITA","Normal_AML_BM","Plasma Cell",3776,0.95,0.0051
+"CIITA","Normal_AML_BM","Pre-B",295,32.54,0.4103
+"CIITA","Normal_AML_BM","Pro-B",160,49.38,0.7805
+"CIITA","Normal_AML_BM","Pro-Monocyte",1974,9.73,0.1023
+"CIITA","Normal_AML_BM","Stromal",2189,17.54,0.0961
+"CIITA","Normal_AML_BM","cDC",3410,79.62,0.9384
+"CIITA","Normal_AML_BM","pDC",1222,44.03,0.4402
+"HLA-DRA","Healthy_Control","B",10220,97.98,3.6049
+"HLA-DRA","Healthy_Control","CD4 Memory T",6047,16.46,0.2766
+"HLA-DRA","Healthy_Control","CD8 Memory T",11327,21.5,0.3816
+"HLA-DRA","Healthy_Control","Cycling Progenitor",832,91.1,1.8398
+"HLA-DRA","Healthy_Control","Early Erythroid",3310,45.35,0.4075
+"HLA-DRA","Healthy_Control","Early GMP",2032,92.72,1.9794
+"HLA-DRA","Healthy_Control","Early Lymphoid",503,89.66,2.3762
+"HLA-DRA","Healthy_Control","EoBasoMast Precursor",362,64.36,1.0371
+"HLA-DRA","Healthy_Control","HSC MPP",7465,89.43,2.2391
+"HLA-DRA","Healthy_Control","LMPP",2125,94.69,2.2193
+"HLA-DRA","Healthy_Control","Late Erythroid",1063,23.14,0.2613
+"HLA-DRA","Healthy_Control","Late GMP",1342,79.21,1.7165
+"HLA-DRA","Healthy_Control","MEP",1978,86.05,1.5443
+"HLA-DRA","Healthy_Control","Megakaryocyte Precursor",313,46,0.5544
+"HLA-DRA","Healthy_Control","Monocyte",23589,88.92,2.4931
+"HLA-DRA","Healthy_Control","NK",6225,14.38,0.2515
+"HLA-DRA","Healthy_Control","Naive T",11786,12.53,0.2251
+"HLA-DRA","Healthy_Control","Plasma Cell",643,21.62,0.2778
+"HLA-DRA","Healthy_Control","Pre-B",2237,97.41,3.2967
+"HLA-DRA","Healthy_Control","Pro-B",792,96.09,3.1752
+"HLA-DRA","Healthy_Control","Pro-Monocyte",4130,78.93,1.8134
+"HLA-DRA","Healthy_Control","Stromal",33,24.25,0.5087
+"HLA-DRA","Healthy_Control","cDC",2876,99.97,4.1645
+"HLA-DRA","Healthy_Control","pDC",1303,98.47,3.1863
+"HLA-DRA","Malignant","B",1678,96.67,3.2737
+"HLA-DRA","Malignant","CD4 Memory T",292,36.64,0.467
+"HLA-DRA","Malignant","CD8 Memory T",594,33.84,0.516
+"HLA-DRA","Malignant","Cycling Progenitor",16947,90.4,2.0026
+"HLA-DRA","Malignant","Early Erythroid",17183,47.11,0.7084
+"HLA-DRA","Malignant","Early GMP",72408,79.02,1.8029
+"HLA-DRA","Malignant","Early Lymphoid",20236,87.25,2.2476
+"HLA-DRA","Malignant","EoBasoMast Precursor",11688,52.26,0.9411
+"HLA-DRA","Malignant","HSC MPP",87630,90.52,2.0954
+"HLA-DRA","Malignant","LMPP",61188,91.69,2.1402
+"HLA-DRA","Malignant","Late Erythroid",35815,24.65,0.4742
+"HLA-DRA","Malignant","Late GMP",47318,55.69,1.2214
+"HLA-DRA","Malignant","MEP",29004,63.85,1.2155
+"HLA-DRA","Malignant","Megakaryocyte Precursor",12647,19.08,0.2994
+"HLA-DRA","Malignant","Monocyte",128825,86.62,2.2727
+"HLA-DRA","Malignant","NK",296,29.73,0.4483
+"HLA-DRA","Malignant","Naive T",393,29.52,0.421
+"HLA-DRA","Malignant","Pre-B",6057,96.61,2.4005
+"HLA-DRA","Malignant","Pro-B",10354,95.28,2.7668
+"HLA-DRA","Malignant","Pro-Monocyte",46317,81.9,1.8784
+"HLA-DRA","Malignant","Stromal",192,55.73,1.2472
+"HLA-DRA","Malignant","cDC",22573,99.57,3.7105
+"HLA-DRA","Malignant","pDC",13527,96.57,2.9632
+"HLA-DRA","Normal_AML_BM","B",21287,97.87,3.2915
+"HLA-DRA","Normal_AML_BM","CD4 Memory T",23741,17.05,0.2262
+"HLA-DRA","Normal_AML_BM","CD8 Memory T",46530,23.69,0.3611
+"HLA-DRA","Normal_AML_BM","Cycling Progenitor",1377,85.48,1.9176
+"HLA-DRA","Normal_AML_BM","Early Erythroid",3274,30.82,0.2344
+"HLA-DRA","Normal_AML_BM","Early GMP",5449,55.37,0.9616
+"HLA-DRA","Normal_AML_BM","Early Lymphoid",443,81.27,2.0897
+"HLA-DRA","Normal_AML_BM","EoBasoMast Precursor",1607,43.25,0.743
+"HLA-DRA","Normal_AML_BM","HSC MPP",4920,82.66,2.0027
+"HLA-DRA","Normal_AML_BM","LMPP",1751,77.44,1.7583
+"HLA-DRA","Normal_AML_BM","Late Erythroid",3428,7.52,0.0934
+"HLA-DRA","Normal_AML_BM","Late GMP",5064,48.8,0.7582
+"HLA-DRA","Normal_AML_BM","MEP",1527,61.1,1.141
+"HLA-DRA","Normal_AML_BM","Megakaryocyte Precursor",160,37.5,0.5208
+"HLA-DRA","Normal_AML_BM","Monocyte",12487,88.08,2.3453
+"HLA-DRA","Normal_AML_BM","NK",21893,15.29,0.2247
+"HLA-DRA","Normal_AML_BM","Naive T",36361,8,0.1051
+"HLA-DRA","Normal_AML_BM","Plasma Cell",3682,33.95,0.3593
+"HLA-DRA","Normal_AML_BM","Pre-B",295,98.31,2.8598
+"HLA-DRA","Normal_AML_BM","Pro-B",160,91.25,2.9075
+"HLA-DRA","Normal_AML_BM","Pro-Monocyte",1974,66.72,1.456
+"HLA-DRA","Normal_AML_BM","Stromal",1325,84.37,1.4731
+"HLA-DRA","Normal_AML_BM","cDC",3410,99.5,4.5041
+"HLA-DRA","Normal_AML_BM","pDC",1222,98.69,3.1644
+"HOXA9","Healthy_Control","B",10220,0.9,0.0158
+"HOXA9","Healthy_Control","CD4 Memory T",6047,0.23,0.0036
+"HOXA9","Healthy_Control","CD8 Memory T",11327,0.59,0.0092
+"HOXA9","Healthy_Control","Cycling Progenitor",832,43.15,0.3607
+"HOXA9","Healthy_Control","Early Erythroid",3310,34.62,0.1863
+"HOXA9","Healthy_Control","Early GMP",2032,34.84,0.2743
+"HOXA9","Healthy_Control","Early Lymphoid",503,36.18,0.5365
+"HOXA9","Healthy_Control","EoBasoMast Precursor",362,33.98,0.3858
+"HOXA9","Healthy_Control","HSC MPP",7465,31.2,0.3571
+"HOXA9","Healthy_Control","LMPP",2125,38.21,0.3926
+"HOXA9","Healthy_Control","Late Erythroid",1063,5.55,0.0256
+"HOXA9","Healthy_Control","Late GMP",1342,14.01,0.1425
+"HOXA9","Healthy_Control","MEP",1978,33.01,0.2648
+"HOXA9","Healthy_Control","Megakaryocyte Precursor",313,15.33,0.1201
+"HOXA9","Healthy_Control","Monocyte",23589,1.02,0.0143
+"HOXA9","Healthy_Control","NK",6225,0.9,0.015
+"HOXA9","Healthy_Control","Naive T",11786,0.16,0.002
+"HOXA9","Healthy_Control","Plasma Cell",643,0.77,0.0057
+"HOXA9","Healthy_Control","Pre-B",2237,1.29,0.0142
+"HOXA9","Healthy_Control","Pro-B",792,5.93,0.0528
+"HOXA9","Healthy_Control","Pro-Monocyte",4130,1.65,0.02
+"HOXA9","Healthy_Control","Stromal",33,6.06,0.1127
+"HOXA9","Healthy_Control","cDC",2876,5.01,0.0397
+"HOXA9","Healthy_Control","pDC",1303,5.37,0.0495
+"HOXA9","Malignant","B",1678,5.66,0.0862
+"HOXA9","Malignant","CD4 Memory T",292,4.11,0.0483
+"HOXA9","Malignant","CD8 Memory T",594,4.54,0.0522
+"HOXA9","Malignant","Cycling Progenitor",19262,47.22,0.4117
+"HOXA9","Malignant","Early Erythroid",21378,27.24,0.1674
+"HOXA9","Malignant","Early GMP",87053,42.27,0.4389
+"HOXA9","Malignant","Early Lymphoid",21409,25.89,0.3446
+"HOXA9","Malignant","EoBasoMast Precursor",13344,25.46,0.322
+"HOXA9","Malignant","HSC MPP",95837,42.52,0.4507
+"HOXA9","Malignant","LMPP",67592,45.52,0.4593
+"HOXA9","Malignant","Late Erythroid",40337,6.92,0.0743
+"HOXA9","Malignant","Late GMP",54159,42.6,0.5243
+"HOXA9","Malignant","MEP",31974,34.56,0.4022
+"HOXA9","Malignant","Megakaryocyte Precursor",12765,44.31,0.6812
+"HOXA9","Malignant","Monocyte",145822,18.27,0.232
+"HOXA9","Malignant","NK",296,7.77,0.0786
+"HOXA9","Malignant","Naive T",393,6.87,0.0787
+"HOXA9","Malignant","Pre-B",6400,33.12,0.4084
+"HOXA9","Malignant","Pro-B",10619,6.98,0.0927
+"HOXA9","Malignant","Pro-Monocyte",51589,40.44,0.567
+"HOXA9","Malignant","Stromal",192,24.48,0.3963
+"HOXA9","Malignant","cDC",24676,35.55,0.3803
+"HOXA9","Malignant","pDC",16010,20.69,0.218
+"HOXA9","Normal_AML_BM","B",21827,1.72,0.0204
+"HOXA9","Normal_AML_BM","CD4 Memory T",25629,1.26,0.0126
+"HOXA9","Normal_AML_BM","CD8 Memory T",53208,1.19,0.0145
+"HOXA9","Normal_AML_BM","Cycling Progenitor",1377,53.45,0.4227
+"HOXA9","Normal_AML_BM","Early Erythroid",3274,26.6,0.1153
+"HOXA9","Normal_AML_BM","Early GMP",5449,40.14,0.436
+"HOXA9","Normal_AML_BM","Early Lymphoid",443,32.05,0.4416
+"HOXA9","Normal_AML_BM","EoBasoMast Precursor",1607,26.2,0.3332
+"HOXA9","Normal_AML_BM","HSC MPP",4920,34.61,0.3664
+"HOXA9","Normal_AML_BM","LMPP",1751,40.72,0.4123
+"HOXA9","Normal_AML_BM","Late Erythroid",3428,3.47,0.031
+"HOXA9","Normal_AML_BM","Late GMP",5064,33.17,0.3711
+"HOXA9","Normal_AML_BM","MEP",1527,37,0.4048
+"HOXA9","Normal_AML_BM","Megakaryocyte Precursor",160,20.62,0.2044
+"HOXA9","Normal_AML_BM","Monocyte",12487,8.37,0.0869
+"HOXA9","Normal_AML_BM","NK",22915,2.47,0.0292
+"HOXA9","Normal_AML_BM","Naive T",38591,0.83,0.0083
+"HOXA9","Normal_AML_BM","Plasma Cell",3776,2.36,0.0151
+"HOXA9","Normal_AML_BM","Pre-B",295,9.83,0.092
+"HOXA9","Normal_AML_BM","Pro-B",160,8.12,0.0779
+"HOXA9","Normal_AML_BM","Pro-Monocyte",1974,17.48,0.2371
+"HOXA9","Normal_AML_BM","Stromal",2189,45.36,0.397
+"HOXA9","Normal_AML_BM","cDC",3410,12.08,0.104
+"HOXA9","Normal_AML_BM","pDC",1222,10.97,0.1162
+"MEIS1","Healthy_Control","B",10220,0.18,0.0027
+"MEIS1","Healthy_Control","CD4 Memory T",6047,0.13,0.0018
+"MEIS1","Healthy_Control","CD8 Memory T",11327,0.19,0.0029
+"MEIS1","Healthy_Control","Cycling Progenitor",832,33.17,0.3052
+"MEIS1","Healthy_Control","Early Erythroid",3310,13.11,0.0657
+"MEIS1","Healthy_Control","Early GMP",2032,16.14,0.1276
+"MEIS1","Healthy_Control","Early Lymphoid",503,23.86,0.3128
+"MEIS1","Healthy_Control","EoBasoMast Precursor",362,11.05,0.1028
+"MEIS1","Healthy_Control","HSC MPP",7465,45.29,0.742
+"MEIS1","Healthy_Control","LMPP",2125,28.47,0.3524
+"MEIS1","Healthy_Control","Late Erythroid",1063,2.26,0.0267
+"MEIS1","Healthy_Control","Late GMP",1342,4.62,0.0433
+"MEIS1","Healthy_Control","MEP",1978,39.49,0.4309
+"MEIS1","Healthy_Control","Megakaryocyte Precursor",313,45.05,0.5274
+"MEIS1","Healthy_Control","Monocyte",23589,0.22,0.0028
+"MEIS1","Healthy_Control","NK",6225,0.47,0.0076
+"MEIS1","Healthy_Control","Naive T",11786,0.06,8e-04
+"MEIS1","Healthy_Control","Plasma Cell",643,0.31,0.0022
+"MEIS1","Healthy_Control","Pre-B",2237,0.89,0.0056
+"MEIS1","Healthy_Control","Pro-B",792,3.53,0.029
+"MEIS1","Healthy_Control","Pro-Monocyte",4130,0.49,0.0062
+"MEIS1","Healthy_Control","Stromal",33,6.06,0.1028
+"MEIS1","Healthy_Control","cDC",2876,0.94,0.0069
+"MEIS1","Healthy_Control","pDC",1303,3.84,0.0268
+"MEIS1","Malignant","B",1678,2.27,0.032
+"MEIS1","Malignant","CD4 Memory T",292,1.37,0.0186
+"MEIS1","Malignant","CD8 Memory T",594,2.02,0.0205
+"MEIS1","Malignant","Cycling Progenitor",19262,27.08,0.1762
+"MEIS1","Malignant","Early Erythroid",21378,12.83,0.0649
+"MEIS1","Malignant","Early GMP",87053,20.65,0.1597
+"MEIS1","Malignant","Early Lymphoid",21409,16.79,0.1815
+"MEIS1","Malignant","EoBasoMast Precursor",13344,14.5,0.1363
+"MEIS1","Malignant","HSC MPP",95837,28.46,0.2611
+"MEIS1","Malignant","LMPP",67592,25.64,0.2039
+"MEIS1","Malignant","Late Erythroid",40337,1.73,0.0178
+"MEIS1","Malignant","Late GMP",54159,18.12,0.1691
+"MEIS1","Malignant","MEP",31974,28.34,0.2443
+"MEIS1","Malignant","Megakaryocyte Precursor",12765,34.87,0.3587
+"MEIS1","Malignant","Monocyte",145822,5.41,0.0546
+"MEIS1","Malignant","NK",296,4.05,0.0294
+"MEIS1","Malignant","Naive T",393,3.31,0.0451
+"MEIS1","Malignant","Pre-B",6400,16.72,0.1463
+"MEIS1","Malignant","Pro-B",10619,3.97,0.0454
+"MEIS1","Malignant","Pro-Monocyte",51589,17.63,0.1776
+"MEIS1","Malignant","Stromal",192,7.29,0.1053
+"MEIS1","Malignant","cDC",24676,12.11,0.1023
+"MEIS1","Malignant","pDC",16010,10.28,0.0817
+"MEIS1","Normal_AML_BM","B",21827,0.45,0.0055
+"MEIS1","Normal_AML_BM","CD4 Memory T",25629,0.51,0.0047
+"MEIS1","Normal_AML_BM","CD8 Memory T",53208,0.47,0.0055
+"MEIS1","Normal_AML_BM","Cycling Progenitor",1377,26.65,0.1675
+"MEIS1","Normal_AML_BM","Early Erythroid",3274,6.84,0.0226
+"MEIS1","Normal_AML_BM","Early GMP",5449,27.68,0.2692
+"MEIS1","Normal_AML_BM","Early Lymphoid",443,12.19,0.1323
+"MEIS1","Normal_AML_BM","EoBasoMast Precursor",1607,14.62,0.1476
+"MEIS1","Normal_AML_BM","HSC MPP",4920,28.19,0.2788
+"MEIS1","Normal_AML_BM","LMPP",1751,29.87,0.2691
+"MEIS1","Normal_AML_BM","Late Erythroid",3428,0.64,0.0069
+"MEIS1","Normal_AML_BM","Late GMP",5064,21.88,0.2254
+"MEIS1","Normal_AML_BM","MEP",1527,28.42,0.263
+"MEIS1","Normal_AML_BM","Megakaryocyte Precursor",160,40.63,0.4126
+"MEIS1","Normal_AML_BM","Monocyte",12487,2.48,0.0242
+"MEIS1","Normal_AML_BM","NK",22915,0.93,0.0102
+"MEIS1","Normal_AML_BM","Naive T",38591,0.35,0.0033
+"MEIS1","Normal_AML_BM","Plasma Cell",3776,0.93,0.0067
+"MEIS1","Normal_AML_BM","Pre-B",295,3.05,0.0223
+"MEIS1","Normal_AML_BM","Pro-B",160,6.87,0.0776
+"MEIS1","Normal_AML_BM","Pro-Monocyte",1974,8.56,0.1037
+"MEIS1","Normal_AML_BM","Stromal",2189,31.57,0.2034
+"MEIS1","Normal_AML_BM","cDC",3410,2.81,0.0244
+"MEIS1","Normal_AML_BM","pDC",1222,3.84,0.0348
+"CDK1","Healthy_Control","B",10220,0.39,0.0068
+"CDK1","Healthy_Control","CD4 Memory T",6047,0.81,0.0141
+"CDK1","Healthy_Control","CD8 Memory T",11327,0.68,0.0099
+"CDK1","Healthy_Control","Cycling Progenitor",832,37.86,0.3808
+"CDK1","Healthy_Control","Early Erythroid",3310,46.28,0.3768
+"CDK1","Healthy_Control","Early GMP",2032,4.58,0.0285
+"CDK1","Healthy_Control","Early Lymphoid",503,2.98,0.0242
+"CDK1","Healthy_Control","EoBasoMast Precursor",362,6.63,0.0684
+"CDK1","Healthy_Control","HSC MPP",7465,1.11,0.0087
+"CDK1","Healthy_Control","LMPP",2125,1.13,0.0078
+"CDK1","Healthy_Control","Late Erythroid",1063,54.28,0.7446
+"CDK1","Healthy_Control","Late GMP",1342,12,0.132
+"CDK1","Healthy_Control","MEP",1978,10.87,0.0867
+"CDK1","Healthy_Control","Megakaryocyte Precursor",313,16.29,0.1549
+"CDK1","Healthy_Control","Monocyte",23589,0.45,0.0058
+"CDK1","Healthy_Control","NK",6225,0.56,0.0092
+"CDK1","Healthy_Control","Naive T",11786,0.63,0.0112
+"CDK1","Healthy_Control","Plasma Cell",643,2.18,0.0207
+"CDK1","Healthy_Control","Pre-B",2237,19.27,0.2499
+"CDK1","Healthy_Control","Pro-B",792,11.62,0.1297
+"CDK1","Healthy_Control","Pro-Monocyte",4130,10.17,0.1477
+"CDK1","Healthy_Control","Stromal",33,0,0
+"CDK1","Healthy_Control","cDC",2876,9.63,0.1062
+"CDK1","Healthy_Control","pDC",1303,10.13,0.1224
+"CDK1","Malignant","B",1678,0.42,0.0056
+"CDK1","Malignant","CD4 Memory T",292,0,0
+"CDK1","Malignant","CD8 Memory T",594,0.67,0.0051
+"CDK1","Malignant","Cycling Progenitor",19262,46.12,0.3723
+"CDK1","Malignant","Early Erythroid",21378,39.81,0.3405
+"CDK1","Malignant","Early GMP",87053,3.18,0.0203
+"CDK1","Malignant","Early Lymphoid",21409,1.18,0.0103
+"CDK1","Malignant","EoBasoMast Precursor",13344,3.68,0.0307
+"CDK1","Malignant","HSC MPP",95837,1.25,0.0087
+"CDK1","Malignant","LMPP",67592,1.33,0.0081
+"CDK1","Malignant","Late Erythroid",40337,29.84,0.3898
+"CDK1","Malignant","Late GMP",54159,8.24,0.0701
+"CDK1","Malignant","MEP",31974,5.13,0.0356
+"CDK1","Malignant","Megakaryocyte Precursor",12765,5.55,0.0416
+"CDK1","Malignant","Monocyte",145822,1.19,0.0108
+"CDK1","Malignant","NK",296,2.03,0.0175
+"CDK1","Malignant","Naive T",393,0.25,0.0017
+"CDK1","Malignant","Pre-B",6400,30.21,0.2714
+"CDK1","Malignant","Pro-B",10619,1.97,0.0187
+"CDK1","Malignant","Pro-Monocyte",51589,9.86,0.0979
+"CDK1","Malignant","Stromal",192,1.56,0.012
+"CDK1","Malignant","cDC",24676,7.52,0.0595
+"CDK1","Malignant","pDC",16010,7.09,0.0647
+"CDK1","Normal_AML_BM","B",21827,0.38,0.0052
+"CDK1","Normal_AML_BM","CD4 Memory T",25629,0.75,0.0078
+"CDK1","Normal_AML_BM","CD8 Memory T",53208,1.01,0.011
+"CDK1","Normal_AML_BM","Cycling Progenitor",1377,44.15,0.3343
+"CDK1","Normal_AML_BM","Early Erythroid",3274,55.1,0.4319
+"CDK1","Normal_AML_BM","Early GMP",5449,1.61,0.0097
+"CDK1","Normal_AML_BM","Early Lymphoid",443,1.81,0.0142
+"CDK1","Normal_AML_BM","EoBasoMast Precursor",1607,1.62,0.0151
+"CDK1","Normal_AML_BM","HSC MPP",4920,1.06,0.0088
+"CDK1","Normal_AML_BM","LMPP",1751,1.77,0.0109
+"CDK1","Normal_AML_BM","Late Erythroid",3428,26.96,0.3947
+"CDK1","Normal_AML_BM","Late GMP",5064,2.8,0.0228
+"CDK1","Normal_AML_BM","MEP",1527,9.69,0.0801
+"CDK1","Normal_AML_BM","Megakaryocyte Precursor",160,21.25,0.221
+"CDK1","Normal_AML_BM","Monocyte",12487,0.48,0.0043
+"CDK1","Normal_AML_BM","NK",22915,0.76,0.0086
+"CDK1","Normal_AML_BM","Naive T",38591,0.4,0.0049
+"CDK1","Normal_AML_BM","Plasma Cell",3776,8,0.0489
+"CDK1","Normal_AML_BM","Pre-B",295,22.38,0.2322
+"CDK1","Normal_AML_BM","Pro-B",160,3.75,0.0332
+"CDK1","Normal_AML_BM","Pro-Monocyte",1974,6.79,0.0655
+"CDK1","Normal_AML_BM","Stromal",2189,5.8,0.0258
+"CDK1","Normal_AML_BM","cDC",3410,4.05,0.0308
+"CDK1","Normal_AML_BM","pDC",1222,6.63,0.0583
+"BIRC5","Healthy_Control","B",10220,0.47,0.0083
+"BIRC5","Healthy_Control","CD4 Memory T",6047,1.26,0.0198
+"BIRC5","Healthy_Control","CD8 Memory T",11327,0.82,0.0137
+"BIRC5","Healthy_Control","Cycling Progenitor",832,57.21,0.6753
+"BIRC5","Healthy_Control","Early Erythroid",3310,60.3,0.6193
+"BIRC5","Healthy_Control","Early GMP",2032,9.35,0.0705
+"BIRC5","Healthy_Control","Early Lymphoid",503,5.37,0.0495
+"BIRC5","Healthy_Control","EoBasoMast Precursor",362,10.5,0.1269
+"BIRC5","Healthy_Control","HSC MPP",7465,1.54,0.0098
+"BIRC5","Healthy_Control","LMPP",2125,2.78,0.0211
+"BIRC5","Healthy_Control","Late Erythroid",1063,55.31,0.7606
+"BIRC5","Healthy_Control","Late GMP",1342,20.34,0.2531
+"BIRC5","Healthy_Control","MEP",1978,15.01,0.136
+"BIRC5","Healthy_Control","Megakaryocyte Precursor",313,29.07,0.3841
+"BIRC5","Healthy_Control","Monocyte",23589,0.87,0.012
+"BIRC5","Healthy_Control","NK",6225,1.09,0.0199
+"BIRC5","Healthy_Control","Naive T",11786,0.86,0.0151
+"BIRC5","Healthy_Control","Plasma Cell",643,4.2,0.0481
+"BIRC5","Healthy_Control","Pre-B",2237,27.04,0.4269
+"BIRC5","Healthy_Control","Pro-B",792,21.97,0.3295
+"BIRC5","Healthy_Control","Pro-Monocyte",4130,18.28,0.2736
+"BIRC5","Healthy_Control","Stromal",33,0,0
+"BIRC5","Healthy_Control","cDC",2876,14.29,0.1672
+"BIRC5","Healthy_Control","pDC",1303,12.66,0.175
+"BIRC5","Malignant","B",1678,0.42,0.0046
+"BIRC5","Malignant","CD4 Memory T",292,0.35,0.0017
+"BIRC5","Malignant","CD8 Memory T",594,0.84,0.0098
+"BIRC5","Malignant","Cycling Progenitor",19262,62.59,0.6304
+"BIRC5","Malignant","Early Erythroid",21378,50.32,0.506
+"BIRC5","Malignant","Early GMP",87053,4.28,0.0288
+"BIRC5","Malignant","Early Lymphoid",21409,1.97,0.016
+"BIRC5","Malignant","EoBasoMast Precursor",13344,5.17,0.0492
+"BIRC5","Malignant","HSC MPP",95837,1.03,0.007
+"BIRC5","Malignant","LMPP",67592,1.36,0.0083
+"BIRC5","Malignant","Late Erythroid",40337,34.73,0.4667
+"BIRC5","Malignant","Late GMP",54159,13.99,0.1367
+"BIRC5","Malignant","MEP",31974,8.08,0.0675
+"BIRC5","Malignant","Megakaryocyte Precursor",12765,9.04,0.0871
+"BIRC5","Malignant","Monocyte",145822,1.54,0.0141
+"BIRC5","Malignant","NK",296,2.03,0.0173
+"BIRC5","Malignant","Naive T",393,0.51,0.0084
+"BIRC5","Malignant","Pre-B",6400,49.79,0.564
+"BIRC5","Malignant","Pro-B",10619,5.03,0.0533
+"BIRC5","Malignant","Pro-Monocyte",51589,17.5,0.1976
+"BIRC5","Malignant","Stromal",192,1.04,0.0141
+"BIRC5","Malignant","cDC",24676,12.5,0.1196
+"BIRC5","Malignant","pDC",16010,10.57,0.1138
+"BIRC5","Normal_AML_BM","B",21827,0.38,0.0049
+"BIRC5","Normal_AML_BM","CD4 Memory T",25629,0.73,0.0077
+"BIRC5","Normal_AML_BM","CD8 Memory T",53208,1.22,0.0144
+"BIRC5","Normal_AML_BM","Cycling Progenitor",1377,68.77,0.7551
+"BIRC5","Normal_AML_BM","Early Erythroid",3274,69.61,0.7009
+"BIRC5","Normal_AML_BM","Early GMP",5449,3.01,0.0216
+"BIRC5","Normal_AML_BM","Early Lymphoid",443,2.26,0.0172
+"BIRC5","Normal_AML_BM","EoBasoMast Precursor",1607,1.05,0.0106
+"BIRC5","Normal_AML_BM","HSC MPP",4920,2.03,0.0164
+"BIRC5","Normal_AML_BM","LMPP",1751,1.37,0.0101
+"BIRC5","Normal_AML_BM","Late Erythroid",3428,27.74,0.3673
+"BIRC5","Normal_AML_BM","Late GMP",5064,5.99,0.06
+"BIRC5","Normal_AML_BM","MEP",1527,14.34,0.1441
+"BIRC5","Normal_AML_BM","Megakaryocyte Precursor",160,28.12,0.3208
+"BIRC5","Normal_AML_BM","Monocyte",12487,0.93,0.0094
+"BIRC5","Normal_AML_BM","NK",22915,1.18,0.0149
+"BIRC5","Normal_AML_BM","Naive T",38591,0.33,0.004
+"BIRC5","Normal_AML_BM","Plasma Cell",3776,12.29,0.0999
+"BIRC5","Normal_AML_BM","Pre-B",295,31.87,0.4349
+"BIRC5","Normal_AML_BM","Pro-B",160,13.12,0.1651
+"BIRC5","Normal_AML_BM","Pro-Monocyte",1974,12.41,0.1549
+"BIRC5","Normal_AML_BM","Stromal",2189,6.9,0.0367
+"BIRC5","Normal_AML_BM","cDC",3410,4.37,0.0409
+"BIRC5","Normal_AML_BM","pDC",1222,8.43,0.0966
+"FAM30A_unified","Healthy_Control","B",10220,17.44,0.3211
+"FAM30A_unified","Healthy_Control","CD4 Memory T",6047,0.61,0.0065
+"FAM30A_unified","Healthy_Control","CD8 Memory T",11327,1.34,0.0177
+"FAM30A_unified","Healthy_Control","Cycling Progenitor",832,67.07,1.0069
+"FAM30A_unified","Healthy_Control","Early Erythroid",3310,36.46,0.292
+"FAM30A_unified","Healthy_Control","Early GMP",2032,58.56,0.7947
+"FAM30A_unified","Healthy_Control","Early Lymphoid",503,74.16,1.6834
+"FAM30A_unified","Healthy_Control","EoBasoMast Precursor",362,32.87,0.3629
+"FAM30A_unified","Healthy_Control","HSC MPP",7465,69.7,1.3227
+"FAM30A_unified","Healthy_Control","LMPP",2125,87.91,1.6461
+"FAM30A_unified","Healthy_Control","Late Erythroid",1063,4.04,0.0481
+"FAM30A_unified","Healthy_Control","Late GMP",1342,9.09,0.0743
+"FAM30A_unified","Healthy_Control","MEP",1978,56.67,0.66
+"FAM30A_unified","Healthy_Control","Megakaryocyte Precursor",313,56.23,0.796
+"FAM30A_unified","Healthy_Control","Monocyte",23589,0.88,0.0092
+"FAM30A_unified","Healthy_Control","NK",6225,1.06,0.0167
+"FAM30A_unified","Healthy_Control","Naive T",11786,0.54,0.0071
+"FAM30A_unified","Healthy_Control","Plasma Cell",643,22.09,0.2723
+"FAM30A_unified","Healthy_Control","Pre-B",2237,17.62,0.2805
+"FAM30A_unified","Healthy_Control","Pro-B",792,31.44,0.471
+"FAM30A_unified","Healthy_Control","Pro-Monocyte",4130,0.9,0.0095
+"FAM30A_unified","Healthy_Control","Stromal",33,6.06,0.0828
+"FAM30A_unified","Healthy_Control","cDC",2876,1.63,0.01
+"FAM30A_unified","Healthy_Control","pDC",1303,19.95,0.2291
+"FAM30A_unified","Malignant","B",1678,28.85,0.5196
+"FAM30A_unified","Malignant","CD4 Memory T",292,4.79,0.0716
+"FAM30A_unified","Malignant","CD8 Memory T",594,7.07,0.0838
+"FAM30A_unified","Malignant","Cycling Progenitor",19262,72.52,0.9549
+"FAM30A_unified","Malignant","Early Erythroid",21378,34.69,0.2872
+"FAM30A_unified","Malignant","Early GMP",87053,55.81,0.6892
+"FAM30A_unified","Malignant","Early Lymphoid",21409,73.26,1.4562
+"FAM30A_unified","Malignant","EoBasoMast Precursor",13344,30.76,0.3292
+"FAM30A_unified","Malignant","HSC MPP",95837,78.19,1.3898
+"FAM30A_unified","Malignant","LMPP",67592,81.6,1.42
+"FAM30A_unified","Malignant","Late Erythroid",40337,4.39,0.0545
+"FAM30A_unified","Malignant","Late GMP",54159,21.19,0.2218
+"FAM30A_unified","Malignant","MEP",31974,55.99,0.6575
+"FAM30A_unified","Malignant","Megakaryocyte Precursor",12765,46.24,0.5801
+"FAM30A_unified","Malignant","Monocyte",145822,2.17,0.0215
+"FAM30A_unified","Malignant","NK",296,8.44,0.1238
+"FAM30A_unified","Malignant","Naive T",393,7.89,0.1234
+"FAM30A_unified","Malignant","Pre-B",6400,32.62,0.3748
+"FAM30A_unified","Malignant","Pro-B",10619,28.37,0.4106
+"FAM30A_unified","Malignant","Pro-Monocyte",51589,3.19,0.0331
+"FAM30A_unified","Malignant","Stromal",192,20.83,0.2826
+"FAM30A_unified","Malignant","cDC",24676,6.59,0.0636
+"FAM30A_unified","Malignant","pDC",16010,32.15,0.4117
+"FAM30A_unified","Normal_AML_BM","B",21827,20.21,0.3214
+"FAM30A_unified","Normal_AML_BM","CD4 Memory T",25629,3.38,0.0385
+"FAM30A_unified","Normal_AML_BM","CD8 Memory T",53208,2.4,0.0297
+"FAM30A_unified","Normal_AML_BM","Cycling Progenitor",1377,74.95,0.9875
+"FAM30A_unified","Normal_AML_BM","Early Erythroid",3274,30.3,0.1687
+"FAM30A_unified","Normal_AML_BM","Early GMP",5449,44.3,0.4965
+"FAM30A_unified","Normal_AML_BM","Early Lymphoid",443,62.98,1.1762
+"FAM30A_unified","Normal_AML_BM","EoBasoMast Precursor",1607,25.32,0.2703
+"FAM30A_unified","Normal_AML_BM","HSC MPP",4920,67.31,1.042
+"FAM30A_unified","Normal_AML_BM","LMPP",1751,75.95,1.0766
+"FAM30A_unified","Normal_AML_BM","Late Erythroid",3428,2.16,0.0197
+"FAM30A_unified","Normal_AML_BM","Late GMP",5064,20.5,0.2112
+"FAM30A_unified","Normal_AML_BM","MEP",1527,44.27,0.4504
+"FAM30A_unified","Normal_AML_BM","Megakaryocyte Precursor",160,61.88,0.7559
+"FAM30A_unified","Normal_AML_BM","Monocyte",12487,2.15,0.0243
+"FAM30A_unified","Normal_AML_BM","NK",22915,1.94,0.0255
+"FAM30A_unified","Normal_AML_BM","Naive T",38591,2.28,0.0282
+"FAM30A_unified","Normal_AML_BM","Plasma Cell",3776,28.68,0.2975
+"FAM30A_unified","Normal_AML_BM","Pre-B",295,29.49,0.4719
+"FAM30A_unified","Normal_AML_BM","Pro-B",160,60.62,1.1289
+"FAM30A_unified","Normal_AML_BM","Pro-Monocyte",1974,9.22,0.1167
+"FAM30A_unified","Normal_AML_BM","Stromal",2189,51.21,0.621
+"FAM30A_unified","Normal_AML_BM","cDC",3410,3.17,0.0232
+"FAM30A_unified","Normal_AML_BM","pDC",1222,29.78,0.2926
+"CT45A2","Healthy_Control","B",2432,0,0
+"CT45A2","Healthy_Control","CD4 Memory T",2741,0,0
+"CT45A2","Healthy_Control","CD8 Memory T",3589,0,0
+"CT45A2","Healthy_Control","Cycling Progenitor",716,0,0
+"CT45A2","Healthy_Control","Early Erythroid",1834,0,0
+"CT45A2","Healthy_Control","Early GMP",1788,0,0
+"CT45A2","Healthy_Control","Early Lymphoid",403,0,0
+"CT45A2","Healthy_Control","EoBasoMast Precursor",332,0,0
+"CT45A2","Healthy_Control","HSC MPP",7110,0,0
+"CT45A2","Healthy_Control","LMPP",2049,0,0
+"CT45A2","Healthy_Control","Late Erythroid",546,0,0
+"CT45A2","Healthy_Control","Late GMP",992,0,0
+"CT45A2","Healthy_Control","MEP",1720,0,0
+"CT45A2","Healthy_Control","Megakaryocyte Precursor",272,0,0
+"CT45A2","Healthy_Control","Monocyte",4578,0,0
+"CT45A2","Healthy_Control","NK",2021,0,0
+"CT45A2","Healthy_Control","Naive T",6032,0,0
+"CT45A2","Healthy_Control","Plasma Cell",216,0,0
+"CT45A2","Healthy_Control","Pre-B",879,0,0
+"CT45A2","Healthy_Control","Pro-B",419,0,0
+"CT45A2","Healthy_Control","Pro-Monocyte",1584,0,0
+"CT45A2","Healthy_Control","cDC",624,0,0
+"CT45A2","Healthy_Control","pDC",469,0,0
+"CT45A2","Malignant","Cycling Progenitor",13343,0.01,0
+"CT45A2","Malignant","Early Erythroid",15869,0,0
+"CT45A2","Malignant","Early GMP",61201,0,0
+"CT45A2","Malignant","Early Lymphoid",10628,0,0
+"CT45A2","Malignant","EoBasoMast Precursor",7023,0.01,1e-04
+"CT45A2","Malignant","HSC MPP",61303,0.02,0
+"CT45A2","Malignant","LMPP",41048,0.01,0
+"CT45A2","Malignant","Late Erythroid",33626,0,0
+"CT45A2","Malignant","Late GMP",43339,0,0
+"CT45A2","Malignant","MEP",18820,0.02,1e-04
+"CT45A2","Malignant","Megakaryocyte Precursor",2170,0.09,2e-04
+"CT45A2","Malignant","Monocyte",103883,0,0
+"CT45A2","Malignant","Pre-B",6139,0,0
+"CT45A2","Malignant","Pro-B",9890,0,0
+"CT45A2","Malignant","Pro-Monocyte",39617,0,0
+"CT45A2","Malignant","cDC",19115,0,0
+"CT45A2","Malignant","pDC",12229,0,0
+"CT45A2","Normal_AML_BM","B",12217,0,0
+"CT45A2","Normal_AML_BM","CD4 Memory T",16621,0,0
+"CT45A2","Normal_AML_BM","CD8 Memory T",27271,0,0
+"CT45A2","Normal_AML_BM","NK",13592,0,0
+"CT45A2","Normal_AML_BM","Naive T",28344,0,0
+"CT45A2","Normal_AML_BM","Plasma Cell",2831,0,0
+"CT45A2","Normal_AML_BM","Stromal",2121,0,0
+"NFKB2","Malignant","Plasma Cell",124,29.84,0.1633
+"NEK9","Malignant","Plasma Cell",124,8.06,0.029
+"HOXA7","Malignant","Plasma Cell",124,1.61,0.0209
+"ARPC5L","Malignant","Plasma Cell",124,58.87,0.4142
+"FAM30A","Malignant","Plasma Cell",124,29.84,0.3323
+"CD74","Malignant","Plasma Cell",124,82.26,1.5445
+"CIITA","Malignant","Plasma Cell",124,0.81,0.0027
+"HLA-DRA","Malignant","Plasma Cell",124,24.19,0.2896
+"HOXA9","Malignant","Plasma Cell",124,4.84,0.088
+"MEIS1","Malignant","Plasma Cell",124,1.61,0.017
+"CDK1","Malignant","Plasma Cell",124,4.84,0.045
+"BIRC5","Malignant","Plasma Cell",124,4.03,0.0353
+"CT45A2","Malignant","B",374,0,0
+"CT45A2","Malignant","CD4 Memory T",222,0,0
+"CT45A2","Malignant","CD8 Memory T",351,0,0
+"CT45A2","Malignant","NK",250,0,0
+"CT45A2","Malignant","Naive T",304,0,0
+"CT45A2","Malignant","Plasma Cell",94,0,0
+"CT45A2","Normal_AML_BM","Cycling Progenitor",406,0,0
+"CT45A2","Normal_AML_BM","Early Erythroid",927,0,0
+"CT45A2","Normal_AML_BM","Early GMP",330,0,0
+"CT45A2","Normal_AML_BM","Early Lymphoid",86,0,0
+"CT45A2","Normal_AML_BM","EoBasoMast Precursor",54,0,0
+"CT45A2","Normal_AML_BM","HSC MPP",1095,0,0
+"CT45A2","Normal_AML_BM","LMPP",188,0,0
+"CT45A2","Normal_AML_BM","Late Erythroid",156,0,0
+"CT45A2","Normal_AML_BM","Late GMP",196,0,0
+"CT45A2","Normal_AML_BM","MEP",322,0,0
+"CT45A2","Normal_AML_BM","Megakaryocyte Precursor",62,0,0
+"CT45A2","Normal_AML_BM","Monocyte",2308,0,0
+"CT45A2","Normal_AML_BM","Pro-Monocyte",234,0,0
+"CT45A2","Normal_AML_BM","cDC",123,0,0
+"CT45A2","Normal_AML_BM","pDC",99,0,0
+"FAM30A_unified","Malignant","Plasma Cell",124,29.84,0.3323
+"CT45A2","Malignant","Stromal",126,0,0
+"CT45A2","Normal_AML_BM","Pre-B",33,0,0
+"CT45A2","Normal_AML_BM","Pro-B",14,0,0
+"KIAA0125","Healthy_Control","B",1333,0.08,0.0021
+"KIAA0125","Healthy_Control","CD4 Memory T",2014,0,0
+"KIAA0125","Healthy_Control","CD8 Memory T",2130,0,0
+"KIAA0125","Healthy_Control","Cycling Progenitor",217,47.92,0.9288
+"KIAA0125","Healthy_Control","Early Erythroid",1000,31.2,0.3873
+"KIAA0125","Healthy_Control","Early GMP",403,48.63,0.9328
+"KIAA0125","Healthy_Control","Early Lymphoid",152,57.24,1.7828
+"KIAA0125","Healthy_Control","EoBasoMast Precursor",66,39.39,0.4494
+"KIAA0125","Healthy_Control","HSC MPP",2214,87.35,2.0113
+"KIAA0125","Healthy_Control","LMPP",517,86.07,2.1168
+"KIAA0125","Healthy_Control","Late Erythroid",403,6.2,0.0731
+"KIAA0125","Healthy_Control","Late GMP",359,6.41,0.0482
+"KIAA0125","Healthy_Control","MEP",686,67.35,0.9571
+"KIAA0125","Healthy_Control","Megakaryocyte Precursor",92,67.39,1.0327
+"KIAA0125","Healthy_Control","Monocyte",2708,0,0
+"KIAA0125","Healthy_Control","NK",1180,0,0
+"KIAA0125","Healthy_Control","Naive T",3777,0,0
+"KIAA0125","Healthy_Control","Plasma Cell",128,0.78,0.0286
+"KIAA0125","Healthy_Control","Pre-B",488,1.43,0.0209
+"KIAA0125","Healthy_Control","Pro-B",143,18.18,0.2508
+"KIAA0125","Healthy_Control","Pro-Monocyte",865,0,0
+"KIAA0125","Healthy_Control","Stromal",1,0,0
+"KIAA0125","Healthy_Control","cDC",318,0.31,9e-04
+"KIAA0125","Healthy_Control","pDC",251,7.97,0.1545
+"KIAA0125","Malignant","Cycling Progenitor",2104,87.54,1.3727
+"KIAA0125","Malignant","Early Erythroid",1493,77.09,0.8386
+"KIAA0125","Malignant","Early GMP",7425,75.06,1.1257
+"KIAA0125","Malignant","Early Lymphoid",1225,96.82,2.2265
+"KIAA0125","Malignant","EoBasoMast Precursor",672,46.88,0.5434
+"KIAA0125","Malignant","HSC MPP",13456,90.62,1.7209
+"KIAA0125","Malignant","LMPP",6496,95.29,1.9102
+"KIAA0125","Malignant","Late Erythroid",1509,22.53,0.2883
+"KIAA0125","Malignant","Late GMP",7781,32.1,0.3764
+"KIAA0125","Malignant","MEP",4487,73.54,1.0024
+"KIAA0125","Malignant","Megakaryocyte Precursor",647,82.69,1.222
+"KIAA0125","Malignant","Monocyte",13881,2.24,0.027
+"KIAA0125","Malignant","Pre-B",3,33.33,0.424
+"KIAA0125","Malignant","Pro-Monocyte",4398,13.8,0.1454
+"KIAA0125","Malignant","cDC",2589,22.44,0.2329
+"KIAA0125","Malignant","pDC",1344,86.53,1.2915
+"KIAA0125","Normal_AML_BM","B",1145,26.46,0.4826
+"KIAA0125","Normal_AML_BM","CD4 Memory T",2916,1.89,0.023
+"KIAA0125","Normal_AML_BM","CD8 Memory T",2667,1.84,0.0254
+"KIAA0125","Normal_AML_BM","NK",477,3.14,0.0431
+"KIAA0125","Normal_AML_BM","Naive T",5920,1.74,0.0227
+"KIAA0125","Normal_AML_BM","Plasma Cell",701,29.39,0.268
+"KIAA0125","Normal_AML_BM","Stromal",21,33.33,0.6259
+"CT45A2","Healthy_Control","Stromal",23,0,0
+"NFKB2","Preleukemic","B",2,50,0.0625
+"NFKB2","Preleukemic","Cycling Progenitor",46,47.83,0.3316
+"NFKB2","Preleukemic","Early Erythroid",51,35.29,0.1404
+"NFKB2","Preleukemic","Early GMP",58,31.03,0.2259
+"NFKB2","Preleukemic","Early Lymphoid",12,8.33,0.0102
+"NFKB2","Preleukemic","EoBasoMast Precursor",22,9.09,0.0467
+"NFKB2","Preleukemic","HSC MPP",2959,44.37,0.3412
+"NFKB2","Preleukemic","LMPP",127,48.03,0.27
+"NFKB2","Preleukemic","Late Erythroid",95,21.05,0.1708
+"NFKB2","Preleukemic","MEP",337,43.62,0.2603
+"NFKB2","Preleukemic","Megakaryocyte Precursor",36,50,0.2665
+"NFKB2","Preleukemic","Stromal",3,33.33,0.0466
+"NFKB2","Preleukemic","pDC",4,25,0.003
+"NEK9","Preleukemic","B",2,0,0
+"NEK9","Preleukemic","Cycling Progenitor",46,15.22,0.0391
+"NEK9","Preleukemic","Early Erythroid",51,13.73,0.1351
+"NEK9","Preleukemic","Early GMP",58,12.07,0.0665
+"NEK9","Preleukemic","Early Lymphoid",12,16.67,0.0638
+"NEK9","Preleukemic","EoBasoMast Precursor",22,0,0
+"NEK9","Preleukemic","HSC MPP",2959,16.39,0.0937
+"NEK9","Preleukemic","LMPP",127,14.96,0.1313
+"NEK9","Preleukemic","Late Erythroid",95,8.42,0.0542
+"NEK9","Preleukemic","MEP",337,12.76,0.0693
+"NEK9","Preleukemic","Megakaryocyte Precursor",36,19.44,0.0823
+"NEK9","Preleukemic","Stromal",3,0,0
+"NEK9","Preleukemic","pDC",4,0,0
+"HOXA7","Preleukemic","B",2,0,0
+"HOXA7","Preleukemic","Cycling Progenitor",46,10.87,0.0356
+"HOXA7","Preleukemic","Early Erythroid",51,7.84,0.0258
+"HOXA7","Preleukemic","Early GMP",58,6.9,0.07
+"HOXA7","Preleukemic","Early Lymphoid",12,25,0.3293
+"HOXA7","Preleukemic","EoBasoMast Precursor",22,13.64,0.0555
+"HOXA7","Preleukemic","HSC MPP",2959,7.33,0.0391
+"HOXA7","Preleukemic","LMPP",127,7.09,0.0737
+"HOXA7","Preleukemic","Late Erythroid",95,1.05,0.0029
+"HOXA7","Preleukemic","MEP",337,7.72,0.0356
+"HOXA7","Preleukemic","Megakaryocyte Precursor",36,8.33,0.0042
+"HOXA7","Preleukemic","Stromal",3,0,0
+"HOXA7","Preleukemic","pDC",4,0,0
+"ARPC5L","Preleukemic","B",2,50,1.3214
+"ARPC5L","Preleukemic","Cycling Progenitor",46,69.57,0.8817
+"ARPC5L","Preleukemic","Early Erythroid",51,74.51,0.7609
+"ARPC5L","Preleukemic","Early GMP",58,63.79,0.781
+"ARPC5L","Preleukemic","Early Lymphoid",12,58.33,1.0342
+"ARPC5L","Preleukemic","EoBasoMast Precursor",22,36.36,0.313
+"ARPC5L","Preleukemic","HSC MPP",2959,63.23,0.8544
+"ARPC5L","Preleukemic","LMPP",127,70.08,0.7962
+"ARPC5L","Preleukemic","Late Erythroid",95,37.89,0.2095
+"ARPC5L","Preleukemic","MEP",337,67.66,0.717
+"ARPC5L","Preleukemic","Megakaryocyte Precursor",36,91.67,1.2825
+"ARPC5L","Preleukemic","Stromal",3,33.33,0.3812
+"ARPC5L","Preleukemic","pDC",4,25,0.477
+"KIAA0125","Malignant","B",4,25,0.0386
+"KIAA0125","Malignant","CD4 Memory T",1,0,0
+"KIAA0125","Malignant","CD8 Memory T",1,0,0
+"KIAA0125","Malignant","Naive T",3,33.33,1.1999
+"KIAA0125","Malignant","Pro-B",32,84.38,2.3538
+"KIAA0125","Malignant","Stromal",5,80,1.8157
+"KIAA0125","Preleukemic","B",2,100,1.7103
+"KIAA0125","Preleukemic","Cycling Progenitor",46,93.48,1.5775
+"KIAA0125","Preleukemic","Early Erythroid",51,92.16,1.0719
+"KIAA0125","Preleukemic","Early GMP",58,82.76,1.3269
+"KIAA0125","Preleukemic","Early Lymphoid",12,100,3.0339
+"KIAA0125","Preleukemic","EoBasoMast Precursor",22,63.64,0.5188
+"KIAA0125","Preleukemic","HSC MPP",2959,90.54,1.5513
+"KIAA0125","Preleukemic","LMPP",127,92.13,1.719
+"KIAA0125","Preleukemic","Late Erythroid",95,82.11,0.83
+"KIAA0125","Preleukemic","MEP",337,75.67,0.7075
+"KIAA0125","Preleukemic","Megakaryocyte Precursor",36,94.44,1.0932
+"KIAA0125","Preleukemic","Stromal",3,100,0.1512
+"KIAA0125","Preleukemic","pDC",4,50,1.2681
+"CD74","Preleukemic","B",2,100,4.741
+"CD74","Preleukemic","Cycling Progenitor",46,100,3.9358
+"CD74","Preleukemic","Early Erythroid",51,100,2.6975
+"CD74","Preleukemic","Early GMP",58,100,3.7623
+"CD74","Preleukemic","Early Lymphoid",12,100,4.0947
+"CD74","Preleukemic","EoBasoMast Precursor",22,95.45,2.2231
+"CD74","Preleukemic","HSC MPP",2959,99.86,4.2685
+"CD74","Preleukemic","LMPP",127,100,4.0683
+"CD74","Preleukemic","Late Erythroid",95,98.95,2.6596
+"CD74","Preleukemic","MEP",337,99.7,3.2776
+"CD74","Preleukemic","Megakaryocyte Precursor",36,100,2.2165
+"CD74","Preleukemic","Stromal",3,100,1.3625
+"CD74","Preleukemic","pDC",4,100,3.6334
+"CIITA","Preleukemic","B",2,0,0
+"CIITA","Preleukemic","Cycling Progenitor",46,6.52,0.0294
+"CIITA","Preleukemic","Early Erythroid",51,19.61,0.0652
+"CIITA","Preleukemic","Early GMP",58,13.79,0.0386
+"CIITA","Preleukemic","Early Lymphoid",12,25,0.2282
+"CIITA","Preleukemic","EoBasoMast Precursor",22,4.55,0.0203
+"CIITA","Preleukemic","HSC MPP",2959,18.72,0.1093
+"CIITA","Preleukemic","LMPP",127,21.26,0.1264
+"CIITA","Preleukemic","Late Erythroid",95,6.32,0.0148
+"CIITA","Preleukemic","MEP",337,14.84,0.0532
+"CIITA","Preleukemic","Megakaryocyte Precursor",36,2.78,0.0028
+"CIITA","Preleukemic","Stromal",3,0,0
+"CIITA","Preleukemic","pDC",4,0,0
+"HLA-DRA","Preleukemic","B",2,100,1.5022
+"HLA-DRA","Preleukemic","Cycling Progenitor",46,100,2.5299
+"HLA-DRA","Preleukemic","Early Erythroid",51,96.08,1.591
+"HLA-DRA","Preleukemic","Early GMP",58,94.83,2.068
+"HLA-DRA","Preleukemic","Early Lymphoid",12,91.67,2.2237
+"HLA-DRA","Preleukemic","EoBasoMast Precursor",22,86.36,1.2458
+"HLA-DRA","Preleukemic","HSC MPP",2959,97.23,2.7134
+"HLA-DRA","Preleukemic","LMPP",127,98.43,2.5033
+"HLA-DRA","Preleukemic","Late Erythroid",95,87.37,1.2645
+"HLA-DRA","Preleukemic","MEP",337,95.25,1.9431
+"HLA-DRA","Preleukemic","Megakaryocyte Precursor",36,97.22,1.0484
+"HLA-DRA","Preleukemic","Stromal",3,100,1.2927
+"HLA-DRA","Preleukemic","pDC",4,100,2.5642
+"HOXA9","Preleukemic","B",2,50,0.0625
+"HOXA9","Preleukemic","Cycling Progenitor",46,47.83,0.3541
+"HOXA9","Preleukemic","Early Erythroid",51,43.14,0.2694
+"HOXA9","Preleukemic","Early GMP",58,39.66,0.2535
+"HOXA9","Preleukemic","Early Lymphoid",12,75,1.1403
+"HOXA9","Preleukemic","EoBasoMast Precursor",22,27.27,0.3793
+"HOXA9","Preleukemic","HSC MPP",2959,36.4,0.317
+"HOXA9","Preleukemic","LMPP",127,44.09,0.4902
+"HOXA9","Preleukemic","Late Erythroid",95,21.05,0.1711
+"HOXA9","Preleukemic","MEP",337,42.43,0.351
+"HOXA9","Preleukemic","Megakaryocyte Precursor",36,55.56,0.2111
+"HOXA9","Preleukemic","Stromal",3,33.33,0.147
+"HOXA9","Preleukemic","pDC",4,25,0.157
+"MEIS1","Preleukemic","B",2,50,0.8984
+"MEIS1","Preleukemic","Cycling Progenitor",46,93.48,1.1543
+"MEIS1","Preleukemic","Early Erythroid",51,60.78,0.2445
+"MEIS1","Preleukemic","Early GMP",58,56.9,0.4831
+"MEIS1","Preleukemic","Early Lymphoid",12,83.33,1.163
+"MEIS1","Preleukemic","EoBasoMast Precursor",22,40.91,0.2228
+"MEIS1","Preleukemic","HSC MPP",2959,87.39,1.3543
+"MEIS1","Preleukemic","LMPP",127,84.25,0.9821
+"MEIS1","Preleukemic","Late Erythroid",95,56.84,0.4406
+"MEIS1","Preleukemic","MEP",337,82.79,0.9136
+"MEIS1","Preleukemic","Megakaryocyte Precursor",36,91.67,1.0749
+"MEIS1","Preleukemic","Stromal",3,0,0
+"MEIS1","Preleukemic","pDC",4,25,0.0118
+"CDK1","Preleukemic","B",2,0,0
+"CDK1","Preleukemic","Cycling Progenitor",46,34.78,0.3044
+"CDK1","Preleukemic","Early Erythroid",51,11.76,0.0933
+"CDK1","Preleukemic","Early GMP",58,5.17,0.0344
+"CDK1","Preleukemic","Early Lymphoid",12,8.33,0.0086
+"CDK1","Preleukemic","EoBasoMast Precursor",22,0,0
+"CDK1","Preleukemic","HSC MPP",2959,2.57,0.0078
+"CDK1","Preleukemic","LMPP",127,1.57,0.0035
+"CDK1","Preleukemic","Late Erythroid",95,3.16,0.0082
+"CDK1","Preleukemic","MEP",337,7.72,0.0341
+"CDK1","Preleukemic","Megakaryocyte Precursor",36,33.33,0.1574
+"CDK1","Preleukemic","Stromal",3,0,0
+"CDK1","Preleukemic","pDC",4,0,0
+"BIRC5","Preleukemic","B",2,0,0
+"BIRC5","Preleukemic","Cycling Progenitor",46,41.3,0.3821
+"BIRC5","Preleukemic","Early Erythroid",51,39.22,0.3335
+"BIRC5","Preleukemic","Early GMP",58,3.45,0.0487
+"BIRC5","Preleukemic","Early Lymphoid",12,16.67,0.0161
+"BIRC5","Preleukemic","EoBasoMast Precursor",22,9.09,0.0172
+"BIRC5","Preleukemic","HSC MPP",2959,7,0.0191
+"BIRC5","Preleukemic","LMPP",127,10.24,0.0369
+"BIRC5","Preleukemic","Late Erythroid",95,2.11,0.0124
+"BIRC5","Preleukemic","MEP",337,15.73,0.1144
+"BIRC5","Preleukemic","Megakaryocyte Precursor",36,55.56,0.6187
+"BIRC5","Preleukemic","Stromal",3,0,0
+"BIRC5","Preleukemic","pDC",4,0,0
+"CT45A2","Preleukemic","B",2,0,0
+"CT45A2","Preleukemic","Cycling Progenitor",46,0,0
+"CT45A2","Preleukemic","Early Erythroid",51,0,0
+"CT45A2","Preleukemic","Early GMP",58,0,0
+"CT45A2","Preleukemic","Early Lymphoid",12,0,0
+"CT45A2","Preleukemic","EoBasoMast Precursor",22,0,0
+"CT45A2","Preleukemic","HSC MPP",2959,0,0
+"CT45A2","Preleukemic","LMPP",127,0,0
+"CT45A2","Preleukemic","Late Erythroid",95,0,0
+"CT45A2","Preleukemic","MEP",337,0,0
+"CT45A2","Preleukemic","Megakaryocyte Precursor",36,0,0
+"CT45A2","Preleukemic","Stromal",3,0,0
+"CT45A2","Preleukemic","pDC",4,0,0
+"FAM30A_unified","Preleukemic","B",2,100,1.7103
+"FAM30A_unified","Preleukemic","Cycling Progenitor",46,93.48,1.5775
+"FAM30A_unified","Preleukemic","Early Erythroid",51,92.16,1.0719
+"FAM30A_unified","Preleukemic","Early GMP",58,82.76,1.3269
+"FAM30A_unified","Preleukemic","Early Lymphoid",12,100,3.0339
+"FAM30A_unified","Preleukemic","EoBasoMast Precursor",22,63.64,0.5188
+"FAM30A_unified","Preleukemic","HSC MPP",2959,90.54,1.5513
+"FAM30A_unified","Preleukemic","LMPP",127,92.13,1.719
+"FAM30A_unified","Preleukemic","Late Erythroid",95,82.11,0.83
+"FAM30A_unified","Preleukemic","MEP",337,75.67,0.7075
+"FAM30A_unified","Preleukemic","Megakaryocyte Precursor",36,94.44,1.0932
+"FAM30A_unified","Preleukemic","Stromal",3,100,0.1512
+"FAM30A_unified","Preleukemic","pDC",4,50,1.2681
+"LOC105371592","Healthy_Control","B",98,0,0
+"LOC105371592","Healthy_Control","CD4 Memory T",243,0,0
+"LOC105371592","Healthy_Control","CD8 Memory T",253,0,0
+"LOC105371592","Healthy_Control","Cycling Progenitor",193,0.52,0.0049
+"LOC105371592","Healthy_Control","Early Erythroid",443,1.35,0.0098
+"LOC105371592","Healthy_Control","Early GMP",213,0,0
+"LOC105371592","Healthy_Control","Early Lymphoid",96,0,0
+"LOC105371592","Healthy_Control","EoBasoMast Precursor",79,0,0
+"LOC105371592","Healthy_Control","HSC MPP",1774,0.17,0.0024
+"LOC105371592","Healthy_Control","LMPP",163,0,0
+"LOC105371592","Healthy_Control","Late Erythroid",112,0.89,0.0197
+"LOC105371592","Healthy_Control","Late GMP",459,0.65,0.0064
+"LOC105371592","Healthy_Control","MEP",216,0.46,0.0049
+"LOC105371592","Healthy_Control","Megakaryocyte Precursor",15,0,0
+"LOC105371592","Healthy_Control","Monocyte",493,0.2,0.0026
+"LOC105371592","Healthy_Control","NK",88,0,0
+"LOC105371592","Healthy_Control","Naive T",532,0.19,0.0039
+"LOC105371592","Healthy_Control","Plasma Cell",67,0,0
+"LOC105371592","Healthy_Control","Pre-B",115,0,0
+"LOC105371592","Healthy_Control","Pro-B",84,0,0
+"LOC105371592","Healthy_Control","Pro-Monocyte",571,0,0
+"LOC105371592","Healthy_Control","Stromal",4,0,0
+"LOC105371592","Healthy_Control","cDC",186,1.08,0.0118
+"LOC105371592","Healthy_Control","pDC",108,0,0
+"LOC105371592","Malignant","B",59,0,0
+"LOC105371592","Malignant","CD4 Memory T",2,0,0
+"LOC105371592","Malignant","CD8 Memory T",4,0,0
+"LOC105371592","Malignant","Cycling Progenitor",438,0.46,0.0041
+"LOC105371592","Malignant","Early Erythroid",24,4.17,0.0626
+"LOC105371592","Malignant","Early GMP",810,2.22,0.0271
+"LOC105371592","Malignant","Early Lymphoid",213,0.94,0.0151
+"LOC105371592","Malignant","EoBasoMast Precursor",44,0,0
+"LOC105371592","Malignant","HSC MPP",534,0.37,0.0076
+"LOC105371592","Malignant","LMPP",371,1.89,0.023
+"LOC105371592","Malignant","Late Erythroid",172,1.16,0.0157
+"LOC105371592","Malignant","Late GMP",1211,1.82,0.0228
+"LOC105371592","Malignant","MEP",317,0.63,0.0102
+"LOC105371592","Malignant","Megakaryocyte Precursor",33,0,0
+"LOC105371592","Malignant","Monocyte",2931,0.27,0.005
+"LOC105371592","Malignant","Naive T",7,0,0
+"LOC105371592","Malignant","Plasma Cell",7,0,0
+"LOC105371592","Malignant","Pre-B",27,0,0
+"LOC105371592","Malignant","Pro-B",15,0,0
+"LOC105371592","Malignant","Pro-Monocyte",1467,0.55,0.0071
+"LOC105371592","Malignant","Stromal",1,0,0
+"LOC105371592","Malignant","cDC",533,0.19,0.0026
+"LOC105371592","Malignant","pDC",258,0.78,0.0091
+"LOC105371592","Normal_AML_BM","B",204,0.49,0.0108
+"LOC105371592","Normal_AML_BM","CD4 Memory T",188,0,0
+"LOC105371592","Normal_AML_BM","CD8 Memory T",254,0,0
+"LOC105371592","Normal_AML_BM","Cycling Progenitor",32,0,0
+"LOC105371592","Normal_AML_BM","Early Erythroid",47,0,0
+"LOC105371592","Normal_AML_BM","Early GMP",25,0,0
+"LOC105371592","Normal_AML_BM","Early Lymphoid",39,0,0
+"LOC105371592","Normal_AML_BM","EoBasoMast Precursor",22,4.55,0.0687
+"LOC105371592","Normal_AML_BM","HSC MPP",52,0,0
+"LOC105371592","Normal_AML_BM","LMPP",7,0,0
+"LOC105371592","Normal_AML_BM","Late Erythroid",110,0.91,0.021
+"LOC105371592","Normal_AML_BM","Late GMP",63,0,0
+"LOC105371592","Normal_AML_BM","MEP",48,0,0
+"LOC105371592","Normal_AML_BM","Megakaryocyte Precursor",27,0,0
+"LOC105371592","Normal_AML_BM","Monocyte",311,0,0
+"LOC105371592","Normal_AML_BM","NK",94,0,0
+"LOC105371592","Normal_AML_BM","Naive T",437,0,0
+"LOC105371592","Normal_AML_BM","Plasma Cell",207,0,0
+"LOC105371592","Normal_AML_BM","Pre-B",11,0,0
+"LOC105371592","Normal_AML_BM","Pro-B",6,0,0
+"LOC105371592","Normal_AML_BM","Pro-Monocyte",109,0.92,0.0117
+"LOC105371592","Normal_AML_BM","Stromal",3,0,0
+"LOC105371592","Normal_AML_BM","cDC",34,0,0
+"LOC105371592","Normal_AML_BM","pDC",18,0,0

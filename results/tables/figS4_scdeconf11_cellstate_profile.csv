@@ -1,0 +1,361 @@
+"gene","Clean_CellGroup","total_cells","n_cohorts","mean_log2cpm"
+"POLG2","Malig: cDC",24676,14,3.8543
+"FAM30A","Malig: cDC",24676,14,3.5106
+"MMACHC","Malig: cDC",24676,14,1.4726
+"LILRB4","Malig: cDC",24676,14,6.5913
+"ZRANB3","Malig: cDC",24676,14,2.5751
+"RNF220","Malig: cDC",24676,14,5.9323
+"PARP1","Malig: cDC",24676,14,6.3737
+"NDUFA8","Malig: cDC",24676,14,5.1488
+"HOXA7","Malig: cDC",24676,14,3.9801
+"CACUL1","Malig: cDC",24676,14,5.554
+"RARA","Malig: cDC",24676,14,5.6175
+"NFKB2","Malig: cDC",24676,14,4.6088
+"NEK9","Malig: cDC",24676,14,4.1803
+"ARPC5L","Malig: cDC",24676,14,6.7392
+"POLG2","Malig: Cycling Progenitor",19262,14,3.9659
+"FAM30A","Malig: Cycling Progenitor",19262,14,7.7168
+"MMACHC","Malig: Cycling Progenitor",19262,14,2.1577
+"LILRB4","Malig: Cycling Progenitor",19262,14,1.7194
+"ZRANB3","Malig: Cycling Progenitor",19262,14,3.8606
+"RNF220","Malig: Cycling Progenitor",19262,14,6.1712
+"PARP1","Malig: Cycling Progenitor",19262,14,7.7624
+"NDUFA8","Malig: Cycling Progenitor",19262,14,5.78
+"HOXA7","Malig: Cycling Progenitor",19262,14,4.4169
+"CACUL1","Malig: Cycling Progenitor",19262,14,5.3559
+"RARA","Malig: Cycling Progenitor",19262,14,4.1435
+"NFKB2","Malig: Cycling Progenitor",19262,14,3.8149
+"NEK9","Malig: Cycling Progenitor",19262,14,4.3088
+"ARPC5L","Malig: Cycling Progenitor",19262,14,6.86
+"POLG2","Malig: Early GMP",87053,14,4.4286
+"FAM30A","Malig: Early GMP",87053,14,7.143
+"MMACHC","Malig: Early GMP",87053,14,1.9356
+"LILRB4","Malig: Early GMP",87053,14,1.2008
+"ZRANB3","Malig: Early GMP",87053,14,3.5101
+"RNF220","Malig: Early GMP",87053,14,6.2887
+"PARP1","Malig: Early GMP",87053,14,7.1434
+"NDUFA8","Malig: Early GMP",87053,14,5.4487
+"HOXA7","Malig: Early GMP",87053,14,4.4666
+"CACUL1","Malig: Early GMP",87053,14,5.4258
+"RARA","Malig: Early GMP",87053,14,4.3238
+"NFKB2","Malig: Early GMP",87053,14,3.7872
+"NEK9","Malig: Early GMP",87053,14,4.3055
+"ARPC5L","Malig: Early GMP",87053,14,6.4571
+"POLG2","Malig: Early Lymphoid",21409,14,4.6082
+"FAM30A","Malig: Early Lymphoid",21409,14,8.7474
+"MMACHC","Malig: Early Lymphoid",21409,14,1.98
+"LILRB4","Malig: Early Lymphoid",21409,14,3.8154
+"ZRANB3","Malig: Early Lymphoid",21409,14,3.5125
+"RNF220","Malig: Early Lymphoid",21409,14,6.884
+"PARP1","Malig: Early Lymphoid",21409,14,7.2159
+"NDUFA8","Malig: Early Lymphoid",21409,14,5.5871
+"HOXA7","Malig: Early Lymphoid",21409,14,3.8507
+"CACUL1","Malig: Early Lymphoid",21409,14,5.9361
+"RARA","Malig: Early Lymphoid",21409,14,4.4188
+"NFKB2","Malig: Early Lymphoid",21409,14,3.1115
+"NEK9","Malig: Early Lymphoid",21409,14,4.8323
+"ARPC5L","Malig: Early Lymphoid",21409,14,6.8688
+"POLG2","Malig: HSC MPP",95837,14,4.4337
+"FAM30A","Malig: HSC MPP",95837,14,8.6036
+"MMACHC","Malig: HSC MPP",95837,14,1.8292
+"LILRB4","Malig: HSC MPP",95837,14,0.7238
+"ZRANB3","Malig: HSC MPP",95837,14,3.3038
+"RNF220","Malig: HSC MPP",95837,14,6.4215
+"PARP1","Malig: HSC MPP",95837,14,6.9752
+"NDUFA8","Malig: HSC MPP",95837,14,5.2162
+"HOXA7","Malig: HSC MPP",95837,14,4.7987
+"CACUL1","Malig: HSC MPP",95837,14,5.8507
+"RARA","Malig: HSC MPP",95837,14,4.7213
+"NFKB2","Malig: HSC MPP",95837,14,4.2945
+"NEK9","Malig: HSC MPP",95837,14,4.6236
+"ARPC5L","Malig: HSC MPP",95837,14,6.6008
+"POLG2","Malig: Late GMP",54159,14,4.2959
+"FAM30A","Malig: Late GMP",54159,14,5.18
+"MMACHC","Malig: Late GMP",54159,14,1.9185
+"LILRB4","Malig: Late GMP",54159,14,3.6467
+"ZRANB3","Malig: Late GMP",54159,14,3.4459
+"RNF220","Malig: Late GMP",54159,14,6.2724
+"PARP1","Malig: Late GMP",54159,14,6.9594
+"NDUFA8","Malig: Late GMP",54159,14,5.4283
+"HOXA7","Malig: Late GMP",54159,14,4.5293
+"CACUL1","Malig: Late GMP",54159,14,5.2414
+"RARA","Malig: Late GMP",54159,14,4.1432
+"NFKB2","Malig: Late GMP",54159,14,3.7345
+"NEK9","Malig: Late GMP",54159,14,4.2425
+"ARPC5L","Malig: Late GMP",54159,14,6.3461
+"POLG2","Malig: LMPP",67592,14,4.4994
+"FAM30A","Malig: LMPP",67592,14,8.6049
+"MMACHC","Malig: LMPP",67592,14,1.9477
+"LILRB4","Malig: LMPP",67592,14,1.2042
+"ZRANB3","Malig: LMPP",67592,14,3.4504
+"RNF220","Malig: LMPP",67592,14,6.4904
+"PARP1","Malig: LMPP",67592,14,7.1041
+"NDUFA8","Malig: LMPP",67592,14,5.4448
+"HOXA7","Malig: LMPP",67592,14,4.7115
+"CACUL1","Malig: LMPP",67592,14,5.6863
+"RARA","Malig: LMPP",67592,14,4.4608
+"NFKB2","Malig: LMPP",67592,14,3.7047
+"NEK9","Malig: LMPP",67592,14,4.5844
+"ARPC5L","Malig: LMPP",67592,14,6.5478
+"POLG2","Malig: MEP",31974,14,4.2181
+"FAM30A","Malig: MEP",31974,14,6.9779
+"MMACHC","Malig: MEP",31974,14,1.8345
+"LILRB4","Malig: MEP",31974,14,0.2926
+"ZRANB3","Malig: MEP",31974,14,3.6164
+"RNF220","Malig: MEP",31974,14,6.0662
+"PARP1","Malig: MEP",31974,14,7.3671
+"NDUFA8","Malig: MEP",31974,14,5.9228
+"HOXA7","Malig: MEP",31974,14,4.1793
+"CACUL1","Malig: MEP",31974,14,5.7458
+"RARA","Malig: MEP",31974,14,4.3125
+"NFKB2","Malig: MEP",31974,14,4.0135
+"NEK9","Malig: MEP",31974,14,4.3552
+"ARPC5L","Malig: MEP",31974,14,5.975
+"POLG2","Malig: Monocyte",145822,14,3.3361
+"FAM30A","Malig: Monocyte",145822,14,2.3376
+"MMACHC","Malig: Monocyte",145822,14,1.0129
+"LILRB4","Malig: Monocyte",145822,14,6.3428
+"ZRANB3","Malig: Monocyte",145822,14,1.712
+"RNF220","Malig: Monocyte",145822,14,5.4148
+"PARP1","Malig: Monocyte",145822,14,4.9198
+"NDUFA8","Malig: Monocyte",145822,14,4.4927
+"HOXA7","Malig: Monocyte",145822,14,3.1597
+"CACUL1","Malig: Monocyte",145822,14,5.7383
+"RARA","Malig: Monocyte",145822,14,6.156
+"NFKB2","Malig: Monocyte",145822,14,5.7004
+"NEK9","Malig: Monocyte",145822,14,3.9595
+"ARPC5L","Malig: Monocyte",145822,14,6.2085
+"POLG2","Malig: pDC",16010,14,3.9912
+"FAM30A","Malig: pDC",16010,14,6.208
+"MMACHC","Malig: pDC",16010,14,1.4
+"LILRB4","Malig: pDC",16010,14,6.4087
+"ZRANB3","Malig: pDC",16010,14,3.3661
+"RNF220","Malig: pDC",16010,14,6.2972
+"PARP1","Malig: pDC",16010,14,6.7947
+"NDUFA8","Malig: pDC",16010,14,4.9979
+"HOXA7","Malig: pDC",16010,14,3.3479
+"CACUL1","Malig: pDC",16010,14,5.6818
+"RARA","Malig: pDC",16010,14,4.9372
+"NFKB2","Malig: pDC",16010,14,4.2591
+"NEK9","Malig: pDC",16010,14,4.2078
+"ARPC5L","Malig: pDC",16010,14,7.6894
+"POLG2","Malig: Pre-B",6400,11,3.7406
+"FAM30A","Malig: Pre-B",6400,11,6.2304
+"MMACHC","Malig: Pre-B",6400,11,1.3403
+"LILRB4","Malig: Pre-B",6400,11,3.577
+"ZRANB3","Malig: Pre-B",6400,11,3.8942
+"RNF220","Malig: Pre-B",6400,11,6.0477
+"PARP1","Malig: Pre-B",6400,11,8.2703
+"NDUFA8","Malig: Pre-B",6400,11,5.2423
+"HOXA7","Malig: Pre-B",6400,11,5.0894
+"CACUL1","Malig: Pre-B",6400,11,5.2825
+"RARA","Malig: Pre-B",6400,11,4.458
+"NFKB2","Malig: Pre-B",6400,11,2.7887
+"NEK9","Malig: Pre-B",6400,11,3.8204
+"ARPC5L","Malig: Pre-B",6400,11,7.8074
+"POLG2","Malig: Pro-B",10619,13,4.0332
+"FAM30A","Malig: Pro-B",10619,13,6.5532
+"MMACHC","Malig: Pro-B",10619,13,1.3487
+"LILRB4","Malig: Pro-B",10619,13,3.5779
+"ZRANB3","Malig: Pro-B",10619,13,3.98
+"RNF220","Malig: Pro-B",10619,13,5.7264
+"PARP1","Malig: Pro-B",10619,13,7.5741
+"NDUFA8","Malig: Pro-B",10619,13,4.8814
+"HOXA7","Malig: Pro-B",10619,13,2.9932
+"CACUL1","Malig: Pro-B",10619,13,5.6844
+"RARA","Malig: Pro-B",10619,13,4.6355
+"NFKB2","Malig: Pro-B",10619,13,2.7658
+"NEK9","Malig: Pro-B",10619,13,4.1323
+"ARPC5L","Malig: Pro-B",10619,13,7.6947
+"POLG2","Malig: Pro-Monocyte",51589,14,4.0292
+"FAM30A","Malig: Pro-Monocyte",51589,14,2.372
+"MMACHC","Malig: Pro-Monocyte",51589,14,1.7729
+"LILRB4","Malig: Pro-Monocyte",51589,14,6.0976
+"ZRANB3","Malig: Pro-Monocyte",51589,14,2.7981
+"RNF220","Malig: Pro-Monocyte",51589,14,6.0736
+"PARP1","Malig: Pro-Monocyte",51589,14,6.4703
+"NDUFA8","Malig: Pro-Monocyte",51589,14,5.4424
+"HOXA7","Malig: Pro-Monocyte",51589,14,4.6568
+"CACUL1","Malig: Pro-Monocyte",51589,14,5.2
+"RARA","Malig: Pro-Monocyte",51589,14,4.9463
+"NFKB2","Malig: Pro-Monocyte",51589,14,4.1032
+"NEK9","Malig: Pro-Monocyte",51589,14,4.2586
+"ARPC5L","Malig: Pro-Monocyte",51589,14,6.5824
+"POLG2","Microenv: B",21827,13,3.7789
+"FAM30A","Microenv: B",21827,13,6.3475
+"MMACHC","Microenv: B",21827,13,0.8555
+"LILRB4","Microenv: B",21827,13,1.5527
+"ZRANB3","Microenv: B",21827,13,2.6289
+"RNF220","Microenv: B",21827,13,4.9534
+"PARP1","Microenv: B",21827,13,6.5784
+"NDUFA8","Microenv: B",21827,13,3.5544
+"HOXA7","Microenv: B",21827,13,0.8983
+"CACUL1","Microenv: B",21827,13,5.3754
+"RARA","Microenv: B",21827,13,5.0794
+"NFKB2","Microenv: B",21827,13,6.4305
+"NEK9","Microenv: B",21827,13,4.3325
+"ARPC5L","Microenv: B",21827,13,6.6255
+"POLG2","Microenv: CD4 Memory T",25629,13,3.429
+"FAM30A","Microenv: CD4 Memory T",25629,13,2.8386
+"MMACHC","Microenv: CD4 Memory T",25629,13,1.0791
+"LILRB4","Microenv: CD4 Memory T",25629,13,0.562
+"ZRANB3","Microenv: CD4 Memory T",25629,13,1.9837
+"RNF220","Microenv: CD4 Memory T",25629,13,4.9238
+"PARP1","Microenv: CD4 Memory T",25629,13,6.3134
+"NDUFA8","Microenv: CD4 Memory T",25629,13,5.0119
+"HOXA7","Microenv: CD4 Memory T",25629,13,0.5826
+"CACUL1","Microenv: CD4 Memory T",25629,13,4.7195
+"RARA","Microenv: CD4 Memory T",25629,13,4.8902
+"NFKB2","Microenv: CD4 Memory T",25629,13,5.5201
+"NEK9","Microenv: CD4 Memory T",25629,13,4.0675
+"ARPC5L","Microenv: CD4 Memory T",25629,13,6.6533
+"POLG2","Microenv: CD8 Memory T",53208,13,3.6156
+"FAM30A","Microenv: CD8 Memory T",53208,13,2.6306
+"MMACHC","Microenv: CD8 Memory T",53208,13,1.072
+"LILRB4","Microenv: CD8 Memory T",53208,13,0.4779
+"ZRANB3","Microenv: CD8 Memory T",53208,13,2.1408
+"RNF220","Microenv: CD8 Memory T",53208,13,5.2545
+"PARP1","Microenv: CD8 Memory T",53208,13,6.4918
+"NDUFA8","Microenv: CD8 Memory T",53208,13,5.2407
+"HOXA7","Microenv: CD8 Memory T",53208,13,0.8086
+"CACUL1","Microenv: CD8 Memory T",53208,13,5.1661
+"RARA","Microenv: CD8 Memory T",53208,13,4.6345
+"NFKB2","Microenv: CD8 Memory T",53208,13,5.2252
+"NEK9","Microenv: CD8 Memory T",53208,13,4.2528
+"ARPC5L","Microenv: CD8 Memory T",53208,13,7.841
+"POLG2","Microenv: Naive T",38591,13,3.7008
+"FAM30A","Microenv: Naive T",38591,13,2.7019
+"MMACHC","Microenv: Naive T",38591,13,1.1011
+"LILRB4","Microenv: Naive T",38591,13,0.4232
+"ZRANB3","Microenv: Naive T",38591,13,2.5216
+"RNF220","Microenv: Naive T",38591,13,4.8713
+"PARP1","Microenv: Naive T",38591,13,5.8609
+"NDUFA8","Microenv: Naive T",38591,13,4.7049
+"HOXA7","Microenv: Naive T",38591,13,0.4525
+"CACUL1","Microenv: Naive T",38591,13,4.8302
+"RARA","Microenv: Naive T",38591,13,4.1036
+"NFKB2","Microenv: Naive T",38591,13,5.2107
+"NEK9","Microenv: Naive T",38591,13,4.3915
+"ARPC5L","Microenv: Naive T",38591,13,6.1085
+"POLG2","Microenv: NK",22915,12,3.8111
+"FAM30A","Microenv: NK",22915,12,2.7551
+"MMACHC","Microenv: NK",22915,12,0.9853
+"LILRB4","Microenv: NK",22915,12,0.4399
+"ZRANB3","Microenv: NK",22915,12,2.1971
+"RNF220","Microenv: NK",22915,12,5.3711
+"PARP1","Microenv: NK",22915,12,6.6372
+"NDUFA8","Microenv: NK",22915,12,5.5638
+"HOXA7","Microenv: NK",22915,12,1.9281
+"CACUL1","Microenv: NK",22915,12,5.4454
+"RARA","Microenv: NK",22915,12,4.3395
+"NFKB2","Microenv: NK",22915,12,5.2116
+"NEK9","Microenv: NK",22915,12,4.3865
+"ARPC5L","Microenv: NK",22915,12,8.2587
+"POLG2","Microenv: Plasma Cell",3776,13,2.4364
+"FAM30A","Microenv: Plasma Cell",3776,13,6.0535
+"MMACHC","Microenv: Plasma Cell",3776,13,1.4391
+"LILRB4","Microenv: Plasma Cell",3776,13,4.3376
+"ZRANB3","Microenv: Plasma Cell",3776,13,1.588
+"RNF220","Microenv: Plasma Cell",3776,13,3.5705
+"PARP1","Microenv: Plasma Cell",3776,13,6.3008
+"NDUFA8","Microenv: Plasma Cell",3776,13,4.844
+"HOXA7","Microenv: Plasma Cell",3776,13,0.6714
+"CACUL1","Microenv: Plasma Cell",3776,13,3.2737
+"RARA","Microenv: Plasma Cell",3776,13,2.3675
+"NFKB2","Microenv: Plasma Cell",3776,13,4.3194
+"NEK9","Microenv: Plasma Cell",3776,13,2.5801
+"ARPC5L","Microenv: Plasma Cell",3776,13,6.6118
+"POLG2","Microenv: Stromal",2189,13,4.1958
+"FAM30A","Microenv: Stromal",2189,13,5.7457
+"MMACHC","Microenv: Stromal",2189,13,1.3658
+"LILRB4","Microenv: Stromal",2189,13,2.0175
+"ZRANB3","Microenv: Stromal",2189,13,3.4118
+"RNF220","Microenv: Stromal",2189,13,6.3872
+"PARP1","Microenv: Stromal",2189,13,6.1186
+"NDUFA8","Microenv: Stromal",2189,13,4.2132
+"HOXA7","Microenv: Stromal",2189,13,3.789
+"CACUL1","Microenv: Stromal",2189,13,5.9913
+"RARA","Microenv: Stromal",2189,13,6.0127
+"NFKB2","Microenv: Stromal",2189,13,5.3781
+"NEK9","Microenv: Stromal",2189,13,3.7052
+"ARPC5L","Microenv: Stromal",2189,13,6.7281
+"POLG2","Malig: EoBasoMast Precursor",13344,14,4.1188
+"FAM30A","Malig: EoBasoMast Precursor",13344,14,5.4303
+"MMACHC","Malig: EoBasoMast Precursor",13344,14,1.5903
+"LILRB4","Malig: EoBasoMast Precursor",13344,14,0.3368
+"ZRANB3","Malig: EoBasoMast Precursor",13344,14,3.3545
+"RNF220","Malig: EoBasoMast Precursor",13344,14,5.9875
+"PARP1","Malig: EoBasoMast Precursor",13344,14,6.9698
+"NDUFA8","Malig: EoBasoMast Precursor",13344,14,5.4653
+"HOXA7","Malig: EoBasoMast Precursor",13344,14,3.5716
+"CACUL1","Malig: EoBasoMast Precursor",13344,14,5.9411
+"RARA","Malig: EoBasoMast Precursor",13344,14,4.8295
+"NFKB2","Malig: EoBasoMast Precursor",13344,14,4.7471
+"NEK9","Malig: EoBasoMast Precursor",13344,14,4.1307
+"ARPC5L","Malig: EoBasoMast Precursor",13344,14,5.7536
+"POLG2","Malig: Megakaryocyte Precursor",12765,14,4.1077
+"FAM30A","Malig: Megakaryocyte Precursor",12765,14,6.9992
+"MMACHC","Malig: Megakaryocyte Precursor",12765,14,1.8742
+"LILRB4","Malig: Megakaryocyte Precursor",12765,14,0.2916
+"ZRANB3","Malig: Megakaryocyte Precursor",12765,14,3.3762
+"RNF220","Malig: Megakaryocyte Precursor",12765,14,6.2297
+"PARP1","Malig: Megakaryocyte Precursor",12765,14,7.5327
+"NDUFA8","Malig: Megakaryocyte Precursor",12765,14,6.5914
+"HOXA7","Malig: Megakaryocyte Precursor",12765,14,4.0759
+"CACUL1","Malig: Megakaryocyte Precursor",12765,14,5.4393
+"RARA","Malig: Megakaryocyte Precursor",12765,14,4.1951
+"NFKB2","Malig: Megakaryocyte Precursor",12765,14,3.3212
+"NEK9","Malig: Megakaryocyte Precursor",12765,14,4.3726
+"ARPC5L","Malig: Megakaryocyte Precursor",12765,14,5.9261
+"POLG2","Malig: Early Erythroid",21378,14,3.505
+"FAM30A","Malig: Early Erythroid",21378,14,5.374
+"MMACHC","Malig: Early Erythroid",21378,14,2.1637
+"LILRB4","Malig: Early Erythroid",21378,14,0.3694
+"ZRANB3","Malig: Early Erythroid",21378,14,3.5965
+"RNF220","Malig: Early Erythroid",21378,14,5.3088
+"PARP1","Malig: Early Erythroid",21378,14,7.4649
+"NDUFA8","Malig: Early Erythroid",21378,14,6.7205
+"HOXA7","Malig: Early Erythroid",21378,14,2.4262
+"CACUL1","Malig: Early Erythroid",21378,14,5.3296
+"RARA","Malig: Early Erythroid",21378,14,3.0743
+"NFKB2","Malig: Early Erythroid",21378,14,3.492
+"NEK9","Malig: Early Erythroid",21378,14,3.9295
+"ARPC5L","Malig: Early Erythroid",21378,14,6.2199
+"POLG2","Malig: Late Erythroid",40337,14,2.4331
+"FAM30A","Malig: Late Erythroid",40337,14,2.9349
+"MMACHC","Malig: Late Erythroid",40337,14,0.8723
+"LILRB4","Malig: Late Erythroid",40337,14,0.6025
+"ZRANB3","Malig: Late Erythroid",40337,14,2.3483
+"RNF220","Malig: Late Erythroid",40337,14,4.878
+"PARP1","Malig: Late Erythroid",40337,14,5.3819
+"NDUFA8","Malig: Late Erythroid",40337,14,5.4808
+"HOXA7","Malig: Late Erythroid",40337,14,1.5572
+"CACUL1","Malig: Late Erythroid",40337,14,4.323
+"RARA","Malig: Late Erythroid",40337,14,2.1786
+"NFKB2","Malig: Late Erythroid",40337,14,2.7253
+"NEK9","Malig: Late Erythroid",40337,14,3.3594
+"ARPC5L","Malig: Late Erythroid",40337,14,5.6547
+"LOC105371592","Malig: cDC",533,1,0.6983
+"LOC105371592","Malig: Cycling Progenitor",438,1,0.8889
+"LOC105371592","Malig: Early GMP",810,1,2.8243
+"LOC105371592","Malig: Early Lymphoid",213,1,2.2358
+"LOC105371592","Malig: EoBasoMast Precursor",44,1,0
+"LOC105371592","Malig: HSC MPP",534,1,1.8216
+"LOC105371592","Malig: Late Erythroid",172,1,2.5767
+"LOC105371592","Malig: Late GMP",1211,1,2.5768
+"LOC105371592","Malig: LMPP",371,1,2.6644
+"LOC105371592","Malig: Megakaryocyte Precursor",33,1,0
+"LOC105371592","Malig: MEP",317,1,1.9568
+"LOC105371592","Malig: Monocyte",2931,1,1.1582
+"LOC105371592","Malig: Pro-Monocyte",1467,1,1.5828
+"LOC105371592","Microenv: CD8 Memory T",254,1,0
+"LOC105371592","Microenv: Naive T",437,1,0
+"LOC105371592","Microenv: Plasma Cell",207,1,0
+"LOC105371592","Malig: Early Erythroid",24,1,3.6547
+"LOC105371592","Malig: pDC",258,1,1.7634
+"LOC105371592","Microenv: B",204,1,2.0248
+"LOC105371592","Microenv: CD4 Memory T",188,1,0
+"LOC105371592","Microenv: NK",94,1,0
+"LOC105371592","Malig: Pro-B",15,1,0
+"LOC105371592","Microenv: Stromal",3,1,0
+"LOC105371592","Malig: Pre-B",27,1,0

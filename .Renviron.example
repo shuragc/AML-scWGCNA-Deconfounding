@@ -1,0 +1,49 @@
+# ==============================================================================
+# Example R Environment Configuration (.Renviron.example)
+# ==============================================================================
+# Copy this file to `.Renviron` in the repository root and update paths ONLY if
+# you are re-running the full 1.1M-cell streaming pipeline from raw datasets.
+# For figure and supplementary table reproduction from `results/tables/`, no
+# `.Renviron` file is needed.
+#
+# Never commit your local `.Renviron` to version control (it is gitignored).
+# ==============================================================================
+
+# Optional: override repository root explicitly
+# AML_SC_PROJ_DIR=/path/to/AML-scWGCNA-Deconfounding
+
+# Working directory for large raw single-cell cohort RDS files & temp caches
+AML_SC_RAW_DIR=/path/to/raw_sc_workspace
+
+# Base directory holding downloaded external public datasets
+AML_SC_WAREHOUSE_DIR=/path/to/external_datasets
+
+# Archived 2021 BeatAML/TCGA WGCNA RData & 6-cohort survival RData (Guo et al., 2021)
+AML_SC_ORIG_ARCHIVE=/path/to/external_datasets/Guo2021_archive
+
+# Zeng et al. (Blood Cancer Discovery 2025; Zenodo 18528442) BoneMarrowMap atlas
+AML_SC_ZENG_DIR=/path/to/external_datasets/Zeng_2025_AML_21cohorts
+# Optional fine-grained overrides if your folder names differ from rds/ & metadata/:
+# AML_SC_ZENG_RDS_DIR=/path/to/Zeng_2025_AML_21cohorts/rds
+# AML_SC_ZENG_META_DIR=/path/to/Zeng_2025_AML_21cohorts/metadata
+# AML_SC_ZENG_SUPP_XLSX=/path/to/bcd-24-0342_supplementary_tables_s1-s21_suppst1.xlsx
+# AML_SC_ZENG_COL_DESC=/path/to/scAML_MetaData_ColumnDescriptions.xlsx
+# AML_SC_ZENG_RECEIPTS_DIR=/path/to/Zeng_2025_AML_21cohorts/receipts
+
+# Auxiliary public resources
+AML_SC_GSE116256_DIR=/path/to/external_datasets/GSE116256
+AML_SC_PROGENY_FILE=/path/to/external_datasets/PROGENy/PROGENy_top500_weights.csv
+AML_SC_MSIGDB_DIR=/path/to/external_datasets/MSigDB_2025.1.Hs
+
+# BeatAML 2.0 (Bottomly et al., Cancer Cell 2022; https://biodev.github.io/BeatAML2/)
+AML_SC_BEATAML2_DIR=/path/to/external_datasets/BeatAML2
+# Optional fine-grained file overrides:
+# AML_SC_BEATAML2_EXPR=/path/to/BeatAML2/BeatAML_normalized_expression.txt
+# AML_SC_BEATAML2_CLIN=/path/to/BeatAML2/BeatAML_clinical.xlsx
+# AML_SC_BEATAML2_DRUG=/path/to/BeatAML2/beataml_probit_curve_fits_v4_dbgap.txt
+# AML_SC_BEATAML2_VGCTS=/path/to/BeatAML2/beataml2_manuscript_vg_cts.xlsx
+# AML_SC_BEATAML2_WES=/path/to/BeatAML2/beataml_wes_wv1to4_mutations_dbgap.txt
+
+# Hardware settings
+AML_SC_RAM_GB=64
+AML_SC_CORES=16

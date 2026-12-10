@@ -1,0 +1,12 @@
+"ensembl_id","scdeconf_coef","sel_freq","symbol","symbol_current","module_color","Malig_Zsum","mean_mal_logcpm","log2fc_mal_vs_mic","top_cellgroup","pass_sc_deconfound"
+"ENSG00000256525",-0.432084,1,"POLG2","POLG2","midnightblue",12.35,4.1034,0.3464,"Malig: Early Lymphoid",TRUE
+"ENSG00000226777",0.412136,1,"KIAA0125","FAM30A","cyan",18.57,7.1248,2.0752,"Malig: HSC MPP",TRUE
+"ENSG00000132763",0.342931,1,"MMACHC","MMACHC","brown",20.97,1.8079,0.5882,"Malig: Cycling Progenitor",TRUE
+"ENSG00000186818",0.319999,1,"LILRB4","LILRB4","green",23.52,3.8753,1.8295,"Malig: Monocyte",TRUE
+"ENSG00000121988",-0.206621,1,"ZRANB3","ZRANB3","tan",24.25,3.3397,0.9705,"Malig: Early Erythroid",TRUE
+"ENSG00000187147",0.145809,1,"RNF220","RNF220","blue",17.78,5.949,0.7116,"Malig: Early GMP",TRUE
+"ENSG00000143799",0.10437,1,"PARP1","PARP1","brown",20.97,7.0583,0.6446,"Malig: Cycling Progenitor",TRUE
+"ENSG00000119421",0.071386,1,"NDUFA8","NDUFA8","brown",20.97,5.7157,0.8864,"Malig: Cycling Progenitor",TRUE
+"ENSG00000122592",0.066578,1,"HOXA7","HOXA7","lightyellow",10.77,3.8488,2.4768,"Malig: Late GMP",TRUE
+"ENSG00000151893",-0.048977,1,"CACUL1","CACUL1","brown",20.97,5.6063,0.4461,"Malig: Cycling Progenitor",TRUE
+"ENSG00000131759",0.038123,0.98,"RARA","RARA","purple",23.27,4.5365,0.1511,"Malig: Monocyte",TRUE
