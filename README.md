@@ -1,5 +1,8 @@
 # Single-Cell Deconstruction of Bulk Gene Co-Expression Networks in AML (`AML-scWGCNA-Deconfounding`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172873.svg)](https://doi.org/10.5281/zenodo.25172873)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A scalable, reproducible computational auditing and benchmarking framework that deconstructs bulk weighted gene co-expression network analysis (WGCNA) modules at single-cell resolution—separating **malignant cell-intrinsic genetic reprogramming** from **differentiation/cell-cycle coupling**, **non-malignant microenvironment confounding**, and **chromosomal cis-dosage or platform-specific artifacts**.
 
 Demonstrated by systematically auditing 36 archived BeatAML bulk WGCNA modules, 973 intramodular hubs, the untruncated 352-gene *TP53* composite, and a published 6-gene risk model (Guo et al., *J Transl Med* 2021) across:
@@ -116,7 +119,8 @@ AML-scWGCNA-Deconfounding/
 ## Citation & Archival Release
 
 - **GitHub Release v1.1.0 (Complete Codebase + Blood Advances ELN 2022/2024 Upgrade):** [https://github.com/shuragc/AML-scWGCNA-Deconfounding/releases/tag/v1.1.0](https://github.com/shuragc/AML-scWGCNA-Deconfounding/releases/tag/v1.1.0)
-- **Zenodo Permanent Concept Archive (resolves to latest release):** [https://doi.org/10.5281/zenodo.25037621](https://doi.org/10.5281/zenodo.25037621)
+- **Zenodo v1.1.0 Permanent Archive DOI:** [https://doi.org/10.5281/zenodo.25172873](https://doi.org/10.5281/zenodo.25172873)
+- **Zenodo Concept DOI (resolves to latest version):** [https://doi.org/10.5281/zenodo.25037621](https://doi.org/10.5281/zenodo.25037621)
 
 ## License
 
