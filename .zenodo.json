@@ -1,0 +1,33 @@
+{
+  "title": "Single-Cell Deconstruction of Bulk Gene Co-Expression Networks in Acute Myeloid Leukemia",
+  "upload_type": "software",
+  "description": "Portable, reproducible computational deconstruction and benchmarking framework auditing 36 BeatAML bulk WGCNA modules, 973 intramodular hubs, the untruncated 352-gene TP53 composite, and a 6-gene prognostic score across 14 AML single-cell RNA-seq cohorts (1,096,229 total cells; 723,795 malignant; 201 genotyped samples from 188 patients), six external survival cohorts (n = 1,316), and deduplicated BeatAML 2.0 clinical, WES, and ex vivo drug-sensitivity cohorts (n = 591 survival; n = 479 drug). Release v1.1.0 includes complete source tables (62 CSVs), Supplementary Tables S1-S10 and S1-S11 (Blood Advances ELN 2022/2024 clinical stratification), and one-command offline reproduction of all 13 publication figures (Fig 1-7, Visual Abstract, Fig S1-S5).",
+  "creators": [
+    {
+      "name": "Guo, Chao",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital",
+      "orcid": "0000-0003-3729-4594"
+    },
+    {
+      "name": "Gao, Ya-yue",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Zhen-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "acute myeloid leukemia",
+    "single-cell RNA-seq",
+    "WGCNA",
+    "co-expression network deconfounding",
+    "leukemic stem cells",
+    "ELN 2022",
+    "ELN 2024",
+    "prognostic benchmarking"
+  ],
+  "notes": "Correspondence: Chao Guo (guochao@cjfh.org.cn; ORCID: 0000-0003-3729-4594), Department of Hematology, China-Japan Friendship Hospital. Funding: Not applicable. Conflict of interest: No conflict of interest was reported."
+}
